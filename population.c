@@ -3,9 +3,19 @@
 
 int main(void)
 {
-    // TODO: Prompt for start size
+     int n;
+  do
+  {
+      n = get_int("Positive Integer: ");
+  }
+  while (n < 1);
 
-    // TODO: Prompt for end size
+    /int i;
+    do
+  {
+      n = get_int("Positive Integer: ");
+  }
+  while (i < 1);
 
     // TODO: Calculate number of years until we reach threshold
 
