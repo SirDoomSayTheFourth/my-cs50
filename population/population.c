@@ -4,12 +4,11 @@
 int main(void)
 {
  int n;
- do
- {
-n = get_int("Positive Integer: ");
- }
- while (n < 1);
-
+  do
+  {
+      n = get_int("Positive Integer: ");
+  }
+  while (n < 1);
     // TODO: Prompt for end size
 
     // TODO: Calculate number of years until we reach threshold
