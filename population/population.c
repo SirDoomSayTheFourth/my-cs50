@@ -22,7 +22,7 @@ int years = 0;
      i = i + i/3 - i/4;
      years = years + 1;
     }
-    while (n>=i);
+    while (n>i);
     printf("%d\n", i);
     printf("%d\n", years);
 
