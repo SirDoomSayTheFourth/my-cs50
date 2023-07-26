@@ -5,7 +5,7 @@ int main(void)
 {
 
     int i = get_int("give");
-     printf("%s, i ");
+     printf("%i, i ");
     // TODO: Prompt for end size
 
     // TODO: Calculate number of years until we reach threshold
