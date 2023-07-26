@@ -3,8 +3,7 @@
 
 int main(void)
 {
-    // TODO: Prompt for start size
-
+    printf("hellow friends\n");
     // TODO: Prompt for end size
 
     // TODO: Calculate number of years until we reach threshold
