@@ -16,10 +16,10 @@ do
 n = get_int("ending point: ");
 }
 while (n < i);
-
+int years
     do
     {
-     n = n + n/3-i/4;
+     n = n + n/3-n/4;
     }
     while (i>=n);
     printf("%d", n);
