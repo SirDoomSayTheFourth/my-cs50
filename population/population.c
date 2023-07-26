@@ -3,15 +3,14 @@
 
 int main(void)
 {
-    int i;
+int i;
 do
 {
 i = get_int("starting point: ");
 }
 while (i < 9);
 
-
-      int n;
+int n;
 do
 {
 n = get_int("ending point: ");
