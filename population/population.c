@@ -23,8 +23,8 @@ int years = 0;
      years = years + 1;
     }
     while (n>i);
-    printf("%d\n", i);
-    printf("%d\n", years);
 
-    // TODO: Print number of years
+    printf("years: %d\n", years);
+
+
 }
