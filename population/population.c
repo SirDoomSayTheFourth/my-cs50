@@ -15,14 +15,18 @@ do
 {
 n = get_int("ending point: ");
 }
-while (n <= i);
+while (n < i);
 int years = 0;
-    do
+if (!n==i)
+{
+ do
     {
      i = i + i/3 - i/4;
      years = years + 1;
     }
     while (n>i);
+}
+
 
     printf("Years: %d", years);
 
