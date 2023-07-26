@@ -3,7 +3,8 @@
 
 int main(void)
 {
-    printf("hellow friends\n");
+    printf("give start population");
+    int i = get_int(")
     // TODO: Prompt for end size
 
     // TODO: Calculate number of years until we reach threshold
