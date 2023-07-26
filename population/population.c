@@ -19,8 +19,10 @@ while (n < i);
 
     do
     {
-        int n = 
+     n = n + n/3-i/4;
     }
+    while (!n>=i);
+    printf("%d", n);
 
     // TODO: Print number of years
 }
