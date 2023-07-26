@@ -10,12 +10,16 @@ i = get_int("starting point: ");
 }
 while (i < 9);
 
+
+
 int n;
 do
 {
 n = get_int("ending point: ");
 }
 while (n < i);
+
+
 
 int years = 0;
 while (n > i)
