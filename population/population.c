@@ -17,7 +17,10 @@ n = get_int("ending point: ");
 }
 while (n < i);
 
-    // TODO: Calculate number of years until we reach threshold
+    do
+    {
+        int n = 
+    }
 
     // TODO: Print number of years
 }
