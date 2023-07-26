@@ -24,7 +24,7 @@ int years = 0;
     }
     while (n>i);
 
-    printf("years: %d\n", years);
+    printf("Years: %d", years);
 
 
 }
