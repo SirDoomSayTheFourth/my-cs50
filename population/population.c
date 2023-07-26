@@ -17,7 +17,7 @@ n = get_int("ending point: ");
 }
 while (n < i);
 int years = 0;
-if (!n==i)
+if (n>i)
 {
  do
     {
