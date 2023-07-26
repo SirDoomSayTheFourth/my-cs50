@@ -16,9 +16,12 @@ do
 n = get_int("ending point: ");
 }
 while (n < i);
-for (int years = 0; n > i; years++)
+
+int years;
+while (n > i)
 {
     i = i + i/3 - i/4;
+    years++;
 }
 
 
