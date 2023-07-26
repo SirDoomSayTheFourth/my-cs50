@@ -15,7 +15,7 @@ do
 {
 n = get_int("ending point: ");
 }
-while (n < i);
+while (n <= i);
 int years = 0;
     do
     {
