@@ -8,8 +8,8 @@ int main(void)
 {
     int size = 0;
 
-size = getsize(size);
- makegrid(8);
+ size = getsize(size);
+ makegrid(size);
 }
 void makegrid(size)
 {
@@ -37,13 +37,14 @@ void makegrid(size)
     }
 
 }
-int getsize(int size);
+int getsize(int size)
 {
     int n;
     do
     {
-        n = get_int("height");
+        n = get_int("Height ");
     }
-    while (n > 0 && n < 9)
+    while (0 > n || n > 8);
+    size = n;
     return size;
 }
