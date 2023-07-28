@@ -8,10 +8,11 @@ int main(void)
 void makegrid(int size)
 {
     int n = size
+    int i = 1
 
     do
     {
 
     }
-    while 
+    while (n > i)
 }
