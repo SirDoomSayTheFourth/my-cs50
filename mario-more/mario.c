@@ -13,7 +13,7 @@ void makegrid(int size)
     int b = 0;
     for(int d = 0; n >= d; d++)
     {
-     for (int i = 0; n > i && i >= b; i++)
+     for (int i = 0; n > i; i++)
         {
         printf(" ");
         }
