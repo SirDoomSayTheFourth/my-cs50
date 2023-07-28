@@ -18,7 +18,7 @@ int main(void)
 // TODO: Complete the function
 float half(float bill, float tax, int tip)
 {
-    int half
-    
+    int half;
+    half = bill + ()
     return 0.0;
 }
