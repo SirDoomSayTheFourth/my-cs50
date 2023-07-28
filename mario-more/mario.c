@@ -18,7 +18,7 @@ void makegrid(int size)
         printf(" ");
         }
    b++;
-     for (int c = 0; b >= c; c++)
+     for (int c = 0; b == c; c++)
     {
        printf("#");
    }
