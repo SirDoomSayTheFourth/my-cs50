@@ -9,10 +9,17 @@ void makegrid(int size)
 {
     int n = size
     int i = 1
+    int c = 0
 
     do
     {
 
     }
-    while (n > i)
+    while (n > i && i > c)
+    do
+    {
+
+    }
+    while (n > i && i > c)
+
 }
