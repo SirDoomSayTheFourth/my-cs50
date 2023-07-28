@@ -1,13 +1,17 @@
 #include <cs50.h>
 #include <stdio.h>
 
+int getsize(int size);
 void makegrid(int size);
 
 int main(void)
 {
+    int size;
+
+size = getsize();
  makegrid(8);
 }
-void makegrid(int size)
+void makegrid(size)
 {
     int n = size;
     int b = 0;
@@ -32,4 +36,14 @@ void makegrid(int size)
    printf("\n");
     }
 
+}
+int getsize(int size);
+{
+    int n;
+    do
+    {
+        n = get_int("height");
+    }
+    while (n > 0 && n < 9)
+    return size;
 }
