@@ -17,7 +17,7 @@ void makegrid(size)
     int b = 0;
     for(int d = 0; n > d; d++)
      {
-       for (int i = 0 + b; n > i; i++)
+       for (int i = 0 + b; n >= i; i++)
          {
            printf(" ");
          }
@@ -44,7 +44,7 @@ int getsize(int size)
     {
         n = get_int("Height ");
     }
-    while (0 > n || n > 8);
+    while (1 > n || n > 8);
     size = n;
     return size;
 }
