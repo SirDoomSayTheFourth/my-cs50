@@ -5,4 +5,13 @@ int main(void)
 {
 
 }
-void
+void makegrid(int size)
+{
+    int n = size
+
+    do
+    {
+
+    }
+    while 
+}
