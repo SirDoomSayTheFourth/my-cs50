@@ -19,7 +19,7 @@ int main(void)
 float half(float bill, float tax, int tip)
 {
     float half;
-    half = (tip/100)*bill;
+    half = (tax/100)*bill;
 
     return half;
 }
