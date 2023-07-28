@@ -17,7 +17,7 @@ void makegrid(size)
     int b = 0;
     for(int d = 0; n > d; d++)
      {
-       for (int i = 0 + b; n >= i; i++)
+       for (int i = 0 + b; n - 1 > i; i++)
          {
            printf(" ");
          }
