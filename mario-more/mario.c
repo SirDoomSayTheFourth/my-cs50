@@ -1,6 +1,8 @@
 #include <cs50.h>
 #include <stdio.h>
 
+void makegrid(int size)
+
 int main(void)
 {
  makegrid(8);
