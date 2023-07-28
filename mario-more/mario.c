@@ -20,6 +20,6 @@ void makegrid(int size)
     {
 
     }
-    while (n > i && i > c)
+    while ()
 
 }
