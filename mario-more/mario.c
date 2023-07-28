@@ -6,9 +6,9 @@ void makegrid(int size);
 
 int main(void)
 {
-    int size;
+    int size = 0;
 
-size = getsize();
+size = getsize(size);
  makegrid(8);
 }
 void makegrid(size)
