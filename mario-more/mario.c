@@ -13,12 +13,13 @@ void makegrid(int size)
     int b = 0;
     for(int d = 0; n >= d; d++)
     {
-     for (int i = 0; n > i; i++)
+     for (int i = 0; n > i && i >= b; i++)
         {
-        printf("");
+        printf(" ");
         }
+
    b++;
-     for (int c = 0; b == c; c++)
+     for (int c = 0; b > c; c++)
     {
        printf("#");
    }
