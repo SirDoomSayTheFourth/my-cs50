@@ -23,6 +23,12 @@ void makegrid(int size)
     {
        printf("#");
    }
+   printf{"  "};
+    for (int c = 0; b > c; c++)
+    {
+       printf("#");
+   }
+
    printf("\n");
     }
 
