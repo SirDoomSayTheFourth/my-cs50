@@ -4,7 +4,9 @@
 int main(void)
 {
     int number;
-    number = get_int("number");
-    number = number 
+    number = get_int("number ");
+    number = number % 5;
+
+    printf("%d", number);
 
 }
