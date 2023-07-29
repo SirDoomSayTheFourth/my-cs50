@@ -5,7 +5,7 @@ int main(void)
 {
     int number;
     number = get_int("number ");
-    number = number % 5;
+    number = number/100 % 10;
 
     printf("%d", number);
 
