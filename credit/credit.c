@@ -6,10 +6,12 @@ int main(void)
     int number;
     number = get_int("number ");
  int sumnum = 0;
-    for (int i; 100000000 > i; i = i*10)
+ int multi = 100;
+    for (int i = 0; 8 > i; i++)
     {
-       number = number % i;
+       number = number % multi;
        printf("%d\n", number);
+       multi = multi * 10;
     }
 
 
