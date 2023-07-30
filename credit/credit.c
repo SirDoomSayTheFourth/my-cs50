@@ -18,7 +18,11 @@ int main(void)
             newnumb = newnumb / 10;
         }
          while (newnumb > 10);
-         newnumb = newnumb 
+         newnumb = newnumb * 2;
+         if (newnumb > 9)
+         {
+            sumnum = sumnum + newnumb
+         }
          sumnum = sumnum + newnumb*2
        printf("%d\n", newnumb);
 
