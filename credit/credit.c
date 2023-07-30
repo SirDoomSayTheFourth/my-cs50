@@ -4,7 +4,7 @@
 int main(void)
 {
 
-    int number = get_int("number ");
+    int number = get_long("number ");
     int newnumb = 0;
     int sumnum = 0;
 
