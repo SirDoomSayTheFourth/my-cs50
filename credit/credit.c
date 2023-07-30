@@ -44,8 +44,8 @@ int main(void)
          {
             sumnum = sumnum + newnumb;
          }
-       printf("%d\n", newnumb);
         }
+        printf("%d\n", newnumb);
 
 
 
