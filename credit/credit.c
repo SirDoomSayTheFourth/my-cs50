@@ -10,8 +10,12 @@ int main(void)
     for (int i = 0; 8 > i; i++)
     {
         multi = multi * 100;
-       number = number % multi;
+        for (int b = 0; 1 > b; b++)
+        {
+            number = number % multi;
        printf("%d\n", number);
+        }
+
 
     }
 
