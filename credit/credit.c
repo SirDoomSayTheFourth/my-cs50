@@ -9,12 +9,13 @@ int main(void)
     int sumnum = 0;
     long multi = 1;
 
- 
+
     for (int i = 0; 2 > i; i++)
     {
          multi = 1;
         for (int b = 0 ; 8 > b; b++)
         {
+            newnumb = number;
          if (multi == 1 && i == 1)
          {
              multi = multi * 10;
