@@ -21,8 +21,8 @@ int main(void)
          newnumb = newnumb * 2;
          if (newnumb > 9)
          {
+            sumnum = sumnum + newnumb - 10;
             sumnum = sumnum + newnumb / 10;
-            sumnum = sumnum + newnumb / 100;
          }
          else
          {
