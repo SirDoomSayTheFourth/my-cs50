@@ -18,7 +18,7 @@ int main(void)
 
 
             multi = multi * 100;
-         newnumb = number % 10000000;
+         newnumb = number % 10000000000000;
          printf("%ld\n", newnumb);
         }
 
