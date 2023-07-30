@@ -5,7 +5,7 @@ int main(void)
 {
 
     long number = get_long("number ");
-    int newnumb = 0;
+    long newnumb = 0;
     int sumnum = 0;
     long multi = 1;
 
@@ -26,7 +26,7 @@ int main(void)
          }
          newnumb = number % multi;
          printf("%ld mulTi\n", multi);
-         printf("%d\n", newnumb);
+         printf("%ld\n", newnumb);
         }
 
 
