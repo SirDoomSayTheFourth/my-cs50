@@ -7,7 +7,7 @@ int main(void)
     long number = get_long("number ");
     int newnumb = 0;
     int sumnum = 0;
-    int multi = 1;
+    long multi = 1;
 
     int numbnew = 0;
     for (int i = 0; 2 > i; i++)
