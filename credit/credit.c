@@ -8,6 +8,7 @@ int main(void)
     int newnumb = 0;
     int sumnum = 0;
     int multi = 1;
+    int numbnew = 0;
     for (int i = 0; 8 > i; i++)
     {
         multi = multi * 100;
