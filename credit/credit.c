@@ -45,7 +45,7 @@ int main(void)
          }
        printf("%d\n", newnumb);
         }
-        numbnew = 1;
+
 
 
     }
