@@ -29,6 +29,7 @@ int main(void)
             newnumb = newnumb / 10;
         }
          while (newnumb > 9);
+         printf("%d\n", newnumb);
          if (i == 0)
             {
                newnumb = newnumb * 2;
@@ -43,7 +44,6 @@ int main(void)
          {
             sumnum = sumnum + newnumb;
          }
-         printf("%d\n", newnumb);
 
         }
         printf("%d\n", sumnum);
