@@ -20,7 +20,7 @@ int main(void)
             }
             else
             {
-                multi = multi * 100;
+                multi = multi * 10;
             }
 
         newnumb = number % multi;
