@@ -21,7 +21,8 @@ int main(void)
          newnumb = newnumb * 2;
          if (newnumb > 9)
          {
-            sumnum = sumnum + newnumb
+            newnumb = newnumb 
+            sumnum = sumnum + newnumb % 100
          }
          sumnum = sumnum + newnumb*2
        printf("%d\n", newnumb);
