@@ -12,7 +12,7 @@ int main(void)
     for (int i = 0; 2 > i; i++)
     {
         int multi = 1;
-        for (int b = 0; 8 > b; b++)
+        for (int b = 0 ; 8 > b; b++, c++)
         {
             if (i == 0)
             {
