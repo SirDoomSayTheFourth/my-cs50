@@ -11,6 +11,7 @@ int main(void)
     {
        number = number % multi;
        printf("%d\n", number);
+
        multi = multi * 10;
     }
 
