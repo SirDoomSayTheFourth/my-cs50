@@ -7,11 +7,21 @@ int main(void)
     int number = get_int("number ");
     int newnumb = 0;
     int sumnum = 0;
-    int multi = 1;
+
     int numbnew = 0;
-    for (int i = 0; 8 > i; i++)
+    for (int i = 0; 2 > i; i++)
     {
-        multi = multi * 100;
+        int multi = 1;
+        for (int b = 0; 8 > b; b++)
+        {
+            if (i = 1)
+            {
+               multi = multi * 100;
+            }
+            else
+            {
+                multi = multi * 100;
+            }
 
         newnumb = number % multi;
         do
@@ -30,6 +40,8 @@ int main(void)
             sumnum = sumnum + newnumb;
          }
        printf("%d\n", newnumb);
+        }
+
 
     }
 
