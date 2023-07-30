@@ -15,16 +15,9 @@ int main(void)
          multi = 1;
         for (int b = 0 ; 8 > b; b++)
         {
-            if (i == 0)
-            {
-               multi = multi * 100;
-            }
-            else
-            {
-                multi = multi * 10;
-            }
 
-        newnumb = number % multi;
+         multi = multi * 100;
+         newnumb = number % multi;
         do
         {
             newnumb = newnumb / 10;
