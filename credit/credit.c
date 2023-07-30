@@ -5,13 +5,14 @@ int main(void)
 {
     int number;
     number = get_int("number ");
-    int sumnum = 0
-    for (int i; i > 100; i += 10)
+ int sumnum = 0;
+    for (int i; 100000000 > i; i = i*10)
     {
-       number = number % 100;
+       number = number % i;
+       printf("%d\n", number);
     }
 
 
-    printf("%d", number);
+
 
 }
