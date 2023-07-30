@@ -30,11 +30,9 @@ int main(void)
          }
        printf("%d\n", newnumb);
 
-
-
     }
 
-
+printf("%d\n", sumnum);
 
 
 }
