@@ -5,7 +5,11 @@ int main(void)
 {
     int number;
     number = get_int("number ");
-    number = number % 1000;
+    do
+    {
+
+    }
+    number = number % 100;
 
     printf("%d", number);
 
