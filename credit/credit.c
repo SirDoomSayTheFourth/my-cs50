@@ -14,7 +14,7 @@ int main(void)
         int multi = 1;
         for (int b = 0; 8 > b; b++)
         {
-            if (i == 1)
+            if (i == 0)
             {
                multi = multi * 100;
             }
@@ -29,6 +29,7 @@ int main(void)
             newnumb = newnumb / 10;
         }
          while (newnumb > 9);
+         if (i == 0)
             {
                newnumb = newnumb * 2;
             }
