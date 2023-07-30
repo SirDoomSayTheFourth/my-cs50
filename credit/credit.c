@@ -24,7 +24,6 @@ int main(void)
          {
             multi = multi * 100;
          }
-         newnumb = number;
          newnumb = number % multi;
          printf("%ld mulTi\n", multi);
          printf("%d\n", newnumb);
