@@ -7,11 +7,12 @@ int main(void)
     long number = get_long("number ");
     int newnumb = 0;
     int sumnum = 0;
+    int multi = 1;
 
     int numbnew = 0;
     for (int i = 0; 2 > i; i++)
     {
-        int multi = 1;
+         multi = 1;
         for (int b = 0 ; 8 > b; b++)
         {
             if (i == 0)
