@@ -16,14 +16,8 @@ int main(void)
         for (int b = 0 ; 8 > b; b++)
         {
 
-         if (multi == 1 && i == 1)
-         {
-             multi = multi * 10;
-         }
-         else
-         {
+
             multi = multi * 100;
-         }
          newnumb = number % multi;
          printf("%ld mulTi\n", multi);
          printf("%ld\n", newnumb);
