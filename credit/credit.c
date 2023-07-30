@@ -24,12 +24,13 @@ int main(void)
             multi = multi * 100;
          }
          newnumb = number % multi;
+         printf("%d\n", newnumb);
         do
         {
             newnumb = newnumb / 10;
         }
          while (newnumb > 9);
-         printf("%d\n", newnumb);
+
          if (i == 0)
             {
                newnumb = newnumb * 2;
