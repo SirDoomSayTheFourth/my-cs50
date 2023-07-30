@@ -15,7 +15,7 @@ int main(void)
          multi = 1;
         for (int b = 0 ; 8 > b; b++)
         {
-            newnumb = number;
+
          if (multi == 1 && i == 1)
          {
              multi = multi * 10;
@@ -24,6 +24,7 @@ int main(void)
          {
             multi = multi * 100;
          }
+         newnumb = number;
          newnumb = number % multi;
          printf("%ld mulTi\n", multi);
          printf("%d\n", newnumb);
