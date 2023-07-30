@@ -13,6 +13,7 @@ int main(void)
         multi = multi * 10;
        number = number % multi;
        printf("%d\n", number);
+       multi = multi * 10;
     }
 
 
