@@ -28,7 +28,7 @@ int main(void)
         {
             newnumb = newnumb / 10;
         }
-         while (newnumb > 1-
+         while (newnumb > 9);
             {
                newnumb = newnumb * 2;
             }
