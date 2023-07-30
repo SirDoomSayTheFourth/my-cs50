@@ -9,7 +9,7 @@ int main(void)
     int sumnum = 0;
     long multi = 1;
 
-    int numbnew = 0;
+ 
     for (int i = 0; 2 > i; i++)
     {
          multi = 1;
