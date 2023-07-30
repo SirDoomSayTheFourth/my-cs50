@@ -28,8 +28,7 @@ int main(void)
         {
             newnumb = newnumb / 10;
         }
-         while (newnumb > 10);
-         if (i == 1)
+         while (newnumb > 1-
             {
                newnumb = newnumb * 2;
             }
