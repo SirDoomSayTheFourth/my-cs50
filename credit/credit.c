@@ -21,10 +21,13 @@ int main(void)
          newnumb = newnumb * 2;
          if (newnumb > 9)
          {
-            newnumb = newnumb 
-            sumnum = sumnum + newnumb % 100
+            sumnum = sumnum + newnumb / 10;
+            sumnum = sumnum + newnumb / 100;
          }
-         sumnum = sumnum + newnumb*2
+         else
+         {
+            sumnum = sumnum + newnumb;
+         }
        printf("%d\n", newnumb);
 
 
