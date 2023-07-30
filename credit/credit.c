@@ -47,7 +47,7 @@ int main(void)
          }
 
         }
-        printf("%d\n", sumnum);
+        printf("%d bruh \n", sumnum);
 
 
 
