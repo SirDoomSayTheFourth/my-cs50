@@ -12,12 +12,16 @@ for (int i = 0; 8 > i; i++)
 {
  multi = multi * 100;
  numbe = numba % multi;
+ if (numbe < multi)
+ {
+   numbe = 0;
+ }
  do
  {
     numbe = numbe / 10;
  }
  while (numbe > 9);
- 
+
  printf("%ld\n", numbe);
 }
 
