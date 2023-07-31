@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-long getotherdigit(long number)
+long getotherdigit(long number1)
 
 int main(void)
 {
@@ -56,9 +56,19 @@ int main(void)
 
 
     }
-   long getotherdigit(long number)
+   long getotherdigit(long number1)
    {
+       newnumb = number % multi;
+         do
+        {
+            newnumb = newnumb / 10;
+        }
+         while (newnumb > 9);
 
+         if (i == 0)
+            {
+               newnumb = newnumb * 2;
+            }
    }
 
 
