@@ -15,6 +15,7 @@ for (int i = 0; 8 > i; i++)
  do
  {
     numbe = numbe / 10;
+    printf("%ldv\n", numbe);
  }
  while (numbe > 9);
  printf("%ld\n", numbe);
