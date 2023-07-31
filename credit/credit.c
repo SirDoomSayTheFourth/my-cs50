@@ -12,7 +12,7 @@ for (int i = 0; 8 > i; i++)
 {
  multi = multi * 100;
  numbe = numba % multi;
- numbe = numbe / 10;
+ numbe = numbe / multi;
  printf("%ld\n", numbe);
 }
 
