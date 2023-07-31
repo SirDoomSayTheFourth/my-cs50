@@ -4,12 +4,12 @@
 
 int main(void)
 {
-long numba;
-long multi;
+long numba = 0;
+long multi = 0;
 numba = get_long("givve: ")
 for (int i = 0; i > 16; i++)
 {
-    
+
 }
 
 }
