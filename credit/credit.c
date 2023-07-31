@@ -49,7 +49,7 @@ int main(void)
 
         }
         printf("%d bruh \n", sumnum);
-        }
+      }
 
 
 
