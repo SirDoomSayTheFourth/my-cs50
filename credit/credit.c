@@ -49,11 +49,7 @@ int main(void)
    long getotherdigit(void)
    {
        newnumb = number % multi;
-         do
-        {
-            newnumb = newnumb / 10;
-        }
-         while (newnumb > 9);
+         newnumb = numb / 10
 
          if (i == 0)
             {
