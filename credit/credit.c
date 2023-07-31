@@ -4,5 +4,7 @@
 
 int main(void)
 {
+long numba;
+numba = get_long("givve: ")
 
-    }
+}
