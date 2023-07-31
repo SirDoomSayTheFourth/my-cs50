@@ -1,6 +1,8 @@
 #include <cs50.h>
 #include <stdio.h>
 
+long getotherdigit(long number)
+
 int main(void)
 {
 
@@ -54,7 +56,10 @@ int main(void)
 
 
     }
+   long getotherdigit(long number)
+   {
 
+   }
 
 
 
