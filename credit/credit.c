@@ -12,7 +12,7 @@ for (int i = 0; 8 > i; i++)
 {
  multi = multi * 100;
  numbe = numba % multi;
- if (numbe < multi)
+ if (numbe < multi/10)
  {
    numbe = 0;
  }
