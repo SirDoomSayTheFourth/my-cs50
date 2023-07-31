@@ -29,6 +29,10 @@ int main(void)
 
          newnumb = getotherdigit(newnumb, number, multi);
          printf("%ld bruh: \n", newnumb);
+         if (i == 0)
+            {
+               newnumb = newnumb * 2;
+            }
 
          if (newnumb > 9)
          {
@@ -51,11 +55,6 @@ int main(void)
    {
        numba = number % multi;
          numba = numba / 10;
-
-         if (i == 0)
-            {
-               newnumb = newnumb * 2;
-            }
             return numba;
    }
 
