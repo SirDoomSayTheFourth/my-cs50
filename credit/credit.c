@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-long getotherdigit(void)
+long getotherdigit(int numba);
 
 int main(void)
 {
@@ -27,7 +27,8 @@ int main(void)
                multi = multi * 100;
             }
 
-         getotherdigit(void);
+         getotherdigit(newnumb);
+         printf("%ld bruh: \n", newnumb);
 
          if (newnumb > 9)
          {
@@ -46,15 +47,16 @@ int main(void)
 
 
     }
-   long getotherdigit(void)
+   long getotherdigit(int numba)
    {
-       newnumb = number % multi;
-         newnumb = numb / 10
+       numba = number % multi;
+         numba = numb / 10;
 
          if (i == 0)
             {
                newnumb = newnumb * 2;
             }
+            return numba;
    }
 
 
