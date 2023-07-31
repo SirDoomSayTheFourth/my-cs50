@@ -10,8 +10,10 @@ long numbe = 0;
 numba = get_long("givve: ")
 for (int i = 0; i > 16; i++)
 {
- multi = multi * 100
- numbe = numba
+ multi = multi * 100;
+ numbe = numba % multi
+ numbe = numbe / 10
+ printf("%ld\n", numbe);
 }
 
 }
