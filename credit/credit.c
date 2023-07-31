@@ -27,7 +27,7 @@ int main(void)
                multi = multi * 100;
             }
 
-         getotherdigit();
+         getotherdigit(void);
 
          if (newnumb > 9)
          {
