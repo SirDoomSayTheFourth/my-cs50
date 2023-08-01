@@ -7,8 +7,15 @@ int main(void)
 long numba = 0;
 long multi = 1;
 long numbe = 0;
+long digits = 0;
 long checksum = 0;
 numba = get_long("give: ");
+while (multi < numba)
+{
+  digits++;
+  multi = multi * 10;
+}
+printf("digits are %ld", digits);
 for (int b = 0; 2 > b; b++)
 {
   multi = 1;
