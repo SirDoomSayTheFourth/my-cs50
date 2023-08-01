@@ -39,5 +39,7 @@ for (int i = 0; 8 > i; i++)
 
 
 }
+printf("%ldchecksum\n", checksum);
+
 
 }
