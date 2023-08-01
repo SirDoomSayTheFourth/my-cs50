@@ -76,14 +76,13 @@ else if (multi > 50 && 56 > multi && digits == 16)
 {
   printf("MASTERCARD\n");
 }
-else if ((multi/10 == 4) && (digits == 16))
+else if ((multi/10 == 4) && (digits == 16 || digits == 13))
 {
   printf("VISA\n");
 }
 else
 {
   printf("INVALID\n");
-  printf("%ld", multi);
 }
 
 
