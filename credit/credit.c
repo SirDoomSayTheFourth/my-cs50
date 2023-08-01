@@ -7,6 +7,7 @@ int main(void)
 long numba = 0;
 long multi = 1;
 long numbe = 0;
+long checksum = 0;
 numba = get_long("give: ");
 for (int i = 0; 8 > i; i++)
 {
