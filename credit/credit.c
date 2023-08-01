@@ -31,7 +31,6 @@ for (int b = 0; 2 > b; b++)
  {
    numbe = 0;
  }
- printf("%lde", numbe);
  do
  {
     numbe = numbe / 10;
