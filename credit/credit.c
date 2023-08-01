@@ -27,7 +27,6 @@ for (int b = 0; 2 > b; b++)
  if (numbe < multi/10)
  {
    numbe = 0;
-   printf("heheh");
  }
  do
  {
