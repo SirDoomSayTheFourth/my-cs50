@@ -64,10 +64,13 @@ for (int d = 0; digits - 2 > d; d++)
    multi = multi * 10;
 }
 multi = numba / multi;
-
-if ((multi == 34 || multi == 37 ) && (digits == 15))
+if (checksum % 10 > 0)
 {
-  printf("AMEXP");
+  printf("INVALID");
+}
+else if ((multi == 34 || multi == 37 ) && (digits == 15))
+{
+  printf("AMEX");
 }
 else if (multi > 50 && 56 > multi && digits == 16)
 {
