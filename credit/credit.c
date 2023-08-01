@@ -19,7 +19,6 @@ for (int b = 0; 2 > b; b++)
 
       multi = multi * 10;
       numbe = numba % multi;
-      printf("%lde", numbe);
     }
     else
     {
@@ -36,11 +35,12 @@ for (int b = 0; 2 > b; b++)
     numbe = numbe / 10;
  }
  while (numbe > 9);
+
  if (b == 0)
  {
   numbe = numbe * 2;
  }
-printf("%lded", numbe);
+
  if (numbe > 9)
  {
     checksum =  checksum + (numbe - 10);
