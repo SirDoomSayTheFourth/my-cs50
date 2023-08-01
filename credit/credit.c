@@ -83,9 +83,9 @@ else if ((multi/10 == 4) && (digits == 16))
 else
 {
   printf("INVALID\n");
-  printf("%ld", )
+  printf("%ld", multi);
 }
-4222222222222
+
 
 
 }
