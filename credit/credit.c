@@ -74,7 +74,7 @@ else if (multi == 51 || multi == 52 multi == 53 || multi == 55 multi == 54  && d
 {
   printf("MASTERCARD");
 }
-else if (multi == 4 && digits == 16)
+else if (multi/10 == 4 && digits == 16)
 {
   printf("VISA");
 }
