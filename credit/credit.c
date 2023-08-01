@@ -16,8 +16,10 @@ for (int b = 0; 2 > b; b++)
    {
     if (b == 1 && multi == 1)
     {
-      printf("here");
+
       multi = multi * 10;
+      numbe = numba % multi;
+      printf("%lde", numbe);
     }
     else
     {
