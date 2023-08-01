@@ -25,10 +25,10 @@ for (int i = 0; 8 > i; i++)
  numbe = numbe * 2;
  if (numbe > 9)
  {
-    checksum = checksum + (numbe - 10);
-    printf("%ld h\n", numbe);
+    checksum =  checksum + (numbe - 10);
+    printf("%ld h\n", checksum);
     checksum = checksum + (numbe / 10);
-    printf("%lde\n", numbe);
+    printf("%lde\n", checksum);
 
  }
  else
