@@ -26,6 +26,7 @@ for (int i = 0; 8 > i; i++)
  if (numbe < 9)
  {
     numbe = numbe - 10;
+    checksum = 
  }
  else
  {
