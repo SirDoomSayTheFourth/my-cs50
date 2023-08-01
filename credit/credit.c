@@ -59,7 +59,9 @@ for (int b = 0; 2 > b; b++)
 }
 
 }
+multi = 1;
 printf("%ldchecksum\n", checksum);
+if (numba/(1))
 
 
 }
