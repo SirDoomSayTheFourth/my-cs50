@@ -23,17 +23,23 @@ for (int i = 0; 8 > i; i++)
  }
  while (numbe > 9);
  numbe = numbe * 2;
- if (numbe < 9)
+ if (numbe > 9)
  {
     numbe = numbe - 10;
-    checksum = 
+    checksum = checksum + numbe;
+    printf("%ld\n", numbe);
+    numbe = numbe / 10;
+    checksum = checksum + numbe;
+    printf("%ld\n", numbe);
+
  }
  else
  {
-
+    checksum = checksum + numbe;
+    printf("%ld\n", numbe);
  }
 
- printf("%ld\n", numbe);
+
 }
 
 }
