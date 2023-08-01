@@ -66,7 +66,7 @@ for (int d = 0; digits - 2 > d; d++)
 }
 multi = numba / multi;
 printf("%ldchecksum\n", checksum);
-printf("%ld multi ", multi);
+if (multi ==)
 
 
 
