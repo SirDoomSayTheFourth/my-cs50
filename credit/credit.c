@@ -60,11 +60,11 @@ for (int b = 0; 2 > b; b++)
 
 }
 multi = 1;
-for (int d = 0; digits > d; d++)
+for (int d = 0; digits/100 > d; d++)
 {
    multi = multi * 10;
 }
-
+multi = numba / multi;
 printf("%ldchecksum\n", checksum);
 printf("%ld multi ", multi);
 
