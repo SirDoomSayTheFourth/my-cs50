@@ -44,9 +44,8 @@ for (int b = 0; 2 > b; b++)
  if (numbe > 9)
  {
     checksum =  checksum + (numbe - 10);
-    printf("%ld h\n", checksum);
     checksum = checksum + (numbe / 10);
-    printf("%lde\n", checksum);
+    printf("%lded", numbe);
  }
  else
  {
