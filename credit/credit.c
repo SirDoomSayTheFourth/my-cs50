@@ -8,7 +8,7 @@ int main(void)
     long numbe = 0;
     long digits = 0;
     long checksum = 0;
-    numba = get_long("give: ");
+    numba = get_long("number: ");
     while (multi < numba)
     {
         digits++;
