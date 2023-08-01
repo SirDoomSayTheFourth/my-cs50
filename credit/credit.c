@@ -59,7 +59,10 @@ for (int b = 0; 2 > b; b++)
 }
 
 }
-multi = 1;
+for (int d = 0; digits > d; d++)
+{
+   multi = multi * 10;
+}
 printf("%ldchecksum\n", checksum);
 if (numba/(1))
 
