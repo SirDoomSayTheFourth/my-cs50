@@ -69,7 +69,7 @@ if ((multi == 34 || multi == 37 ) && (digits == 15))
 {
   printf("AMEXP");
 }
-else if ((multi == 51 || multi == 52 multi == 53 || multi == 55 multi == 54)  && (digits == 16))
+else if ((multi == 51 || multi == 52) (multi == 53 || multi == 55) (multi == 54)  && (digits == 16))
 {
   printf("MASTERCARD");
 }
