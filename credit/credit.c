@@ -16,6 +16,7 @@ for (int b = 0; 2 > b; b++)
    {
     if (b == 1 && multi == 1)
     {
+      printf("here");
       multi = multi * 10;
     }
     else
