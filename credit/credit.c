@@ -9,10 +9,21 @@ long multi = 1;
 long numbe = 0;
 long checksum = 0;
 numba = get_long("give: ");
-for (int i = 0; 8 > i; i++)
+for (int b = 0; 2 > b; b++)
 {
- multi = multi * 100;
- numbe = numba % multi;
+  multi = 1;
+  for (int i = 0; 8 > i; i++)
+   {
+    if (b == 1 && multi == 1)
+    {
+      multi = multi * 10;
+    }
+    else
+    {
+      multi = multi * 100;
+    }
+
+    numbe = numba % multi;
  if (numbe < multi/10)
  {
    numbe = 0;
@@ -36,7 +47,7 @@ for (int i = 0; 8 > i; i++)
     checksum = checksum + numbe;
     printf("%ld\n", numbe);
  }
-
+}
 
 }
 printf("%ldchecksum\n", checksum);
