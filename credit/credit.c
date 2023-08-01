@@ -26,31 +26,29 @@ for (int b = 0; 2 > b; b++)
     }
 
     numbe = numba % multi;
- if (numbe < multi/10)
- {
-   numbe = 0;
- }
- do
- {
-    numbe = numbe / 10;
- }
- while (numbe > 9);
+    if (numbe < multi/10)
+    {
+      numbe = 0;
+    }
+    while (numbe > 9)
+    {
+      numbe = numbe / 10;
+    }
 
- if (b == 0)
- {
-  numbe = numbe * 2;
- }
+   if (b == 0)
+   {
+     numbe = numbe * 2;
+   }
 
- if (numbe > 9)
- {
-    checksum =  checksum + (numbe - 10);
-    checksum = checksum + (numbe / 10);
- }
- else
- {
-    checksum = checksum + numbe;
-    printf("%ld\n", numbe);
- }
+   if (numbe > 9)
+   {
+     checksum =  checksum + (numbe - 10);
+     checksum = checksum + (numbe / 10);
+   }
+   else
+   {
+     checksum = checksum + numbe;
+   }
 }
 
 }
