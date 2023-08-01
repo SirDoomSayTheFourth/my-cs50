@@ -15,7 +15,6 @@ while (multi < numba)
   digits++;
   multi = multi * 10;
 }
-printf("digits are %ld", digits);
 for (int b = 0; 2 > b; b++)
 {
   multi = 1;
@@ -65,7 +64,7 @@ for (int d = 0; digits - 2 > d; d++)
    multi = multi * 10;
 }
 multi = numba / multi;
-printf("%ldchecksum\n", checksum);
+
 if (multi == 34 || multi == 37 && digits == 15)
 {
   printf("AMEXP");
