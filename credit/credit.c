@@ -27,10 +27,10 @@ for (int i = 0; 8 > i; i++)
  {
     numbe = numbe - 10;
     checksum = checksum + numbe;
-    printf("%ld\n", numbe);
+    printf("%ld h\n", numbe);
     numbe = numbe / 10;
     checksum = checksum + numbe;
-    printf("%ld\n", numbe);
+    printf("%lde\n", numbe);
 
  }
  else
