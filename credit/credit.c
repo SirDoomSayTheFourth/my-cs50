@@ -66,23 +66,23 @@ for (int d = 0; digits - 2 > d; d++)
 multi = numba / multi;
 if (checksum % 10 > 0)
 {
-  printf("INVALID");
+  printf("INVALID\n");
 }
 else if ((multi == 34 || multi == 37 ) && (digits == 15))
 {
-  printf("AMEX");
+  printf("AMEX\n");
 }
 else if (multi > 50 && 56 > multi && digits == 16)
 {
-  printf("MASTERCARD");
+  printf("MASTERCARD\n");
 }
 else if ((multi/10 == 4) && (digits == 16))
 {
-  printf("VISA");
+  printf("VISA\n");
 }
 else
 {
-  printf("INVALID");
+  printf("INVALID\n");
 }
 
 
