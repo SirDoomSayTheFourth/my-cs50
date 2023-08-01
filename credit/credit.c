@@ -21,6 +21,7 @@ for (int i = 0; 8 > i; i++)
     numbe = numbe / 10;
  }
  while (numbe > 9);
+ numbe = numbe * 2;
 
  printf("%ld\n", numbe);
 }
