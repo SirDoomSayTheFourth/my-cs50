@@ -66,7 +66,18 @@ for (int d = 0; digits - 2 > d; d++)
 }
 multi = numba / multi;
 printf("%ldchecksum\n", checksum);
-if (multi == 34)
+if (multi == 34 || multi == 37 && digits == 15)
+{
+  printf("AMEXP");
+}
+else if (multi == 51 || multi == 52 multi == 53 || multi == 55 multi == 54  && digits == 16)
+{
+  printf("MASTERCARD");
+}
+else if (multi == 51 || multi == 52 multi == 53 || multi == 55 multi == 54  && digits == 16)
+{
+  printf("MASTERCARD");
+}
 
 
 
