@@ -63,8 +63,10 @@ for (int d = 0; digits > d; d++)
 {
    multi = multi * 10;
 }
+multi = numba / multi;
 printf("%ldchecksum\n", checksum);
-if (numba/(1))
+printf("%ld multi ", multi);
+
 
 
 }
