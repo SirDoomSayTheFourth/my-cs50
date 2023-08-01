@@ -47,7 +47,6 @@ for (int b = 0; 2 > b; b++)
     printf("%ld h\n", checksum);
     checksum = checksum + (numbe / 10);
     printf("%lde\n", checksum);
-
  }
  else
  {
