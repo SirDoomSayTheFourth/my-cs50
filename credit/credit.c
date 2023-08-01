@@ -25,7 +25,7 @@ for (int i = 0; 8 > i; i++)
  numbe = numbe * 2;
  if (numbe < 9)
  {
-    numbe 
+    numbe = numbe - 10;
  }
  else
  {
