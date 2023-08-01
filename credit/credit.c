@@ -33,7 +33,11 @@ for (int b = 0; 2 > b; b++)
     numbe = numbe / 10;
  }
  while (numbe > 9);
- numbe = numbe * 2;
+ if (b == 1)
+ {
+  numbe = numbe * 2;
+ }
+ 
  if (numbe > 9)
  {
     checksum =  checksum + (numbe - 10);
