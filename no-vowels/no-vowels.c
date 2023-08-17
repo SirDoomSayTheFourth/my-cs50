@@ -6,10 +6,10 @@
 #include <cs50.h>
 #include <stdio.h>
 
-function
+string leetify(string argva)
 
 int main(int argc, string argv[])
 {
-    int leet =
-    printf(s);
+    int leet = leetify(argv[1]);
+    printf("%s", leet);
 }
