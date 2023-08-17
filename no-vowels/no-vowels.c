@@ -13,3 +13,7 @@ int main(int argc, string argv[])
     int leet = leetify(argv[1]);
     printf("%s", leet);
 }
+string leetify(string argva)
+{
+    for (int i = 0; )
+}
