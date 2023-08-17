@@ -27,18 +27,18 @@ int main(void)
 // TODO: complete the calc_hours function
 float calc_hours(int hours[], int weeks, char output)
 {
-    float sum = 0;
-   for (int b = 0; b < weeks; b++)
-   {
-      sum = sum + hours[b];
-   }
-   if (output == 'A')
-   {
-      sum = sum / weeks;
-      return sum;
-   }
-   else
-   {
-    return sum;
-   }
+    float  sum = 0;
+    for (int b = 0; b < weeks; b++)
+    {
+        sum = sum + hours[b];
+    }
+    if (output == 'A')
+    {
+        sum = sum / weeks;
+        return sum;
+    }
+    else
+    {
+        return sum;
+    }
 }
