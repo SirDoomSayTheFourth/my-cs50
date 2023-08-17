@@ -15,5 +15,8 @@ int main(int argc, string argv[])
 }
 string leetify(string argva)
 {
-    for (int i = 0; argva[i] != '0')
+    for (int i = 0; argva[i] != '\0'; i++)
+    {
+        switch
+    }
 }
