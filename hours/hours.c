@@ -30,7 +30,7 @@ float calc_hours(int hours[], int weeks, char output)
     int sum = 0;
    for (int b = 0; b < weeks; b++)
    {
-      sum = sum + hours{weeks};
+      sum = sum + hours[weeks];
    }
    if (output == "A")
    {
