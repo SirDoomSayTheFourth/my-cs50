@@ -32,4 +32,8 @@ float calc_hours(int hours[], int weeks, char output)
    {
       sum += hours{weeks};
    }
+   if (output == "A")
+   {
+      sum == sum 
+   }
 }
