@@ -8,5 +8,5 @@
 
 int main(int argc, string argv[])
 {
-    
+    string leet = get_string("harhar");
 }
