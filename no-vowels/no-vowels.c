@@ -6,7 +6,10 @@
 #include <cs50.h>
 #include <stdio.h>
 
+function
+
 int main(int argc, string argv[])
 {
-    string leet = get_string("harhar");
+    int leet =
+    printf(s);
 }
