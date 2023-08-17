@@ -11,7 +11,7 @@ string leetify(string argva);
 int main(int argc, string argv[])
 {
     string leet = leetify(argv[1]);
-    printf("%s", leet);
+    printf("%s\n", leet);
 }
 string leetify(string argva)
 {
@@ -20,21 +20,21 @@ string leetify(string argva)
         switch(argva[i])
         {
             case 'a':
-            argva[i] = "6"
+            argva[i] = '6';
              break;
             case 'e':
-            argva[i] = "3"
+            argva[i] = '3';
              break;
             case 'i':
-            argva[i] = "1"
+            argva[i] = '1';
              break;
             case 'o':
-            argva[i] = "0"
+            argva[i] = '0';
              break;
               default:
               break;
         }
 
     }
-    return argva
+    return argva;
 }
