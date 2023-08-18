@@ -20,8 +20,18 @@ int main(void)
     int score2 = tolower(compute_score(word2, LETTERS, POINTS));
 
     // TODO: Print the winner
-    printf("%i\n", score1);
-    printf("%i\n", score2);
+    if (score1 > score2)
+    {
+        printf("PLAYER 1 WINS");
+    }
+    else if (score1 < score2)
+    {
+       printf("PLAYER 2 WINS");
+    }
+    else
+    {
+       printf("tie");
+    }
 }
 
 int compute_score(string word, char letters[], int points[])
@@ -31,9 +41,8 @@ int compute_score(string word, char letters[], int points[])
     {
         for (int b = 0; b < 26; b++)
         {
-            if (word[b] == letters[b])
+            if (word[i] == letters[b])
             {
-                printf("dar");
                 score = score + points[b];
             }
         }
