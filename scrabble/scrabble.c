@@ -29,13 +29,11 @@ int compute_score(string word, char letters[], int points[])
     int score = 0;
     for (int i = 0; word[i] != '\0'; i++)
     {
-        printf("har");
         for (int b = 0; b < 26; b++)
         {
-            printf("har");
             if (word[b] == letters[b])
             {
-                printf("har");
+                printf("dar");
                 score = score + points[b];
             }
         }
