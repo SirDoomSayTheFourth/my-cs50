@@ -32,7 +32,6 @@ int main(void)
     {
        printf("tie");
     }
-    printf("%i vs %i", score1, score2);
 }
 
 int compute_score(string word, char letters[], int points[])
@@ -42,7 +41,7 @@ int compute_score(string word, char letters[], int points[])
     {
         for (int b = 0; b < 26; b++)
         {
-            if (isupper word[i])
+            if (isupper(word[i]))
             {
                word[i] = tolower(word[i]);
             }
