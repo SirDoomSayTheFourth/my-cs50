@@ -32,6 +32,7 @@ int main(void)
     {
        printf("tie");
     }
+    printf("%i vs %i", score1, score2);
 }
 
 int compute_score(string word, char letters[], int points[])
