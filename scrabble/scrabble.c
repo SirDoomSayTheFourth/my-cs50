@@ -42,7 +42,10 @@ int compute_score(string word, char letters[], int points[])
     {
         for (int b = 0; b < 26; b++)
         {
-            if 
+            if (isupper word[i])
+            {
+               word[i] = tolower(word[i]);
+            }
             if (word[i] == letters[b])
             {
                 score = score + points[b];
