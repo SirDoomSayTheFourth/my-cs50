@@ -1,5 +1,5 @@
-#include <ctype.h>
 #include <cs50.h>
+#include <ctype.h>
 #include <stdio.h>
 #include <string.h>
 
@@ -13,22 +13,22 @@ int main(void)
     string word1 = get_string("Player 1: ");
     string word2 = get_string("Player 2: ");
     int POINTS[] = {1, 3, 3, 2, 1, 4, 2, 4, 1, 8, 5, 1, 3, 1, 1, 3, 10, 1, 1, 1, 1, 4, 4, 8, 4, 10};
-    char LETTERS[] = {'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z'};
+    char LETTERS[] = {'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm',
+                      'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z'};
     int score1 = compute_score(word1, LETTERS, POINTS);
     int score2 = compute_score(word2, LETTERS, POINTS);
 
-    
     if (score1 > score2)
     {
         printf("Player 1 wins");
     }
     else if (score1 < score2)
     {
-       printf("Player 2 wins");
+        printf("Player 2 wins");
     }
     else
     {
-       printf("tie");
+        printf("tie");
     }
 }
 
@@ -41,14 +41,13 @@ int compute_score(string word, char letters[], int points[])
         {
             if (isupper(word[i]))
             {
-               word[i] = tolower(word[i]);
+                word[i] = tolower(word[i]);
             }
             if (word[i] == letters[b])
             {
                 score = score + points[b];
             }
         }
-
     }
     return score;
 }
