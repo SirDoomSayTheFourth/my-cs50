@@ -42,6 +42,7 @@ int compute_score(string word, char letters[], int points[])
     {
         for (int b = 0; b < 26; b++)
         {
+            if 
             if (word[i] == letters[b])
             {
                 score = score + points[b];
