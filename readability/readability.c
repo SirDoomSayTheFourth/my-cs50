@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <ctype.h>
 int calcgrade(string text);
-bool ismark(string text);
+bool issent(char charc);
 
 int main(void)
 {
@@ -23,7 +23,7 @@ int calcgrade(string text)
       {
         letters++;
       }
-      else if (ismark(text[i]))
+      else if (issent(text[i]) = true)
       {
         sentences++;
       }
@@ -38,4 +38,9 @@ int calcgrade(string text)
     index = 0.0588 * (letters/words * 100) - 0.296 * (sentences/words * 100) - 15.8;
     return index;
 
+}
+bool issent(char charc);
+{
+    bool issentence;
+    if (charc == '!'||charc == '.'||charc == '?'||charc == '!')
 }
