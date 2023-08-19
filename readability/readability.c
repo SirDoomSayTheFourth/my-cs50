@@ -9,6 +9,7 @@ int main(void)
 {
     string text = get_string("Text: ");
     int grade = calcgrade(text);
+    if (grade < 0)
     printf("%i\n", grade);
 
 }
