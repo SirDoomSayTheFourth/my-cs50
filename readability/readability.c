@@ -14,7 +14,7 @@ int calcgrade(string text)
     int letters = 0;
     int sentences = 0;
     int words = 0;
-    int index
+    int index;
     for (int i = 0; text[i] != '\0'; i++)
     {
       if (isalpha(text[i]))
@@ -31,5 +31,5 @@ int calcgrade(string text)
       }
     }
     index = 0.0588 * (letters/words * 100) - 0.296 * (sentences/words * 100) - 15.8;
-    
+
 }
