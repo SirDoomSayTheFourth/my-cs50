@@ -12,7 +12,7 @@ int count_letters(string text)
     int letters;
     for (int i = 0; text[i] != '\0'; i++)
     {
-       printf("%i", i);
+       
     }
     return letters;
 }
