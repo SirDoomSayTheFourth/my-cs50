@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 #include <ctype.h>
-int calcgrade(string text);
+float calcgrade(string text);
 bool issent(char charc);
 
 int main(void)
@@ -11,7 +11,7 @@ int main(void)
     printf("%f\n", grade);
 
 }
-int calcgrade(string text)
+float calcgrade(string text)
 {
     int letters = 0;
     int sentences = 0;
