@@ -7,7 +7,7 @@ int main(void)
 {
     string text = get_string("Text: ");
     int grade = calcgrade(text);
-    printf("%i", grade);
+    printf("%i\n", grade);
 
 }
 int calcgrade(string text)
@@ -31,6 +31,9 @@ int calcgrade(string text)
         words++;
       }
     }
+    printf("%i lets \n", letters);
+  printf("%i sents \n", sentences);
+    printf("%i words: \n", words);
     index = 0.0588 * (letters/words * 100) - 0.296 * (sentences/words * 100) - 15.8;
     return index;
 
