@@ -8,3 +8,9 @@ int main(void)
     int letterscount =
 }
 int count_letters(string text)
+{
+    for (int i = 0; word[i] != '\0'; i++)
+    {
+       printf("1")
+    }
+}
