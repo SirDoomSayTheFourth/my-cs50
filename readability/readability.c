@@ -23,7 +23,7 @@ int calcgrade(string text)
       {
         letters++;
       }
-      else if (issent(text[i]) = true)
+      else if (issent(text[i]) == true)
       {
         sentences++;
       }
@@ -39,8 +39,16 @@ int calcgrade(string text)
     return index;
 
 }
-bool issent(char charc);
+bool issent(char charc)
 {
     bool issentence;
-    if (charc == '!'||charc == '.'||charc == '?'||charc == '!')
+    if (charc == '!'||charc == '.'||charc == '?')
+    {
+        issentence = true;
+    }
+    else
+    {
+        issentence = false;
+    }
+    return issentence;
 }
