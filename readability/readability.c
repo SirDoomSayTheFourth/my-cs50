@@ -26,9 +26,9 @@ int main(void)
 }
 int calcgrade(string text)
 {
-    int letters = 0;
-    int sentences = 0;
-    int words = 0;
+    float letters = 0;
+    float sentences = 0;
+    float words = 0;
     float index;
     for (int i = 0; text[i] != '\0'; i++)
     {
