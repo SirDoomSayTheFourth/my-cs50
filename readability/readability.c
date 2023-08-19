@@ -22,7 +22,7 @@ int calcgrade(string text)
       {
         letters++;
       }
-      else if (int ispunct(text[i]))
+      else if (ispunct(text[i]))
       {
         sentences++;
       }
