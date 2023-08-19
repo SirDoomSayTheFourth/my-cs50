@@ -6,14 +6,15 @@ int calcgrade(string text);
 int main(void)
 {
     string text = get_string("Text: ");
-    int grade = count_letters(text);
-    int sentcount = count_sentences(text);
+    int grade = calcgrade(text);
+
 }
 int calcgrade(string text)
 {
     int letters = 0;
     int sentences = 0;
     int words = 0;
+    int index
     for (int i = 0; text[i] != '\0'; i++)
     {
       if (isalpha(text[i]))
@@ -29,4 +30,5 @@ int calcgrade(string text)
         words++;
       }
     }
+    index = 0.0588 * (letters/words * 100) - 0.296 * (sentences/words * 100) - 15.8
 }
