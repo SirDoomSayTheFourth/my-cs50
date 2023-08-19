@@ -46,8 +46,19 @@ int calcgrade(string text)
       }
     }
     words++;
-
     index = 0.0588 * (letters/words * 100) - 0.296 * (sentences/words * 100) - 15.8;
+    if (index > 1 && index < 16)
+    {
+        index = round(index);
+    }
+    else if (index < 1)
+    {
+       index = 0;
+    }
+    else if (index > 16)
+    {
+       index = 17;
+    }
     return index;
 
 }

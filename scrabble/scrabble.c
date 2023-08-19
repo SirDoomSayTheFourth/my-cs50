@@ -51,3 +51,4 @@ int compute_score(string word, char letters[], int points[])
     }
     return score;
 }
+
