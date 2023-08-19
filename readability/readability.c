@@ -2,17 +2,17 @@
 #include <stdio.h>
 #include <ctype.h>
 #include <math.h>
-float calcgrade(string text);
+int calcgrade(string text);
 bool issent(char charc);
 
 int main(void)
 {
     string text = get_string("Text: ");
-    float grade = calcgrade(text);
-    printf("%f\n", grade);
+    int grade = calcgrade(text);
+    printf("%i\n", grade);
 
 }
-float calcgrade(string text)
+int calcgrade(string text)
 {
     int letters = 0;
     int sentences = 0;
@@ -35,6 +35,7 @@ float calcgrade(string text)
     }
     words++;
     index = 0.0588 * (letters/words * 100) - 0.296 * (sentences/words * 100) - 15.8;
+    round(index);
     return index;
 
 }
