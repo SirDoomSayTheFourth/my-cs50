@@ -1,6 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 #include <ctype.h>
+#include <math.h>
 float calcgrade(string text);
 bool issent(char charc);
 
