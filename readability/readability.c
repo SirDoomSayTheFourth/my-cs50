@@ -9,13 +9,13 @@ int main(void)
 {
     string text = get_string("Text: ");
     int grade = calcgrade(text);
-    if (grade < 0)
+    if (grade < 1)
     {
-        printf("Before Grade 1");
+        printf("Before Grade 1\n");
     }
     else if (16 < grade)
     {
-       printf("Grade 16+");
+       printf("Grade 16+\n");
     }
     else
     {
