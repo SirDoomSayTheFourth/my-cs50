@@ -5,12 +5,12 @@ int count_letters(string text);
 int main(void)
 {
     string text = get_string("Text: ");
-    int letterscount = count_letters(text)
+    int letterscount = count_letters(text);
 }
 int count_letters(string text)
 {
     for (int i = 0; text[i] != '\0'; i++)
     {
-       printf("%i", i)
+       printf("%i", i);
     }
 }
