@@ -2,6 +2,7 @@
 #include <stdio.h>
 #include <ctype.h>
 int calcgrade(string text);
+bool ismark(string text);
 
 int main(void)
 {
@@ -22,7 +23,7 @@ int calcgrade(string text)
       {
         letters++;
       }
-      else if (ispunct(text[i]))
+      else if (ismark(text[i]))
       {
         sentences++;
       }
