@@ -10,7 +10,18 @@ int main(void)
     string text = get_string("Text: ");
     int grade = calcgrade(text);
     if (grade < 0)
-    printf("%i\n", grade);
+    {
+        printf("Before Grade 1");
+    }
+    else if (16 < grade)
+    {
+       printf("Grade 16+");
+    }
+    else
+    {
+        printf("Grade:%i\n", grade);
+    }
+
 
 }
 int calcgrade(string text)
@@ -36,8 +47,19 @@ int calcgrade(string text)
     }
     words++;
     index = 0.0588 * (letters/words * 100) - 0.296 * (sentences/words * 100) - 15.8;
-    if (index > 1 || index < 16)
-    index = round(index);
+    if (index > 1 && index < 16)
+    {
+        index = round(index);
+    }
+    else if (index < 1)
+    {
+       index = 0;
+    }
+    else if (index > 16)
+    {
+       index = 17;
+    }
+
     return index;
 
 }
