@@ -27,11 +27,12 @@ int calcgrade(string text)
       {
         sentences++;
       }
-      else
+      else if(text[i] == ' ')
       {
         words++;
       }
     }
+    words++;
     printf("%i lets \n", letters);
   printf("%i sents \n", sentences);
     printf("%i words: \n", words);
