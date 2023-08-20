@@ -113,12 +113,13 @@ int main(int argc, string argv[])
 
 string get_guess(int wordsize)
 {
+    int length;
     do
     {
         string guess = get_string("Input a %i-letter word", wordsize);
-        int length = strlen(guess);
+         length = strlen(guess);
     }
-    while (wordsize != length)
+    while (wordsize != length);
 
 
     // ensure users actually provide a guess that is the correct length
