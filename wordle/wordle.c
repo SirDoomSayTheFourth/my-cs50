@@ -82,7 +82,7 @@ int main(int argc, string argv[])
 
         for (int i = 0; i < wordsize; i++)
         {
-            status[i] = check_word(guess[i]);
+            status[i] = WRONG;
         }
 
         // set all elements of status array initially to 0, aka WRONG
