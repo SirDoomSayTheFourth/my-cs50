@@ -146,14 +146,15 @@ int check_word(string guess, int wordsize, int status[], string choice)
         {
             if (lettercheck == choice[b])
             {
-                status[i] = CLOSE;
-                score += CLOSE;
-            }
-            if (lettercheck == choice[b] && i == b)
-            {
                 status[i] = EXACT;
                 score += EXACT;
                 break;
+
+            }
+            else if (lettercheck == choice[b] && i == b)
+            {
+                status[i] = CLOSE;
+                score += CLOSE;
             }
         }
     }
