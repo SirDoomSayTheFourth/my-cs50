@@ -114,9 +114,10 @@ int main(int argc, string argv[])
 string get_guess(int wordsize)
 {
     int length;
+    string guess;
     do
     {
-        string guess = get_string("Input a %i-letter word", wordsize);
+         guess = get_string("Input a %i-letter word", wordsize);
          length = strlen(guess);
     }
     while (wordsize != length);
