@@ -70,7 +70,8 @@ int main(int argc, string argv[])
     // print greeting, using ANSI color codes to demonstrate
     printf(GREEN"This is WORDLE50"RESET"\n");
     printf("You have %i tries to guess the %i-letter word I'm thinking of\n", guesses, wordsize);
-    
+    printf("%s\n", choice);
+
 
     // main game loop, one iteration for each guess
     for (int i = 0; i < guesses; i++)
@@ -176,18 +177,21 @@ void print_word(string guess, int wordsize, int status[])
     // TODO #6
     for(int i = 0; i < wordsize; i++)
     {
-      switch status[i]
-      case EXACT:
-        printf(GREEN"%c"RESET, guess[i]);
-        break;
+      switch (status[i])
+      {
+          case EXACT:
+             printf(GREEN"%c"RESET, guess[i]);
+             break;
 
-     case CLOSE:
-       printf(YELLOW"%c"RESET, guess[i]);
-        break;
+          case CLOSE:
+              printf(YELLOW"%c"RESET, guess[i]);
+              break;
 
-     default:
-        printf(RED"%c"RESET, guess[i]);
-        break;
+           default:
+              printf(RED"%c"RESET, guess[i]);
+              break;
+      }
+
 
 
     }
