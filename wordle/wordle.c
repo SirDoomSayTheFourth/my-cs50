@@ -35,7 +35,7 @@ int main(int argc, string argv[])
 
     int wordsize = atoi(argv[1]);
 
-    if (wordsize > 8 || wordsize < 4 || argc > 1)
+    if (wordsize > 8 || wordsize < 4 || argc > 2)
     {
         printf("Error: wordsize must be either 5, 6, 7, or 8\n");
         return 1;
