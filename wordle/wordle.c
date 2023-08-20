@@ -27,7 +27,7 @@ int main(int argc, string argv[])
 {
     // ensure proper usage
     // TODO #1
-    if (argv[1] == NULL || argc > 1)
+    if (argv[1] == NULL)
     {
         printf("usage: ./wordle wordsize\n");
         return 1;
@@ -35,7 +35,7 @@ int main(int argc, string argv[])
 
     int wordsize = atoi(argv[1]);
 
-    if (wordsize > 8 || wordsize < 4)
+    if (wordsize > 8 || wordsize < 4 || argc > 1)
     {
         printf("Error: wordsize must be either 5, 6, 7, or 8\n");
         return 1;
