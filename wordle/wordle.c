@@ -79,11 +79,13 @@ int main(int argc, string argv[])
 
         // array to hold guess status, initially set to zero
         int status[wordsize];
-
-        for (int b = 0; b < wordsize; b++)
-        {
-            status[b] = WRONG;
-        }
+        if (i == 0)
+        (
+            for (int b = 0; b < wordsize; b++)
+             {
+                 status[b] = WRONG;
+             }
+        )
 
         // set all elements of status array initially to 0, aka WRONG
         // TODO #4
@@ -133,7 +135,14 @@ int check_word(string guess, int wordsize, int status[], string choice)
 {
     int score = 0;
     char letterchecked;
-    for (int i = 0; i < wordsize)
+    for (int i = 0; i < wordsize; i++)
+    {
+        letterchecked = guess[i];
+        for (int b = 0; b < wordsize; b++)
+        {
+            
+        }
+    }
 
     // compare guess to choice and score points as appropriate, storing points in status
     // TODO #5
