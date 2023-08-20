@@ -140,9 +140,15 @@ int check_word(string guess, int wordsize, int status[], string choice)
         letterchecked = guess[i];
         for (int b = 0; b < wordsize; b++)
         {
-            if (letterchecked == choice[b])
+            if (letterchecked == choice[b] && i == b)
             {
-                score += RIGHT; 
+                score += EXACT;
+                break;
+            }
+            else if (letterchecked == choice[b])
+            {
+                score += CLOSE;
+                break;
             }
         }
     }
