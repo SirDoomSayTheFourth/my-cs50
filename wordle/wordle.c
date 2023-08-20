@@ -94,6 +94,7 @@ int main(int argc, string argv[])
         int score = check_word(guess, wordsize, status, choice);
 
         printf("Guess %i: ", i + 1);
+        printf("")
 
         // Print the guess
         print_word(guess, wordsize, status);
