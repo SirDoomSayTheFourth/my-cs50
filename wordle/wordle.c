@@ -132,6 +132,8 @@ string get_guess(int wordsize)
 int check_word(string guess, int wordsize, int status[], string choice)
 {
     int score = 0;
+    char letterchecked;
+    for (int i = 0; i < wordsize)
 
     // compare guess to choice and score points as appropriate, storing points in status
     // TODO #5
