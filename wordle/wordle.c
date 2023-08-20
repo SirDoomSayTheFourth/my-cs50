@@ -71,7 +71,6 @@ int main(int argc, string argv[])
     // print greeting, using ANSI color codes to demonstrate
     printf(GREEN"This is WORDLE50"RESET"\n");
     printf("You have %i tries to guess the %i-letter word I'm thinking of\n", guesses, wordsize);
-    printf("%s\n", choice);
 
 
     // main game loop, one iteration for each guess
