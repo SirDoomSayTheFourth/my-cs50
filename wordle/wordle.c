@@ -33,7 +33,7 @@ int main(int argc, string argv[])
         return 1;
     }
 
-    int wordsize = argv[1];
+    int wordsize = (int)argv[1];
 
     if (wordsize > 8 || wordsize < 4)
     {
