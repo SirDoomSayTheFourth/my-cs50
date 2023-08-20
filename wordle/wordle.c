@@ -27,6 +27,11 @@ int main(int argc, string argv[])
 {
     // ensure proper usage
     // TODO #1
+    if (argv[1] == NULL)
+    {
+        printf("Error opening file %s.\n", wl_filename);
+        return 1;
+    }
 
     int wordsize = 0;
 
@@ -79,7 +84,7 @@ int main(int argc, string argv[])
         int score = check_word(guess, wordsize, status, choice);
 
         printf("Guess %i: ", i + 1);
-        
+
         // Print the guess
         print_word(guess, wordsize, status);
 
