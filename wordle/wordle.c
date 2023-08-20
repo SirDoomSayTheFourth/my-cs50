@@ -94,7 +94,7 @@ int main(int argc, string argv[])
         int score = check_word(guess, wordsize, status, choice);
 
         printf("Guess %i: ", i + 1);
-        printf("")
+
 
         // Print the guess
         print_word(guess, wordsize, status);
@@ -143,12 +143,12 @@ int check_word(string guess, int wordsize, int status[], string choice)
         {
             if (lettercheck == choice[b])
             {
-                status[i] == CLOSE;
+                status[i] = CLOSE;
                 score += CLOSE;
             }
             if (lettercheck == choice[b] && i == b)
             {
-                status[i] == EXACT;
+                status[i] = EXACT;
                 score += EXACT;
                 break;
             }
