@@ -134,18 +134,18 @@ string get_guess(int wordsize)
 int check_word(string guess, int wordsize, int status[], string choice)
 {
     int score = 0;
-    char letterchecked;
+    char lettercheck;
     for (int i = 0; i < wordsize; i++)
     {
-        letterchecked = guess[i];
+        lettercheck = guess[i];
         for (int b = 0; b < wordsize; b++)
         {
-            if (letterchecked == choice[b] && i == b)
+            if (lettercheck == choice[b] && i == b)
             {
                 score += EXACT;
                 break;
             }
-            else if (letterchecked == choice[b])
+            else if (lettercheck == choice[b])
             {
                 score += CLOSE;
                 break;
