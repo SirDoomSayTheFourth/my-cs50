@@ -192,7 +192,7 @@ void print_word(string guess, int wordsize, int status[])
               break;
       }
     }
-    printf("");
+    printf("\n");
     return;
 }
 
