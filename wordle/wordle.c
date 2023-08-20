@@ -107,12 +107,13 @@ int main(int argc, string argv[])
         if (score == EXACT * wordsize)
         {
             won = true;
+            finalscore = score;
             break;
         }
-
+        finalscore = score;
     }
 
-   if (score == EXACT * wordsize)
+   if (finalscore == EXACT * wordsize)
     {
         printf("YOU WON!!!!!");
     }
