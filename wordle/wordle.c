@@ -117,7 +117,7 @@ string get_guess(int wordsize)
     string guess;
     do
     {
-         guess = get_string("Input a %i-letter word", wordsize);
+         guess = get_string("Input a %i-letter word: ", wordsize);
          length = strlen(guess);
     }
     while (wordsize != length);
