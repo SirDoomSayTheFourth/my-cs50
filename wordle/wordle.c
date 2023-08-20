@@ -100,6 +100,7 @@ int main(int argc, string argv[])
 
         // Print the guess
         print_word(guess, wordsize, status);
+        printf("score %i", score);
 
         // if they guessed it exactly right, set terminate loop
         if (score == EXACT * wordsize)
