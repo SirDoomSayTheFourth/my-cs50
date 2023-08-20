@@ -110,6 +110,15 @@ int main(int argc, string argv[])
         }
     }
 
+    if (score == EXACT * wordsize)
+    {
+        printf("YOU WON!!!!!");
+    }
+    else
+    {
+        printf("the correct word was: %s", choice);
+    }
+
     // Print the game's result
     // TODO #7
 
