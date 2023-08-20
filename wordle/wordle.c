@@ -162,6 +162,7 @@ int check_word(string guess, int wordsize, int status[], string choice)
             {
                 status[i] = CLOSE;
                 score += CLOSE;
+                break;
 
             }
         }
