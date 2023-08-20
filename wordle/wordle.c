@@ -80,9 +80,9 @@ int main(int argc, string argv[])
         // array to hold guess status, initially set to zero
         int status[wordsize];
 
-        for (int i = 0; i < wordsize; i++)
+        for (int b = 0; b < wordsize; b++)
         {
-            status[i] = WRONG;
+            status[b] = WRONG;
         }
 
         // set all elements of status array initially to 0, aka WRONG
