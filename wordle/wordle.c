@@ -27,7 +27,7 @@ int main(int argc, string argv[])
 {
     // ensure proper usage
     // TODO #1
-    if (argv[1] == NULL)
+    if (argv[1] == NULL || argc > 1)
     {
         printf("usage: ./wordle wordsize\n");
         return 1;
