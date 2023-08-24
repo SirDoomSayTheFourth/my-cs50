@@ -58,7 +58,7 @@ int main(void)
 
     for (int i = 0; i < NUM_CITIES - 1; i++)
     {
-        //printf("%s: %i\n", temps[i].city, temps[i].temp);
+        printf("%s: %i\n", temps[i].city, temps[i].temp);
     }
 }
 
@@ -66,19 +66,21 @@ int main(void)
 void sort_cities(void)
 {
     int lowest = 0;
-    for (int b = 0; b < 9; b++)
+    for (int b = 0; b < 10; b++)
     {
-        for (int i = b; i < 9; i++)
+        lowest = b;
+        for (int i = b; i < 10; i++)
         {
+
           if (temps[lowest].temp > temps[i].temp)
             {
                 lowest = i;
              }
          }
-         printf("%i\n", lowest);
             temps[10] = temps[lowest];
-             temps[lowest] = temps[b];
-             temps[b] = temps[10];
+             temps[lowest] = temps[9 - b];
+             temps[9 - b] = temps[10];
+
     }
 
 }
