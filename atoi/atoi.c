@@ -20,6 +20,7 @@ int main(void)
     }
 
     // Convert string to int
+    int newballs
     printf("%i\n", convert(input, 0));
 }
 
@@ -37,5 +38,5 @@ int convert(string input, int balls)
         placeholder = placeholder * pow(10, length - balls);
         numb = placeholder + convert(input, balls);
     }
-  return numb + 3;
+  return numb;
 }
