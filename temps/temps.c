@@ -62,5 +62,11 @@ int main(void)
 // TODO: Sort cities by temperature in descending order
 void sort_cities(void)
 {
-    for (i = 0; )
+    for (int i = 0; i < 9; i++ )
+    {
+        for (int b = i; b < 9; b++)
+        {
+            if (temps[b] >)
+        }
+    }
 }
