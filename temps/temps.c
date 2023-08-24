@@ -71,7 +71,7 @@ void sort_cities(void)
         swaps = 0;
         for (int i = 0; i < 8; i++)
         {
-          if (temps[i] > temps[i + 1])
+          if (temps[i].temp > temps[i + 1].temp)
             {
              temps[10] = temps[i + 1];
              temps [i + 1] = temps[i];
