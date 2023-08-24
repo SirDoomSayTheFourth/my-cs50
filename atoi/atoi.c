@@ -20,14 +20,14 @@ int main(void)
     }
 
     // Convert string to int
-    printf("%i", convert(input, 0));
+    printf("%i\n", convert(input, 0));
 }
 
 int convert(string input, int balls)
 {
     int length = strlen(input);
     int placeholder = 0;
-    numb
+    int numb = 0;
 
     if (balls < length)
     {
