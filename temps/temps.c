@@ -66,9 +66,9 @@ int main(void)
 void sort_cities(void)
 {
     int lowest = 0;
-    for (int b = 0; b < 10; b++)
+    for (int b = 0; b < 9; b++)
     {
-        for (int i = b; i < 10; i++)
+        for (int i = b; i < 9; i++)
         {
           if (temps[lowest].temp > temps[i].temp)
             {
@@ -76,9 +76,9 @@ void sort_cities(void)
              }
          }
          printf("%i\n", lowest);
-            temps[10] = temps[b];
-             temps[b] = temps[lowest];
-             temps[lowest] = temps[10];
+            temps[10] = temps[lowest];
+             temps[lowest] = temps[b];
+             temps[b] = temps[10];
     }
 
 }
