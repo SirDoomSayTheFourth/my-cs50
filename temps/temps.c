@@ -71,11 +71,10 @@ void sort_cities(void)
 
         for (int b = i; b < 9; b++)
         {
-            swaps = 0
 
-            if (temps[current] > temps[current + b])
+            if (temps[current] > temps[current + 1])
             {
-                current++;
+                current += 1;
                 swaps++;
             }
             else
