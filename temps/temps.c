@@ -20,34 +20,34 @@ void sort_cities(void);
 int main(void)
 {
     temps[0].city = "Austin";
-    temps[0].temp = 97;
+    temps[0].temp = 21;
 
     temps[1].city = "Boston";
-    temps[1].temp = 82;
+    temps[1].temp = 852;
 
     temps[2].city = "Chicago";
-    temps[2].temp = 85;
+    temps[2].temp = 1;
 
     temps[3].city = "Denver";
-    temps[3].temp = 90;
+    temps[3].temp = 13;
 
     temps[4].city = "Las Vegas";
-    temps[4].temp = 105;
+    temps[4].temp = 32;
 
     temps[5].city = "Los Angeles";
-    temps[5].temp = 82;
+    temps[5].temp = 64;
 
     temps[6].city = "Miami";
     temps[6].temp = 97;
 
     temps[7].city = "New York";
-    temps[7].temp = 85;
+    temps[7].temp = 42;
 
     temps[8].city = "Phoenix";
-    temps[8].temp = 107;
+    temps[8].temp = 12;
 
     temps[9].city = "San Francisco";
-    temps[9].temp = 66;
+    temps[9].temp = 32;
 
     temps[10].city = "placeholder";
     temps[10].temp = 1;
@@ -71,7 +71,7 @@ void sort_cities(void)
         swaps = 0;
         for (int i = 0; i < 9; i++)
         {
-          if (temps[i].temp > temps[i + 1].temp)
+          if (temps[i].temp < temps[i + 1].temp)
             {
              temps[10] = temps[i + 1];
              temps[i + 1] = temps[i];
