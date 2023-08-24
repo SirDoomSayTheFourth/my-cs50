@@ -4,7 +4,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-#define NUM_CITIES ``
+#define NUM_CITIES 11
 
 typedef struct
 {
@@ -66,16 +66,16 @@ int main(void)
 void sort_cities(void)
 {
     int swaps = 0;
-    for (int b = 0; b = 0 || swaps > 0; b++;)
+    for (int b = 0; b == 0 || swaps > 0; b++)
     {
         swaps = 0;
         for (int i = 0; i < 8; i++)
         {
           if (temps[i] > temps[i + 1])
             {
-             temps[10] = temps[i + 1]
-             temps [i + 1] = temps[i]
-             temps [i] = temps [i + 1]
+             temps[10] = temps[i + 1];
+             temps [i + 1] = temps[i];
+             temps [i] = temps [i + 1];
              swaps++;
              }
           }
