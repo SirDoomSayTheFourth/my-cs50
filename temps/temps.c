@@ -70,7 +70,7 @@ void sort_cities(void)
     {
         for (int i = b; i < 10; i++)
         {
-          if (temps[i].temp < temps[i + 1].temp)
+          if (temps[lowest].temp > temps[i].temp)
             {
                 lowest = i;
              }
@@ -80,7 +80,5 @@ void sort_cities(void)
              temps[b] = temps[lowest];
              temps[lowest] = temps[10];
     }
-
-
 
 }
