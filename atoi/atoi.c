@@ -39,5 +39,5 @@ int convert(string input, int balls)
         placeholder = placeholder * pow(10, length - balls);
         numb = placeholder + convert(input, balls);
     }
-  return numb;
+    return numb;
 }
