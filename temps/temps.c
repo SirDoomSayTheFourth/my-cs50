@@ -63,18 +63,22 @@ int main(void)
 void sort_cities(void)
 {
     int repeat = 0;
-    int swaps = 0;
+    int current = 0;
+    int swaps = 1;
 
     for (int i = 0; i < 9; i++ )
     {
-        swaps = 0;
+
         for (int b = i; b < 9; b++)
         {
-            if (temps[repeat] > temps[repeat + 1])
+            swaps = 0
+
+            if (temps[current] > temps[current + b])
             {
-                repeat++;
-                swaps
+                current++;
+                swaps++;
             }
+            else
         }
     }
 }
