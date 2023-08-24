@@ -31,7 +31,7 @@ int convert(string input)
 
     for (int i = 0; i < length; i++)
     {
-        numb = input[length - i] - 0
+        numb = input[(length - i)] - 0
         convert(input);
         printf
 
