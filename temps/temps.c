@@ -49,6 +49,9 @@ int main(void)
     temps[9].city = "San Francisco";
     temps[9].temp = 66;
 
+    temps[10].city = "placeholder";
+    temps[10].temp = 1;
+
     sort_cities();
 
     printf("\nAverage July Temperatures by City\n\n");
@@ -62,20 +65,13 @@ int main(void)
 // TODO: Sort cities by temperature in descending order
 void sort_cities(void)
 {
-    int repeat = 0;
-    int current = 0;
-    int swaps = 1;
-
-    for (int i = 0; i < 9; i++ )
+    for (int i = 0; ;i++)
     {
-
-        for (int b = i; b < 9; b++)
+        if (temps[i] > temps[i + 1])
         {
-            if (temps[current] > temps[current + 1])
-            {
-                current += 1;
-                
-            }
+           temps[10] = temps[i + 1]
+           temps [i + 1] = temps[i]
+           temps
         }
     }
 }
