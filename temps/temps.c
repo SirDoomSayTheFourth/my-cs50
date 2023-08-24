@@ -70,7 +70,7 @@ void sort_cities(void)
     for (int b = 0; b < 9; b++)
     {
         swaps = 0;
-        for (int i = 0; i < 9; i++)
+        for (int i = b; i < 9; i++)
         {
           if (temps[i].temp < temps[i + 1].temp)
             {
