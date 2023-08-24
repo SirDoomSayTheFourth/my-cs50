@@ -33,7 +33,7 @@ int convert(string input, int balls)
         numb = input[(length - balls)] - 0;
         balls++;
         convert(input, balls);
-        
+        numb = numb * 10^(length -  balls)
     }
-  return i;
+  return numb;
 }
