@@ -56,7 +56,7 @@ int main(void)
 
     printf("\nAverage July Temperatures by City\n\n");
 
-    for (int i = 0; i < NUM_CITIES; i++)
+    for (int i = 0; i < NUM_CITIES - 1; i++)
     {
         printf("%s: %i\n", temps[i].city, temps[i].temp);
     }
@@ -69,13 +69,13 @@ void sort_cities(void)
     for (int b = 0; b == 0 || swaps > 0; b++)
     {
         swaps = 0;
-        for (int i = 0; i < 8; i++)
+        for (int i = 0; i < 9; i++)
         {
           if (temps[i].temp > temps[i + 1].temp)
             {
              temps[10] = temps[i + 1];
              temps[i + 1] = temps[i];
-             temps[i] = temps[i + 1];
+             temps[i] = temps[10];
              swaps++;
              }
           }
