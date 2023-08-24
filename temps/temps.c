@@ -4,7 +4,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-#define NUM_CITIES 10
+#define NUM_CITIES ``
 
 typedef struct
 {
@@ -65,13 +65,22 @@ int main(void)
 // TODO: Sort cities by temperature in descending order
 void sort_cities(void)
 {
-    for (int i = 0; ;i++)
+    int swaps = 0;
+    for (int b = 0; b = 0 || swaps > 0; b++;)
     {
-        if (temps[i] > temps[i + 1])
+        swaps = 0;
+        for (int i = 0; i < 8; i++)
         {
-           temps[10] = temps[i + 1]
-           temps [i + 1] = temps[i]
-           temps [i] = temps [i + 1
-        }
+          if (temps[i] > temps[i + 1])
+            {
+             temps[10] = temps[i + 1]
+             temps [i + 1] = temps[i]
+             temps [i] = temps [i + 1]
+             swaps++;
+             }
+          }
     }
+
+
+
 }
