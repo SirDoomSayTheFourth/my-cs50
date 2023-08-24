@@ -4,7 +4,7 @@
 #include <stdio.h>
 #include <string.h>
 
-int convert(string input);
+int convert(string input, int balls);
 
 int main(void)
 {
@@ -26,14 +26,14 @@ int main(void)
 int convert(string input, int balls)
 {
     int length = strlen(input);
-    int numb;
+    int placeholder = 0;
 
     if (balls < length)
     {
         numb = input[(length - balls)] - 0;
         balls++;
         convert(input, balls);
-        numb = numb * 10^(length -  balls)
+        numb = numb * 10^(length -  balls);
     }
   return numb;
 }
