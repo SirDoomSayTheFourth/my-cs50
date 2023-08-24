@@ -32,9 +32,9 @@ int convert(string input, int balls)
     if (balls < length)
     {
         placeholder = input[(length - balls)] - 0;
+        placeholder = placeholder * 10^(length - balls);
         balls++;
         convert(input, balls);
-        placeholder = placeholder * 10^(length -  balls);
         numb += placeholder;
     }
   return numb;
