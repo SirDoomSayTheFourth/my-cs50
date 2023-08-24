@@ -66,7 +66,7 @@ void sort_cities(void)
     {
         for (int b = i; b < 9; b++)
         {
-            if (temps[b] <)
+            if (temps[b] < temps[b +1])
         }
     }
 }
