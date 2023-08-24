@@ -20,8 +20,9 @@ int main(void)
     }
 
     // Convert string to int
-    int newballs
-    printf("%i\n", convert(input, 0));
+    int newballs = convert(input, 0);
+    newballs += 3;
+    printf("%i\n", newballs);
 }
 
 int convert(string input, int balls)
