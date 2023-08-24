@@ -27,13 +27,15 @@ int convert(string input, int balls)
 {
     int length = strlen(input);
     int placeholder = 0;
+    numb
 
     if (balls < length)
     {
-        numb = input[(length - balls)] - 0;
+        placeholder = input[(length - balls)] - 0;
         balls++;
         convert(input, balls);
-        numb = numb * 10^(length -  balls);
+        placeholder = placeholder * 10^(length -  balls);
+        numb += placeholder;
     }
   return numb;
 }

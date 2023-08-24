@@ -4,6 +4,7 @@
         "stdio.h": "c",
         "cs50.h": "c",
         "ctype.h": "c",
-        "string": "c"
+        "string": "c",
+        "string_view": "c"
     }
 }
