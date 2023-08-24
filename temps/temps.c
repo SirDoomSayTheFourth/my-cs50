@@ -72,7 +72,7 @@ void sort_cities(void)
         swaps = 0;
         for (int i = b; i < 9; i++)
         {
-          if (temps[i].temp < temps[i + 1].temp)
+          if (temps[i].temp > temps[i + 1].temp)
             {
                 lowest = i + 1;
              }
