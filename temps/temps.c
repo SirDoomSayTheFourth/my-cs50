@@ -77,9 +77,9 @@ void sort_cities(void)
                 lowest = i + 1;
              }
           }
-           temps[10] = temps[lowest];
-             temps[lowest] = temps[b];
-             temps[b] = temps[10];
+           temps[10] = temps[b];
+             temps[b] = temps[lowest];
+             temps[lowest] = temps[10];
              swaps++;
     }
 
