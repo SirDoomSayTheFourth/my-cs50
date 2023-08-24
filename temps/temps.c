@@ -71,7 +71,7 @@ void sort_cities(void)
         {
            temps[10] = temps[i + 1]
            temps [i + 1] = temps[i]
-           temps
+           temps [i] = temps [i + 1
         }
     }
 }
