@@ -25,6 +25,13 @@ int main(void)
 
 int convert(string input)
 {
-    
+    int length = strlen(input);
+    int numb;
+
+    for (int i = 0; i < length; i++)
+    {
+        numb = input[length - i] - 0
+        
+    }
 
 }
