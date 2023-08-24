@@ -30,10 +30,10 @@ int convert(string input, int balls)
 
     if (balls < length)
     {
-        numb = input[(length - i)] - 0;
+        numb = input[(length - balls)] - 0;
         balls++;
         convert(input, balls);
-        printf("%i", numb);
+        
     }
   return i;
 }
