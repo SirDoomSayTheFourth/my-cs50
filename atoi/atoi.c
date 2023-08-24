@@ -26,12 +26,15 @@ int main(void)
 int convert(string input)
 {
     int length = strlen(input);
+    int i = 0;
     int numb;
 
     for (int i = 0; i < length; i++)
     {
         numb = input[length - i] - 0
-        
+        convert(input);
+        printf
+
     }
 
 }
