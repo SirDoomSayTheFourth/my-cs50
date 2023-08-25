@@ -1,12 +1,12 @@
 sort1 uses: bubblesort
 
 How do you know?: it takes the most time on all files except sorted where it takes the least amount of time, this matches the theory of O(n^2) being the worst case scenario and
-omega(n) being the best case scenario
+omega(n) being the best case scenario.
 
 sort2 uses: mergesort
 
 How do you know?: it takes the least amount of time to run random and reversed, and still has a pretty short amount of time for sorted, it also has somewhat consistent time for
-running similar sized files
+running similar sized files.
 
 sort3 uses: selectionsort
 
