@@ -68,7 +68,7 @@ int main(void)
 void sort_cities(int length, avg_temp temp[])
 {
 
-    if (4 > length)
+    if (2 > length)
     {
         return;
     }
