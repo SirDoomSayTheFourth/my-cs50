@@ -15,7 +15,7 @@ avg_temp;
 
 avg_temp temps[NUM_CITIES];
 
-void sort_cities(void);
+void sort_cities(int length);
 
 int main(void)
 {
@@ -63,10 +63,10 @@ int main(void)
 }
 
 // TODO: Sort cities by temperature in descending order
-void sort_cities(void)
+void sort_cities(int length)
 {
-    int array[] = temps[].temp;
-    int length = sizeof(array)/sizeof(array[0])
+    int array[];
+    int length = sizeof(array)/sizeof(array[0]);
     int lefthalf[];
     for (int i = 0; i < length/2; i++)
     {
