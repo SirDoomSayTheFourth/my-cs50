@@ -85,8 +85,8 @@ void sort_cities(int length, avg_temp temp[])
 
     if (length > 1)
     {
-       sort_cities(length/2, left);
-       sort_cities(length/2, right);
+       sort_cities(sizeof(left) / sizeof(left[0]), left);
+       sort_cities(sizeof(right) / sizeof(right[0]), right);
        merge(right, left, length);
     }
 }
