@@ -65,10 +65,10 @@ int main(void)
 // TODO: Sort cities by temperature in descending order
 void sort_cities(int length)
 {
-    int array[];
     if (length > 1)
     {
        sort_cities()
+       
     }
 
     return;
