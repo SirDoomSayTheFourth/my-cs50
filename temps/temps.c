@@ -15,7 +15,7 @@ avg_temp;
 
 avg_temp temps[NUM_CITIES];
 
-void sort_cities(int length, int tamp[]);
+void sort_cities(int length, avg_temp tamp[]);
 
 int main(void)
 {
@@ -52,7 +52,7 @@ int main(void)
     temps[10].city = "placeholder";
     temps[10].temp = 1;
 
-    sort_cities(11, temps[].temp);
+    sort_cities(11, temps);
 
     printf("\nAverage July Temperatures by City\n\n");
 
@@ -63,7 +63,7 @@ int main(void)
 }
 
 // TODO: Sort cities by temperature in descending order
-void sort_cities(int length, int tamp[])
+void sort_cities(int length, avg_temp tamp[])
 {
     int left[length/2];
     for(int i = 0; i < length/2; i++)
