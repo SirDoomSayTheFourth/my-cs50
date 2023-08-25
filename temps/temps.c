@@ -78,8 +78,8 @@ void sort_cities(int length, avg_temp tamp[])
 
     if (length > 1)
     {
-        sort_cities(length/2, left);
-        sort_cities(length/2, right);
+       left[] = sort_cities(length/2, left);
+       right[] = sort_cities(length/2, right);
         merg
 
 
