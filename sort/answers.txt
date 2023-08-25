@@ -10,4 +10,5 @@ running similar sized files
 
 sort3 uses: selectionsort
 
-How do you know?: TODO
+How do you know?: its times are generally consistent and similar on similar sized files, but is slower than 2 and most of the time faster than 1 except on sort files, this matches the theory
+of O(n^2) being the worst case scenario and omega(n^2) being the best case scenario.
