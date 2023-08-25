@@ -66,8 +66,12 @@ int main(void)
 // TODO: Sort cities by temperature in descending order
 void sort_cities(int length, avg_temp temp[])
 {
+    if (length < 2)
+    {
+        return;
+    }
     avg_temp left[length/2];
-    for(int i = 0; i < 1; i++)
+    for(int i = 0; i < length/2; i++)
     {
         left[i] = temp[i];
         printf("left[i]: %s: %i\n", left[i].city, left[i].temp );
@@ -76,6 +80,7 @@ void sort_cities(int length, avg_temp temp[])
     for(int i = length/2; i < length; i++)
     {
         right[i] = temp[i];
+        printf("right[i]: %s: %i\n", right[i].city, right[i].temp );
     }
 
     if (length > 1)
