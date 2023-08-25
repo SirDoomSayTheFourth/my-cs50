@@ -66,12 +66,12 @@ int main(void)
 // TODO: Sort cities by temperature in descending order
 void sort_cities(int length, avg_temp tamp[])
 {
-    avg_temp left[length/2];
+    avg_temp left[length];
     for(int i = 0; i < length/2; i++)
     {
         left[i] = tamp[i];
     }
-    avg_temp right[length/2];
+    avg_temp right[length];
     for(int i = length/2; i < length; i++)
     {
         right[i] = tamp[i];
@@ -88,7 +88,7 @@ void sort_cities(int length, avg_temp tamp[])
 }
 void merge (avg_temp r[], avg_temp l[], int length)
 {
-   for(int i = 0; i < length/2; i++)
+   for(int i = 0; i < length/4; i++)
    {
     if (l[i].temp < r[i].temp)
     {
