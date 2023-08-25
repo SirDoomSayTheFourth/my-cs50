@@ -5,7 +5,7 @@
 #include <stdio.h>
 #include <math.h>
 
-#define NUM_CITIES 11
+#define NUM_CITIES 10
 
 typedef struct
 {
@@ -51,8 +51,6 @@ int main(void)
     temps[9].city = "San Francisco";
     temps[9].temp = 32;
 
-    temps[10].city = "placeholder";
-    temps[10].temp = 1;
 
     sort_cities(10, temps);
 
