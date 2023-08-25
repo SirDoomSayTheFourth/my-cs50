@@ -66,6 +66,8 @@ int main(void)
 void sort_cities(temp)
 {
     int array[] = temp;
+    int lefthalf =
+    int right half =
     int length = sizeof(array)/sizeof(array[0])
     if (length > 1)
     {
