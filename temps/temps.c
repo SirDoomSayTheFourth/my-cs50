@@ -53,7 +53,7 @@ int main(void)
     temps[10].city = "placeholder";
     temps[10].temp = 1;
 
-    sort_cities(10, temps);
+    sort_cities(10, temps[]);
 
     printf("\nAverage July Temperatures by City\n\n");
 
