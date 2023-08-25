@@ -66,5 +66,6 @@ int main(void)
 void sort_cities(void)
 {
     int array[];
-    
+    printf("hehe %i", sizeof(temps))
+    return
 }
