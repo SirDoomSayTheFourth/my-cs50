@@ -82,6 +82,4 @@ void sort_cities(int length, struct tamp)
 
 
     }
-
-    return;
 }
