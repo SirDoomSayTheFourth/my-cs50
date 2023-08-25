@@ -16,6 +16,7 @@ avg_temp;
 avg_temp temps[NUM_CITIES];
 
 void sort_cities(int length, avg_temp tamp[]);
+void merge (avg_temp r[], avg_temp l[], int length);
 
 int main(void)
 {
@@ -52,7 +53,7 @@ int main(void)
     temps[10].city = "placeholder";
     temps[10].temp = 1;
 
-    sort_cities(11, temps);
+    sort_cities(10, temps);
 
     printf("\nAverage July Temperatures by City\n\n");
 
@@ -80,20 +81,24 @@ void sort_cities(int length, avg_temp tamp[])
     {
        sort_cities(length/2, left);
        sort_cities(length/2, right);
-        merg
+        merge(right, left, length);
 
 
     }
 }
-void merge (avg_temp r[], avg_temp l[], int length )
+void merge (avg_temp r[], avg_temp l[], int length)
 {
    for(int i = 0; i < length/2; i++)
    {
     if (l[i].temp < r[i].temp)
     {
-        temps[10] =
+        temps[i] = l[i];
+
+    }
+    else
+    {
+        temps[i] = r[i];
     }
    }
-
 
 }
