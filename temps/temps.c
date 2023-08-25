@@ -81,9 +81,7 @@ void sort_cities(int length, avg_temp tamp[])
     {
        sort_cities(length/2, left);
        sort_cities(length/2, right);
-        merge(right, left, length);
-
-
+       merge(right, left, length);
     }
 }
 void merge (avg_temp r[], avg_temp l[], int length)
