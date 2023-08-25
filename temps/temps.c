@@ -65,7 +65,6 @@ int main(void)
 // TODO: Sort cities by temperature in descending order
 void sort_cities(void)
 {
-    int array[];
-    printf("hehe %i", sizeof(temps))
-    return
+    printf("hehe %lu\n", sizeof(temps));
+    return;
 }
