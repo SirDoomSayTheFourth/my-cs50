@@ -15,7 +15,7 @@ avg_temp;
 
 avg_temp temps[NUM_CITIES];
 
-void sort_cities(int length);
+void sort_cities(int length, struct tamp);
 
 int main(void)
 {
@@ -63,7 +63,7 @@ int main(void)
 }
 
 // TODO: Sort cities by temperature in descending order
-void sort_cities(int length)
+void sort_cities(int length, struct tamp)
 {
     int left[length/2];
     for(int i = 0; i < length/2; i++)
