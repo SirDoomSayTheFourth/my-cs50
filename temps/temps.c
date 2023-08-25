@@ -71,17 +71,17 @@ void sort_cities(int length, avg_temp temp[])
     {
         return;
     }
-    avg_temp left[floor(length/2)];
+    avg_temp left[length/2];
     for(int i = 0; i < length/2; i++)
     {
         left[i] = temp[i];
         printf("left[i]: %s: %i\n", left[i].city, left[i].temp );
     }
-    avg_temp right[ceil(length/2];
+    avg_temp right[ceil(length/2)];
     for(int b = length/2; b < length; b++)
     {
         right[b] = temp[b];
-        printf("right[i]: %s: %i\n", right[b].city, right[b].temp );
+        printf("right[i]: %s: %i\n", right[b].city, right[b].temp s);
     }
 
     if (length > 1)
