@@ -85,7 +85,7 @@ void sort_cities(int length, avg_temp tamp[])
 
     }
 }
-void merge (int length, avg_temp tamp[])
+void merge (avg_temp tamp[])
 {
 
 
