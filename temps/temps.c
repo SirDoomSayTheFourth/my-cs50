@@ -67,17 +67,6 @@ void sort_cities(int length)
 {
     int array[];
     int length = sizeof(array)/sizeof(array[0]);
-    int lefthalf[];
-    for (int i = 0; i < length/2; i++)
-    {
-        lefthalf[i] = array[i];
-    }
-    int righthalf[];
-    for (int i = length/2; i < length; i++)
-    {
-        righthalf[i] = array[i];
-    }
-
     if (length > 1)
     {
        sort_cities
