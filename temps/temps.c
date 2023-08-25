@@ -68,12 +68,12 @@ void sort_cities(int length, struct tamp)
     int left[length/2];
     for(int i = 0; i < length/2; i++)
     {
-        left[i] = temps[i].temp;
+        left[i] = tamp[i].temp;
     }
     int right[length/2];
     for(int i = length/2; i < length; i++)
     {
-        right[i] = temps[i].temp;
+        right[i] = tamp[i].temp;
     }
 
     if (length > 1)
