@@ -78,16 +78,16 @@ void sort_cities(int length, avg_temp tamp[])
 
     if (length > 1)
     {
-       left[] = sort_cities(length/2, left);
-       right[] = sort_cities(length/2, right);
+       sort_cities(length/2, left);
+       sort_cities(length/2, right);
         merg
 
 
     }
 }
-void merge (avg_temp r[])
+void merge (avg_temp r[], avg_temp l[], int length )
 {
-
+   for(int i = 0; i < length/2)
 
 
 }
