@@ -66,10 +66,9 @@ int main(void)
 void sort_cities(int length)
 {
     int array[];
-    int length = sizeof(array)/sizeof(array[0]);
     if (length > 1)
     {
-       sort_cities
+       sort_cities()
     }
 
     return;
