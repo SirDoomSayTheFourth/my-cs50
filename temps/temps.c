@@ -37,15 +37,15 @@ void sort_cities(int length, int number[])
         left[i] = number[i];
         printf("left:%i \n ", left[i]);
     }
-    int fedgsrajukhgifjukh[middle];
+    int right[length/2];
     for(int b = length/2; b < length; b++)
     {
-        fedgsrajukhgifjukh[b] = number[b];
-        printf("right:%i \n", fedgsrajukhgifjukh[b]);
+        right[b] = number[b];
+        printf("right:%i \n", right[b]);
     }
        sort_cities(length/2, left);
-       sort_cities(middle, fedgsrajukhgifjukh);
-       merge(fedgsrajukhgifjukh, left, length);
+       sort_cities(middle, right);
+       merge(right, left, length);
 }
 void merge (int r[], int l[], int length)
 {
