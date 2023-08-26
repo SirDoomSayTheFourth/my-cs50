@@ -31,7 +31,6 @@ void sort_cities(int length, int number[])
     {
         return;
     }
-    int lengths = length;
     int middle = length - length/2;
     int *right = (int *)malloc(middle * sizeof(int));
     int *left = (int *)malloc((length - middle) * sizeof(int));
@@ -45,7 +44,7 @@ void sort_cities(int length, int number[])
         right[b] = number[b];
         printf("right:%i \n", right[b]);
     }
-       sort_cities(lengths/2, left);
+       sort_cities(middle, left);
        sort_cities(middle, right);
        merge(right, left, lengths);
 }
