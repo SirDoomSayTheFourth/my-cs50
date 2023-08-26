@@ -44,7 +44,7 @@ int compute_score(string word, char letters[], int points[])
                 word[i] = tolower(word[i]);
             }
             if (word[i] == letters[b])
-            {`````2
+            {`````2l
                 score = score + points[b];
             }
         }
