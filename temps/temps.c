@@ -49,7 +49,7 @@ int main(void)
     temps[9].city = "San Francisco";
     temps[9].temp = 66;
 
-    sort_cities();
+    sort_cities(10, temps);
 
     printf("\nAverage July Temperatures by City\n\n");
 
