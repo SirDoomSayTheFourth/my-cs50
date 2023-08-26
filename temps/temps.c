@@ -32,8 +32,8 @@ void sort_cities(int length, int number[])
     }
     int lengths = length;
     int middle = length - length/2;
-    int right[lengths/2];
-    int left[lengths/2];
+    int right[middle];
+    int left[middle];
     for(int i = 0; i < lengths/2; i++)
     {
         left[i] = number[i];
