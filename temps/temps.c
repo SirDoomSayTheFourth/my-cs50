@@ -3,6 +3,7 @@
 
 #include <cs50.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include <math.h>
 void sort_cities(int length, int tamp[]);
 void merge (int r[], int l[], int length);
