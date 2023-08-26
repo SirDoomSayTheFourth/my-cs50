@@ -12,6 +12,12 @@ int main(void)
 {
 
     sort_cities(6 , numbers);
+    for(int i = 0; i < 6; i++)
+    {
+      printf("%i ", numbers[i]);
+    }
+
+
 
 
 }
@@ -29,16 +35,16 @@ void sort_cities(int length, int number[])
     for(int i = 0; i < length/2; i++)
     {
         left[i] = number[i];
-        printf("left: %i", number[i]);
+        printf("left:%i \n ", number[i]);
     }
     int right[middle];
     for(int b = length/2; b < length; b++)
     {
         right[b] = number[b];
-        printf("right: %i", number[b]);
+        printf("right:%i \n", number[b]);
     }
-       sort_cities(length/2, number);
-       sort_cities(middle, number);
+       sort_cities(length/2, left);
+       sort_cities(middle, right);
        merge(right, left, length);
 }
 void merge (int r[], int l[], int length)
