@@ -33,8 +33,8 @@ void sort_cities(int length, int number[])
     }
     int lengths = length;
     int middle = length - length/2;
-    int right[middle];
-    int left[middle];
+    int *right = (int *)malloc(middle * sizeof(int));
+    int *left = (int *)malloc((length - middle) * sizeof(int));
     for(int i = 0; i < lengths/2; i++)
     {
         left[i] = number[i];
