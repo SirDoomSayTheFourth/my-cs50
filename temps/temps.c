@@ -10,6 +10,7 @@ void merge (int r[], int l[], int length);
 int main(void)
 {
     int numbers[6] = {3,6,2,1,5,2};
+    sort_cities()
 
 
 }
