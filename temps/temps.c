@@ -83,8 +83,8 @@ void sort_cities(int length, avg_temp temp[])
         right[b] = temp[b];
         printf("right: %s: %i\n", right[b].city, right[b].temp);
     }
-       sort_cities(length/2, left);
-       sort_cities(middle, right);
+       sort_cities(length/2, temp);
+       sort_cities(middle, temp);
        merge(right, left, length);
 }
 void merge (avg_temp r[], avg_temp l[], int length)
