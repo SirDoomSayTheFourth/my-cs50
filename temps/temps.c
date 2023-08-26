@@ -32,20 +32,20 @@ void sort_cities(int length, int number[])
     }
     int middle = length - length/2;
     int left[length/2];
-    int right[middle];
     for(int i = 0; i < length/2; i++)
     {
         left[i] = number[i];
         printf("left:%i \n ", left[i]);
     }
+    int fedgsrajukhgifjukh[middle];
     for(int b = length/2; b < length; b++)
     {
-        right[b] = number[b];
-        printf("right:%i \n", right[b]);
+        fedgsrajukhgifjukh[b] = fedgsrajukhgifjukh[b];
+        printf("right:%i \n", fedgsrajukhgifjukh[b]);
     }
        sort_cities(length/2, left);
-       sort_cities(middle, right);
-       merge(right, left, length);
+       sort_cities(middle, fedgsrajukhgifjukh);
+       merge(fedgsrajukhgifjukh, left, length);
 }
 void merge (int r[], int l[], int length)
 {
