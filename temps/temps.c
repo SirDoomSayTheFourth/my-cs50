@@ -79,8 +79,6 @@ void sort_cities(int length, avg_temp temp[])
     {
         right[b] = temp[b];
     }
-
-
        sort_cities(length/2, left);
        sort_cities(length/2, right);
        merge(right, left, length);
