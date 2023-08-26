@@ -4,66 +4,18 @@
 #include <cs50.h>
 #include <stdio.h>
 #include <math.h>
-
-#define NUM_CITIES 10
-
-typedef struct
-{
-    string city;
-    int temp;
-}
-avg_temp;
-
-avg_temp temps[NUM_CITIES];
-
-void sort_cities(int length, int start, int end, avg_temp tamp[]);
-void merge (avg_temp r[], avg_temp l[], int length);
+void sort_cities(int length, int start, int end, int tamp[]);
+void merge (int r[], int l[], int length);
 
 int main(void)
 {
-    temps[0].city = "Austin";
-    temps[0].temp = 21;
-
-    temps[1].city = "Boston";
-    temps[1].temp = 852;
-
-    temps[2].city = "Chicago";
-    temps[2].temp = 1;
-
-    temps[3].city = "Denver";
-    temps[3].temp = 13;
-
-    temps[4].city = "Las Vegas";
-    temps[4].temp = 32;
-
-    temps[5].city = "Los Angeles";
-    temps[5].temp = 64;
-
-    temps[6].city = "Miami";
-    temps[6].temp = 97;
-
-    temps[7].city = "New York";
-    temps[7].temp = 42;
-
-    temps[8].city = "Phoenix";
-    temps[8].temp = 12;
-
-    temps[9].city = "San Francisco";
-    temps[9].temp = 32;
+    int numbers[6] = {3,6,2,1,5,2};
 
 
-    sort_cities(10, 0 , 10 temps);
-
-    printf("\nAverage July Temperatures by City\n\n");
-
-    for (int i = 0; i < NUM_CITIES - 1; i++)
-    {
-        printf("%s: %i\n", temps[i].city, temps[i].temp);
-    }
 }
 
 // TODO: Sort cities by temperature in descending order
-void sort_cities(int length, int start, int end, avg_temp tamp[])
+void sort_cities(int length, int start, int end, int number[])
 {
 
     if (2 > length)
@@ -74,18 +26,18 @@ void sort_cities(int length, int start, int end, avg_temp tamp[])
        sort_cities(middle, temp);
        merge(right, left, length);
 }
-void merge (avg_temp r[], avg_temp l[], int length)
+void merge (int r[], int l[], int length)
 {
    for(int i = 0; i < length; i++)
    {
     if (l[i].temp < r[i].temp)
     {
-        temps[i] = l[i];
+        numbers[i] = l[i];
 
     }
     else
     {
-        temps[i] = r[i];
+        numbers[i] = r[i];
     }
    }
 
