@@ -60,7 +60,44 @@ int main(void)
 }
 
 // TODO: Sort cities by temperature in descending order
-void sort_cities(void)
+void sort_cities(int length, avg_temp temp[])
 {
-    // Add your code here
+
+    if (2 > length)
+    {
+        return;
+    }
+    avg_temp left[length/2];
+    for(int i = 0; i < length/2; i++)
+    {
+        left[i] = temp[i];
+    }
+    avg_temp right[(length/2) + 1];
+    for(int b = length/2; b < length; b++)
+    {
+        right[b] = temp[b];
+    }
+
+    if (length > 1)
+    {
+       sort_cities(length/2, left);
+       sort_cities(length/2, right);
+       merge(right, left, length);
+    }
+}
+void merge (avg_temp r[], avg_temp l[], int length)
+{
+   for(int i = 0; i < length/2; i++)
+   {
+    if (l[i].temp < r[i].temp)
+    {
+        temps[i] = l[i];
+
+    }
+    else
+    {
+        temps[i] = r[i];
+    }
+   }
+
 }
