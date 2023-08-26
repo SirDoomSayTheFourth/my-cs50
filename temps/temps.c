@@ -70,13 +70,14 @@ void sort_cities(int length, avg_temp temp[])
     {
         return;
     }
+    int middle = length - length/2
     avg_temp left[length/2];
-    for(int i = sizeof(left) / sizeof(left[0]); i < length/2; i++)
+    for(int i = 0; i < length/2; i++)
     {
         left[i] = temp[i];
     }
-    avg_temp right[(length/2) + 1];
-    for(int b = sizeof(right) / sizeof(right[0]); b < length; b++)
+    avg_temp right[middle];
+    for(int b = ; b < length; b++)
     {
         right[b] = temp[b];
     }
