@@ -6,7 +6,7 @@
 #include <math.h>
 void sort_cities(int length, int tamp[]);
 void merge (int r[], int l[], int length);
-int numbers[6] = {3,6,2,1,5,2};
+int numbers[6] = {3,6,2,1,5,4};
 
 int main(void)
 {
