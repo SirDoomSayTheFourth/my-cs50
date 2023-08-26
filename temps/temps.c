@@ -35,13 +35,13 @@ void sort_cities(int length, int number[])
     for(int i = 0; i < length/2; i++)
     {
         left[i] = number[i];
-        printf("left:%i \n ", number[i]);
+        printf("left:%i \n ", left[i]);
     }
     int right[middle];
     for(int b = length/2; b < length; b++)
     {
         right[b] = number[b];
-        printf("right:%i \n", number[b]);
+        printf("right:%i \n", right[b]);
     }
        sort_cities(length/2, left);
        sort_cities(middle, right);
