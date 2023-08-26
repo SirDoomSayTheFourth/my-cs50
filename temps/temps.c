@@ -40,7 +40,7 @@ void sort_cities(int length, int number[])
     int fedgsrajukhgifjukh[middle];
     for(int b = length/2; b < length; b++)
     {
-        fedgsrajukhgifjukh[b] = fedgsrajukhgifjukh[b];
+        fedgsrajukhgifjukh[b] = number[b];
         printf("right:%i \n", fedgsrajukhgifjukh[b]);
     }
        sort_cities(length/2, left);
