@@ -117,11 +117,12 @@ void print_winner(void)
             if (i != 0)
             {
                 printf("tie between");
-                for(int b = 0; b <= (candidate_count - j); i++)
+                for(int b = 0; b < (candidate_count - j); i++)
                 {
                     printf(" %s",candidates[ties[i]].name);
 
                 }
+                return;
             }
         }
     }
