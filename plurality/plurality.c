@@ -85,8 +85,8 @@ void print_winner(void)
 {
     candidate temp_candid;
     int swaps = 0;
-    bool istie = false;
     int j = candidate_count - 1;
+    int ties[candidate_count];
     do
     {
         swaps = 0;
