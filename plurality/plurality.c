@@ -101,7 +101,7 @@ void print_winner(void)
 
 
     }
-    while(swaps = 0)
-    printf("WINNER: "candidates[].name)
+    while(swaps == 0);
+    printf("WINNER: ",candidates[candidate_count].name);
     return;
 }
