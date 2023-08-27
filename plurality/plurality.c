@@ -116,7 +116,7 @@ void print_winner(void)
             if (i != 0)
             {
                 printf("tie between ")
-                for(int b = 0; b >)
+                for(int b = 0; b < ())
             }
         }
     }
