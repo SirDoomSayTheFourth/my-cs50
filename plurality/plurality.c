@@ -87,9 +87,7 @@ void print_winner(void)
     int swaps = 0;
     int j = candidate_count - 1;
     int ties[candidate_count];
-    do
-    
-    {
+    do{
         swaps = 0;
        for (int i = 0; i < candidate_count; i++)
           {
@@ -103,11 +101,14 @@ void print_winner(void)
           }
 
 
-    }
+
     for (int i = 0; i < candidate_count; i++)
           {
-            printf("%i", candidates[i].votes)j
+            printf("%i", candidates[i].votes);
           }
+
+    }
+
     while(swaps == 0);
     ties[0] = candidate_count;
     for (int i = 0; i < candidate_count; i++)
