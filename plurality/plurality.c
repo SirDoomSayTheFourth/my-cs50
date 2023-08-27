@@ -102,6 +102,6 @@ void print_winner(void)
 
     }
     while(swaps = 0)
-    if
+    printf("WINNER: "candidates[].name)
     return;
 }
