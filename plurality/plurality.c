@@ -87,7 +87,8 @@ void print_winner(void)
     {
         if(candidates[i].votes < candidates[i + 1].votes)
         {
-            temp_candid
+            temp_candid = candidates[i];
+            candidates[]
 
 
         }
