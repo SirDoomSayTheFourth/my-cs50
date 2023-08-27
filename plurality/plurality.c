@@ -77,20 +77,21 @@ bool vote(string name)
 
     }
     return false;
+
 }
 
 // Print the winner (or winners) of the election
 void print_winner(void)
 {
     candidate temp_candid;
+    int changes
     for (int i; i < candidate_count; i++)
     {
-        if(candidates[i].votes < candidates[i + 1].votes)
+        if(candidates[i].votes > candidates[i + 1].votes)
         {
             temp_candid = candidates[i];
-            candidates[]
-
-
+            candidates[i] = candidates[i + 1];
+            candidates[i + 1] = temp_candid;
         }
     }
     return;
