@@ -104,12 +104,16 @@ void print_winner(void)
 
     }
     while(swaps == 0);
+    for (int i = 0; i < candidate_count; i++)
+    {
         if (candidates[candidate_count].votes == candidates[j].votes )
         {
 
         }
-
     }
+
+
+
     while(istie == true);
 
     printf("WINNER: %s",candidates[candidate_count].name);
