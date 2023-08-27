@@ -84,8 +84,9 @@ bool vote(string name)
 void print_winner(void)
 {
     candidate temp_candid;
-    int changes
-    for (int i; i < candidate_count; i++)
+    int swaps = 0;
+    do
+    for (int i = 0; i < candidate_count; i++)
     {
         if(candidates[i].votes > candidates[i + 1].votes)
         {
@@ -94,5 +95,6 @@ void print_winner(void)
             candidates[i + 1] = temp_candid;
         }
     }
+    while(swaps = 0)
     return;
 }
