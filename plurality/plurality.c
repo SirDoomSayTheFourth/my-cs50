@@ -110,13 +110,14 @@ void print_winner(void)
         if (candidates[candidate_count].votes == candidates[j].votes )
         {
             ties[i + 1] = j;
+            j--;
         }
         else
         {
             if (i != 0)
             {
-                printf("tie between ")
-                for(int b = 0; b < ())
+                printf("tie between &")
+                for(int b = 0; b < (candidate count - j))
             }
         }
     }
