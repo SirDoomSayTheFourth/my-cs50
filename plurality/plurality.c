@@ -85,6 +85,8 @@ void print_winner(void)
 {
     candidate temp_candid;
     int swaps = 0;
+    bool istie = false;
+    int 
     do
     {
         swaps = 0;
@@ -102,6 +104,11 @@ void print_winner(void)
 
     }
     while(swaps == 0);
-    printf("WINNER: ",candidates[candidate_count].name);
+    do
+    {
+        if (candidates[].votes)
+
+    }
+    printf("WINNER: %s",candidates[candidate_count].name);
     return;
 }
