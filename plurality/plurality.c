@@ -104,9 +104,10 @@ void print_winner(void)
 
     }
     while(swaps == 0);
-    do
-    {
-        if (candidates[candidate_count].votes == )
+        if (candidates[candidate_count].votes == candidates[j].votes )
+        {
+
+        }
 
     }
     while(istie == true);
