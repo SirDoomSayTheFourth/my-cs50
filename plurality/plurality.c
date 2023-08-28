@@ -128,6 +128,10 @@ void print_winner(void)
                 }
                 return;
             }
+            else
+            {
+                break;
+            }
         }
     }
 
