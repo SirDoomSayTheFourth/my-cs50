@@ -110,12 +110,11 @@ void print_winner(void)
     {
         if (candidates[candidate_count - 1].votes == candidates[j - 1].votes )
         {
-            ties[i] = j;
             j--;
         }
         else
         {
-           for(int b = candidate_count - 1; b > (candidate_count - j); b--)
+           for(int b = candidate_count - 1; b => j; b--)
                 {
                     printf("%s\n",candidates[b].name);
                 }
