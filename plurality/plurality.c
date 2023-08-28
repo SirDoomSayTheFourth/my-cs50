@@ -109,13 +109,13 @@ void print_winner(void)
           {
             printf("%s ", candidates[i].name) ;
           }
-          
+
 
     for (int i = 0; i < candidate_count - 1; i++)
     {
         if (candidates[candidate_count - 1].votes == candidates[j - 1].votes )
         {
-            ties[i] = j;
+            ties[i] = j + 1;
             j--;
         }
         else
