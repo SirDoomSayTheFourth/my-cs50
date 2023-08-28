@@ -133,6 +133,6 @@ void print_winner(void)
     }
 
 
-    printf("WINNER: %s\n",candidates[candidate_count - 1].name);
+    printf("%s\n",candidates[candidate_count - 1].name);
     return;
 }
