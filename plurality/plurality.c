@@ -110,7 +110,7 @@ void print_winner(void)
             printf("%s ", candidates[i].name) ;
           }
 
-    for (int i = 0; i < candidate_count; i++)
+    for (int i = 0; i < candidate_count - 1; i++)
     {
         if (candidates[candidate_count].votes == candidates[j].votes )
         {
