@@ -71,7 +71,9 @@ bool vote(string name)
     {
         if(strcmp(name, candidates[i].name) == 0)
         {
+
             candidates[i].votes++;
+            printf("cc %i", candidates[i].votes++);
             return true;
         }
 
