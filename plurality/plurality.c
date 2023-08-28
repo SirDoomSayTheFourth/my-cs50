@@ -114,7 +114,7 @@ void print_winner(void)
     {
         if (candidates[candidate_count - 1].votes == candidates[j].votes )
         {
-            ties[i] = j;
+            ties[i] = j + 1;
             j--;
         }
         else
