@@ -101,16 +101,13 @@ void print_winner(void)
                 }
           }
 
+    }
 
-
+    while(swaps == 0);
     for (int i = 0; i <= candidate_count; i++)
           {
             printf("%s ", candidates[i].name) ;
           }
-
-    }
-
-    while(swaps == 0);
    // ties[0] = candidate_count;
    // for (int i = 0; i < candidate_count; i++)
    // {
