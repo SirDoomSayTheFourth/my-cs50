@@ -105,11 +105,6 @@ void print_winner(void)
 
     while(swaps != 0);
 
-    for (int i = 0; i < candidate_count ; i++)
-          {
-            printf("%s ", candidates[i].name) ;
-          }
-
 
     for (int i = 0; i < candidate_count - 1; i++)
     {
