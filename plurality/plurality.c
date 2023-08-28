@@ -114,12 +114,13 @@ void print_winner(void)
         }
         else
         {
-           for(int b = candidate_count - 1; b >= j; b--)
-                {
-                    printf("%s\n",candidates[b].name);
-                }
-                return;
+            break;
         }
      }
+     for (int b = candidate_count - 1; b >= j; b--)
+       {
+          printf("%s\n",candidates[b].name);
+       }
+       return;
 }
 
