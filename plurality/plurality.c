@@ -86,7 +86,7 @@ void print_winner(void)
 {
     candidate temp_candid;
     int swaps = 0;
-    int j = candidate_count - 2;
+    int j = candidate_count - 1;
     int ties[candidate_count];
     do{
         swaps = 0;
@@ -112,9 +112,9 @@ void print_winner(void)
 
     for (int i = 0; i < candidate_count - 1; i++)
     {
-        if (candidates[candidate_count - 1].votes == candidates[j].votes )
+        if (candidates[candidate_count - 1].votes == candidates[j - 1].votes )
         {
-            ties[i] = j + 1;
+            ties[i] = j;
             j--;
         }
         else
