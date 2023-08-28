@@ -106,7 +106,7 @@ void print_winner(void)
     while(swaps != 0);
 
 
-    for (int i = 0; i < candidate_count - 1; i++)
+    for (int i = 0; i < candidate_count; i++)
     {
         if (candidates[candidate_count - 1].votes == candidates[j - 1].votes )
         {
