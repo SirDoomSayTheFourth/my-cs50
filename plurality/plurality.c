@@ -112,28 +112,28 @@ void print_winner(void)
     }
 
     while(swaps == 0);
-    ties[0] = candidate_count;
-    for (int i = 0; i < candidate_count; i++)
-    {
-        if (candidates[candidate_count].votes == candidates[j].votes )
-        {
-            ties[i + 1] = j;
-            j--;
-        }
-        else
-        {
-            if (i != 0)
-            {
-                printf("tie between");
-                for(int b = 0; b < (candidate_count - j); i++)
-                {
-                    printf(" %s",candidates[ties[i]].name);
+   // ties[0] = candidate_count;
+   // for (int i = 0; i < candidate_count; i++)
+   // {
+       // if (candidates[candidate_count].votes == candidates[j].votes )
+      //  {
+         //   ties[i + 1] = j;
+         //   j--;
+      //  }
+       // else
+      //  {
+           // if (i != 0)
+           // {
+                //printf("tie between");
+                ///for(int b = 0; b < (candidate_count - j); i++)
+               // {
+                    //printf(" %s",candidates[ties[i]].name);
 
-                }
-                return;
-            }
-        }
-    }
+               // }
+              //  return;
+            //}
+       // }
+   // }
 
 
     printf("WINNER: %s",candidates[candidate_count].name);
