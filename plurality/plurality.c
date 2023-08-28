@@ -112,7 +112,7 @@ void print_winner(void)
 
     for (int i = 0; i < candidate_count - 1; i++)
     {
-        if (candidates[candidate_count].votes == candidates[j].votes )
+        if (candidates[candidate_count - 1].votes == candidates[j - 1].votes )
         {
             ties[i] = j;
             j--;
