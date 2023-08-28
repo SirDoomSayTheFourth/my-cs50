@@ -115,9 +115,9 @@ void print_winner(void)
         }
         else
         {
-           for(int b = candidate_count - 1; b > (candidate_count - j) - 1; b--)
+           for(int b = candidate_count - 1; b > (candidate_count - j); b--)
                 {
-                    printf(" %s\n",candidates[b].name);
+                    printf("%s\n",candidates[b].name);
                 }
                 return;
         }
