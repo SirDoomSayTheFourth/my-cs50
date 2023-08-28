@@ -10,8 +10,7 @@ typedef struct
 {
     string name;
     int votes;
-}
-candidate;
+} candidate;
 
 // Array of candidates
 candidate candidates[MAX];
@@ -67,18 +66,16 @@ int main(int argc, string argv[])
 // Update vote totals given a new vote
 bool vote(string name)
 {
-    for(int i = 0; i < candidate_count; i++)
+    for (int i = 0; i < candidate_count; i++)
     {
-        if(strcmp(name, candidates[i].name) == 0)
+        if (strcmp(name, candidates[i].name) == 0)
         {
 
             candidates[i].votes = candidates[i].votes + 1;
             return true;
         }
-
     }
     return false;
-
 }
 
 // Print the winner (or winners) of the election
@@ -88,27 +85,26 @@ void print_winner(void)
     int swaps = 0;
     int j = candidate_count - 1;
     int ties[candidate_count];
-    do{
+    do
+    {
         swaps = 0;
-       for (int i = 0; i < candidate_count - 1; i++)
-          {
-             if(candidates[i].votes > candidates[i + 1].votes)
-                {
-                   temp_candid = candidates[i];
-                   candidates[i] = candidates[i + 1];
-                   candidates[i + 1] = temp_candid;
-                   swaps++;
-                }
-          }
-
+        for (int i = 0; i < candidate_count - 1; i++)
+        {
+            if (candidates[i].votes > candidates[i + 1].votes)
+            {
+                temp_candid = candidates[i];
+                candidates[i] = candidates[i + 1];
+                candidates[i + 1] = temp_candid;
+                swaps++;
+            }
+        }
     }
 
-    while(swaps != 0);
-
+    while (swaps != 0);
 
     for (int i = 0; i < candidate_count; i++)
     {
-        if (candidates[candidate_count - 1].votes == candidates[j - 1].votes )
+        if (candidates[candidate_count - 1].votes == candidates[j - 1].votes)
         {
             j--;
         }
@@ -116,11 +112,10 @@ void print_winner(void)
         {
             break;
         }
-     }
-     for (int b = candidate_count - 1; b >= j; b--)
-       {
-          printf("%s\n",candidates[b].name);
-       }
-       return;
+    }
+    for (int b = candidate_count - 1; b >= j; b--)
+    {
+        printf("%s\n", candidates[b].name);
+    }
+    return;
 }
-
