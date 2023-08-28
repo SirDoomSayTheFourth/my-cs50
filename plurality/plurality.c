@@ -90,7 +90,7 @@ void print_winner(void)
     int ties[candidate_count];
     do{
         swaps = 0;
-       for (int i = 0; i < candidate_count; i++)
+       for (int i = 0; i < candidate_count - 1; i++)
           {
              if(candidates[i].votes > candidates[i + 1].votes)
                 {
