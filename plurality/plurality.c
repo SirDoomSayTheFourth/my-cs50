@@ -108,12 +108,12 @@ void print_winner(void)
           {
             printf("%s ", candidates[i].name) ;
           }
-   ties[0] = candidate_count;
+
     for (int i = 0; i < candidate_count; i++)
     {
         if (candidates[candidate_count].votes == candidates[j].votes )
         {
-            ties[i + 1] = j;
+            ties[i] = j;
             j--;
         }
         else
@@ -123,7 +123,7 @@ void print_winner(void)
                 printf("tie between");
                 for(int b = 0; b < (candidate_count - j); i++)
                 {
-                    printf(" %s",candidates[ties[i]].name);
+                    printf(" %s",candidates[ties[b]].name);
 
                 }
                 return;
