@@ -73,7 +73,6 @@ bool vote(string name)
         {
 
             candidates[i].votes = candidates[i].votes + 1;
-            printf("cc %i", candidates[i].votes);
             return true;
         }
 
@@ -104,9 +103,9 @@ void print_winner(void)
 
 
 
-    for (int i = 0; i < candidate_count; i++)
+    for (int i = 0; i <= candidate_count; i++)
           {
-            printf("%i ", candidates[i].votes);
+            printf("%s ", candidates[i].name) ;
           }
 
     }
