@@ -176,7 +176,16 @@ void sort_pairs(void)
     pair temppair;
     for(int i = 0; i < candidate_count; i++)
     {
-        if(preferences[pairs[i]][i + 1])
+        for(int b = i; b < candidate_count; b++)
+        {
+            if(preferences[pairs[i].winner][pairs[i].loser] - preferences[pairs[i].loser][pairs[i].winner] > preferences[pairs[b + 1].winner][pairs[b + 1].loser] - preferences[pairs[b + 1].loser][pairs[b + 1].winner])
+            {
+                temppair = pair[b + 1];
+                
+
+            }
+
+        }
     }
     return;
 }
