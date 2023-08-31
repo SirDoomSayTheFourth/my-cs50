@@ -155,9 +155,10 @@ void add_pairs(void)
              pairs[i].loser = i;
            }
         }
-        for(int b = 0; b < candidate_count - 1; b++)
+        for(int c = 0; c < candidate_count - 1; c++)
         {
-            printf("%i ",pairs[b]);
+            printf("%i-%i ", pairs[c].winner, pairs[c].loser);
+            printf("\n");
 
         }
     return;
