@@ -78,7 +78,7 @@ int main(int argc, string argv[])
         {
             string name = get_string("Rank %i: ", j + 1);
 
-            if (!vote(j, name))
+            if (!vote(j, name, ranks))
             {
                 printf("Invalid vote.\n");
                 return 3;
@@ -98,16 +98,15 @@ int main(int argc, string argv[])
 }
 
 // Update ranks given a new vote
-bool vote(int rank, string name)
+bool vote(int rank, string name, int ranks[])
 {
     for(int b = 0; b < candidate_count; b++)
     {
         if (strcmp(name, candidates[b]) == 0)
         {
            ranks[rank] = b;
-           return true;
         }
-
+        return true;
     }
 
     return false;
@@ -117,6 +116,10 @@ bool vote(int rank, string name)
 void record_preferences(int ranks[])
 {
     // TODO
+for(int b = 0; b < candidate_count; b++)
+    {
+        printf("%i\n", ranks[b]);
+    }
     return;
 }
 
