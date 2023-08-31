@@ -105,7 +105,9 @@ bool vote(int rank, string name, int ranks[])
         if (strcmp(name, candidates[b]) == 0)
         {
            ranks[rank] = b;
+           return true;
         }
+
     }
 
     return false;
