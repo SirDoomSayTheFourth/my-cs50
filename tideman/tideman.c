@@ -178,10 +178,10 @@ void sort_pairs(void)
     {
         for(int b = i; b < candidate_count - 2; b++)
         {
-            if(preferences[pairs[i].winner][pairs[i].loser] - preferences[pairs[i].loser][pairs[i].winner] > preferences[pairs[b + 1].winner][pairs[b + 1].loser] - preferences[pairs[b + 1].loser][pairs[b + 1].winner])
+            if(preferences[pairs[i].winner][pairs[i].loser] - preferences[pairs[i].loser][pairs[i].winner] > preferences[pairs[b].winner][pairs[b].loser] - preferences[pairs[b].loser][pairs[b].winner])
             {
-                temppair = pairs[b + 1];
-                pairs[b + 1] = pairs[i];
+                temppair = pairs[b];
+                pairs[b] = pairs[i];
                 pairs[i] = temppair;
             }
 
