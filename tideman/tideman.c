@@ -118,7 +118,10 @@ void record_preferences(int ranks[])
     // TODO=
         for(int i = 0; i < candidate_count - 1; i++)
         {
-            preferences[ranks[i]][ranks[i + 1]] =  preferences[ranks[i]][ranks[i + 1]] + 1;
+            for(int b = i; b < candidate_count - 1; b++)
+            {
+              preferences[ranks[b]][ranks[b + 1]] =  preferences[ranks[b]][ranks[b + 1]] + 1;
+            }
         }
     return;
 }
