@@ -140,11 +140,13 @@ void record_preferences(int ranks[])
 
 void add_pairs(void)
 {
-
-    for(int i = 0; i < candidate_count - 1; i++)
-    {
-        
-    }
+        for(int i = 0; i < candidate_count - 1; i++)
+        {
+            for(int b = i; b < candidate_count - 1; b++)
+            {
+               if(preferences[i][b + 1])
+            }
+        }
     return;
 }
 
