@@ -147,12 +147,14 @@ void add_pairs(void)
            {
              pairs[i].winner = i + 1;
              pairs[i].loser = b;
+             pair_count++;
              b = i + 1;
            }
            else
            {
              pairs[i].winner = b;
              pairs[i].loser = i  + 1;
+             pair_count++;
            }
         }
         for(int c = 0; c < candidate_count - 1; c++)
