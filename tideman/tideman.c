@@ -28,7 +28,7 @@ int candidate_count;
 
 // Function prototypes
 bool vote(int rank, string name, int ranks[]);
-void record_preferences(int ranks[]);
+void record_preferences(int ranks[], int curvoter);
 void add_pairs(void);
 void sort_pairs(void);
 void lock_pairs(void);
@@ -85,7 +85,7 @@ int main(int argc, string argv[])
             }
         }
 
-        record_preferences(ranks);
+        record_preferences(ranks, i);
 
         printf("\n");
     }
@@ -113,12 +113,12 @@ bool vote(int rank, string name, int ranks[])
 }
 
 // Update preferences given one voter's ranks
-void record_preferences(int ranks[])
+void record_preferences(int ranks[], int curvoter)
 {
     // TODO
     for(int b = 0; b < candidate_count; b++)
     {
-
+        prefernces[curvoter][b] = ranks[b];
     }
     return;
 }
