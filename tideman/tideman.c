@@ -180,9 +180,9 @@ void sort_pairs(void)
         {
             if(preferences[pairs[i].winner][pairs[i].loser] - preferences[pairs[i].loser][pairs[i].winner] > preferences[pairs[b + 1].winner][pairs[b + 1].loser] - preferences[pairs[b + 1].loser][pairs[b + 1].winner])
             {
-                temppair = pair[b + 1];
-                
-
+                temppair = pairs[b + 1];
+                pairs[b + 1] = pairs[i];
+                pairs[i] = temppair;
             }
 
         }
