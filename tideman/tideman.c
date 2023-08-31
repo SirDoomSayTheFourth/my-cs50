@@ -150,6 +150,11 @@ void add_pairs(void)
              pair_count++;
              b = i + 1;
            }
+           else if (preferences[b][i + 1] == preferences[i + 1][b])
+           {
+            //do nothing lol
+            b = b + 0;
+           }
            else
            {
              pairs[i].winner = b;
