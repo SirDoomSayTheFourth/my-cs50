@@ -145,8 +145,8 @@ void add_pairs(void)
         {
            if(preferences[b][i + 1] < preferences[i + 1][b])
            {
-             pairs[i].winner = i + 1;
-             pairs[i].loser = b;
+             pairs[pair_count].winner = i + 1;
+             pairs[pair_count].loser = b;
              pair_count++;
              b = i + 1;
            }
@@ -157,15 +157,10 @@ void add_pairs(void)
            }
            else
            {
-             pairs[i].winner = b;
-             pairs[i].loser = i  + 1;
+             pairs[pair_count].winner = b;
+             pairs[pair_count].loser = i  + 1;
              pair_count++;
            }
-        }
-        for(int c = 0; c < candidate_count - 1; c++)
-        {
-            printf("%i-%i ", pairs[c].winner, pairs[c].loser);
-            printf("\n");
         }
     return;
 }
@@ -174,9 +169,9 @@ void add_pairs(void)
 void sort_pairs(void)
 {
     pair temppair;
-    for(int i = 0; i < candidate_count; i++)
+    for(int i = 0; i < candidate_count - 1; i++)
     {
-        for(int b = i; b < candidate_count; b++)
+        for(int b = i; b < candidate_count - 1; b++)
         {
             if(preferences[pairs[i].winner][pairs[i].loser] - preferences[pairs[i].loser][pairs[i].winner] > preferences[pairs[b + 1].winner][pairs[b + 1].loser] - preferences[pairs[b + 1].loser][pairs[b + 1].winner])
             {
@@ -187,6 +182,11 @@ void sort_pairs(void)
 
         }
     }
+    for(int c = 0; c < candidate_count - 1; c++)
+        {
+            printf("%i-%i ", pairs[c].winner, pairs[c].loser);
+            printf("\n");
+        }
     return;
 }
 
