@@ -140,6 +140,7 @@ void record_preferences(int ranks[])
 
 void add_pairs(void)
 {
+    int b = 0; 
         for(int i = 0; i < candidate_count - 1; i++)
         {
            if(preferences[i][i + 1] > preferences[i + 1][i])
