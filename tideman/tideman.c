@@ -173,7 +173,11 @@ void add_pairs(void)
 // Sort pairs in decreasing order by strength of victory
 void sort_pairs(void)
 {
-    // TODO
+    pair temppair;
+    for(int i = 0; i < candidate_count; i++)
+    {
+        
+    }
     return;
 }
 
