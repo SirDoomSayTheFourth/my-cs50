@@ -176,7 +176,7 @@ void sort_pairs(void)
     pair temppair;
     for(int i = 0; i < candidate_count; i++)
     {
-        if()
+        if(preferences[b][i + 1])
     }
     return;
 }
