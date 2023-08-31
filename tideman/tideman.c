@@ -141,7 +141,7 @@ void record_preferences(int ranks[])
 void add_pairs(void)
 {
     int b = 0;
-        for(int i = 1; i < candidate_count - 1; i++)
+        for(int i = 1; i < candidate_count; i++)
         {
            if(preferences[b][i] < preferences[i][b])
            {
@@ -154,6 +154,11 @@ void add_pairs(void)
              pairs[i].winner = b;
              pairs[i].loser = i;
            }
+        }
+        for(int b = 0; b < candidate_count - 1; b++)
+        {
+            printf("%i ",pairs[b]);
+
         }
     return;
 }
