@@ -148,7 +148,7 @@ void add_pairs(void)
              pairs[pair_count].winner = pair_count;
              pairs[pair_count].loser = b;
              pair_count++;
-             b = i + 1;
+             b = pair_count;
            }
            else if (preferences[b][i] == preferences[i][b])
            {
