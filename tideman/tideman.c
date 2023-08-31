@@ -78,7 +78,7 @@ int main(int argc, string argv[])
         {
             string name = get_string("Rank %i: ", j + 1);
 
-            if (!vote(j, name, ranks))
+            if (!vote(j, name))
             {
                 printf("Invalid vote.\n");
                 return 3;
@@ -98,7 +98,7 @@ int main(int argc, string argv[])
 }
 
 // Update ranks given a new vote
-bool vote(int rank, string name, int ranks[])
+bool vote(int rank, string name)
 {
     for(int b = 0; b < candidate_count; b++)
     {
