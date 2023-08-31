@@ -141,16 +141,16 @@ void record_preferences(int ranks[])
 void add_pairs(void)
 {
     int b = 0;
-        for(int i = 0; i < candidate_count - 1; i++)
+        for(int i = 1; i < candidate_count - 1; i++)
         {
-           if(preferences[b][i + 1] < preferences[i + 1][b])
+           if(preferences[b][i] < preferences[i][b])
            {
-             pairs[pair_count].winner = i + 1;
+             pairs[pair_count].winner = i;
              pairs[pair_count].loser = b;
              pair_count++;
              b = i + 1;
            }
-           else if (preferences[b][i + 1] == preferences[i + 1][b])
+           else if (preferences[b][i] == preferences[i][b])
            {
             //do nothing lol
             b = b + 0;
@@ -158,7 +158,7 @@ void add_pairs(void)
            else
            {
              pairs[pair_count].winner = b;
-             pairs[pair_count].loser = i  + 1;
+             pairs[pair_count].loser = i;
              pair_count++;
            }
         }
