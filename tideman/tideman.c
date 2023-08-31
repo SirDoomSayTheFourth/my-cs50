@@ -118,7 +118,7 @@ void record_preferences(int ranks[])
     // TODO
 for(int b = 0; b < candidate_count; b++)
     {
-        
+        printf("%i\n", ranks[b]);
     }
     return;
 }
