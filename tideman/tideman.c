@@ -116,7 +116,7 @@ bool vote(int rank, string name, int ranks[])
 void record_preferences(int ranks[], int curvoter)
 {
     // TODO
-    for(int b = 0; b < candidate_count; b++)
+    for(int b = 0; b < candidate_count - 1; b++)
     {
         prefernces[curvoter][b] = ranks[b];
     }
