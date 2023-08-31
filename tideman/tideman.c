@@ -99,9 +99,9 @@ int main(int argc, string argv[])
 // Update ranks given a new vote
 bool vote(int rank, string name, int ranks[])
 {
-    for(int i = 0; i < candidate_count; i++)
+    for(int b = 0; b < candidate_count; b++)
     {
-        if (strcmp(name, candidates[i]) = 0)
+        if (strcmp(name, candidates[b]) = 0)
         {
            ranks[]
         }
