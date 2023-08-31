@@ -142,10 +142,11 @@ void add_pairs(void)
 {
         for(int i = 0; i < candidate_count - 1; i++)
         {
-            for(int b = i; b < candidate_count - 1; b++)
-            {
-               if(preferences[i][b + 1])
-            }
+           if(preferences[i][i + 1] > preferences[i + 1][i])
+           {
+            pairs[i].winner = preferences[i][i + 1];
+            pairs[i].loser = preferences[i + 1][i];
+           }
         }
     return;
 }
