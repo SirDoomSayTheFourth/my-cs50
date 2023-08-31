@@ -169,6 +169,7 @@ void add_pairs(void)
 void sort_pairs(void)
 {
     pair temppair;
+    int swaps = 1;
     for(int c = 0; c < candidate_count - 1; c++)
         {
             printf("%i-%i ", pairs[c].winner, pairs[c].loser);
@@ -176,13 +177,15 @@ void sort_pairs(void)
         }
     for(int i = 0; i > candidate_count - 1; i++)
     {
-        for(int b = i; b > candidate_count - 1; b++)
+        swaps = 0;
+        for(int b = i; swaps > 0; b++)
         {
             if(preferences[pairs[b].winner][pairs[b].loser] - preferences[pairs[b].loser][pairs[b].winner] > preferences[pairs[b + 1].winner][pairs[b + 1].loser] - preferences[pairs[b +1].loser][pairs[b + 1].winner])
             {
                 temppair = pairs[b + 1];
                 pairs[b + 1] = pairs[b];
                 pairs[b] = temppair;
+                swaps++;
             }
 
         }
