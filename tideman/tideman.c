@@ -140,10 +140,10 @@ void record_preferences(int ranks[])
 
 void add_pairs(void)
 {
-    int b = 0; 
-        for(int i = 0; i < candidate_count - 1; i++)
+    int b = 0;
+        for(int i = 1; i < candidate_count - 1; i++)
         {
-           if(preferences[i][i + 1] > preferences[i + 1][i])
+           if(preferences[b][i] < preferences[i][b])
            {
             pairs[i].winner = preferences[i][i + 1];
             pairs[i].loser = preferences[i + 1][i];
