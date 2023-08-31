@@ -120,7 +120,7 @@ void record_preferences(int ranks[])
     {
         for(int i = b; i < candidate_count - 1; i++)
         {
-            prefernces[ranks[b]][ranks[b + 1]] =  prefernces[ranks[b]][ranks[b + 1]] + 1;
+            preferences[ranks[b]][ranks[b + 1]] =  preferences[ranks[b]][ranks[b + 1]] + 1;
         }
     }
     return;
@@ -129,6 +129,17 @@ void record_preferences(int ranks[])
 // Record pairs of candidates where one is preferred over the other
 void add_pairs(void)
 {
+    for(int i = 0; i < candidate_count; i++)
+    {
+        for(int b = 0; i < candidate_count; b++)
+        {
+            printf("%i ",preferences[i][b]);
+
+        }
+        printf("\n");
+
+    }
+
     // TODO
     return;
 }
