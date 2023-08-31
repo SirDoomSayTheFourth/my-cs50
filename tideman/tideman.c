@@ -166,7 +166,6 @@ void add_pairs(void)
         {
             printf("%i-%i ", pairs[c].winner, pairs[c].loser);
             printf("\n");
-
         }
     return;
 }
