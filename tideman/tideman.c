@@ -143,7 +143,7 @@ void add_pairs(void)
 
         for(int i = 0; i < candidate_count; i++)
         {
-            for(int b = i; b < candidate_count; )
+            for(int b = i; b < candidate_count; b++ )
             {
                 if(preferences[b][i] < preferences[i][b])
                 {
