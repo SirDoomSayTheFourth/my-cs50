@@ -116,6 +116,11 @@ bool vote(int rank, string name, int ranks[])
 void record_preferences(int ranks[])
 {
     // TODO=
+    for(int i = 0; i < candidate_count; i++)
+    {
+        printf("%i ",ranks[i]);
+
+    }
         for(int i = 0; i < candidate_count - 1; i++)
         {
             for(int b = i; b < candidate_count - 1; b++)
