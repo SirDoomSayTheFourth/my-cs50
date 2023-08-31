@@ -145,8 +145,14 @@ void add_pairs(void)
         {
            if(preferences[b][i] < preferences[i][b])
            {
-            pairs[i].winner = preferences[i][i + 1];
-            pairs[i].loser = preferences[i + 1][i];
+             pairs[i].winner = i;
+             pairs[i].loser = b;
+             b = i;
+           }
+           else
+           {
+             pairs[i].winner = b;
+             pairs[i].loser = i;
            }
         }
     return;
