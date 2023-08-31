@@ -120,7 +120,7 @@ void record_preferences(int ranks[])
     {
         for(int i = b; i < candidate_count - 1; i++)
         {
-            preferences[ranks[i]][ranks[i + 1]] =  preferences[ranks[b]][ranks[b + 1]] + 1;
+            preferences[ranks[i]][ranks[i + 1]] =  preferences[ranks[i]][ranks[i + 1]] + 1;
         }
     }
     return;
