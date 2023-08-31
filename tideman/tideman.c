@@ -1,5 +1,6 @@
 #include <cs50.h>
 #include <stdio.h>
+#include <string.h>
 
 // Max number of candidates
 #define MAX 9
@@ -101,7 +102,7 @@ bool vote(int rank, string name, int ranks[])
 {
     for(int b = 0; b < candidate_count; b++)
     {
-        if (strcmp(name, candidates[b]) = 0)
+        if (strcmp(name, candidates[b]) == 0)
         {
            ranks[i] = b;
         }
