@@ -163,7 +163,7 @@ void add_pairs(void)
            }
         }
         for(int c = 0; c < candidate_count - 1; c++)
-        {
+        {d
             printf("%i-%i ", pairs[c].winner, pairs[c].loser);
             printf("\n");
         }
