@@ -219,11 +219,11 @@ void lock_pairs(void)
                 shouldlock = true;
                for(int b = 0; b < candidate_count - 1; b++)
                {
-                 if(preferences[pairs[i].loser][b] > preferences[b][pairs[i].loser])
+                 if(locked[pairs[i].loser][b] == true)
                  {
                     loserlockoverb = true;
                  }
-                 if(preferences[b][pairs[i].winner] > preferences[pairs[i].winner][b])
+                 if(locked[b][pairs[i].winner] == true)
                  {
                     blockedoverwinner = true;
                  }
