@@ -210,7 +210,7 @@ void lock_pairs(void)
     bool shouldlock;
              for(int i = 0; i < pair_count; i++)
              {
-                shouldlock = true;
+                shouldlock = iscycle(pairs[i].loser, pairs[i].loser);
                if (shouldlock == true && locked[pairs[i].loser][pairs[i].winner] == false)
                {
                 locked[pairs[i].winner][pairs[i].loser] = true;
@@ -219,9 +219,9 @@ void lock_pairs(void)
 
     return;
 }
-bool iscycle(int loser)
+bool iscycle(int loser, int winner)
 {
-     if(locked[loser][pairs[i].winner] == true)
+     if(locked[loser][winner] == true)
         {
           shouldlock = false;
            break;
@@ -229,9 +229,9 @@ bool iscycle(int loser)
 
     for(int b = 0; b < candidate_count - 1; b++)
                 {
-                  if(locked[pairs[i].loser][b] == true)
+                  if(locked[loser][b] == true)
                    {
-
+                    return iscycle(b, winner);
                    }
                 }
 
