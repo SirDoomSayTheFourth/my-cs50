@@ -216,7 +216,7 @@ void lock_pairs(void)
 {
      for(int i = 0; i < candidate_count; i++)
         {
-            for(int b = i; b < candidate_count; b++ )
+            for(int b = 0; b < candidate_count; b++ )
             {
                 if(preferences[i][b] > preferences[b][i])
                 {
