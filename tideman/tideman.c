@@ -248,7 +248,7 @@ void print_winner(void)
         x = 0;
         for(int b = 0; x < candidate_count; b++)
         {
-            if(locked[b][i] == false)
+            if(locked[b][i] == 1)
             {
                 x++;
                 printf("x is %i\n",x);
