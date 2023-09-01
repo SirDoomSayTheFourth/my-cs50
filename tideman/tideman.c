@@ -142,15 +142,6 @@ void record_preferences(int ranks[])
 void add_pairs(void)
 {
 
-    for(int c = 0; c < candidate_count; c++)
-        {
-            for(int i = 0; i < candidate_count; i++)
-            {
-                 printf("%i ", preferences[c][i]);
-            }
-            printf("\n");
-        }
-
         for(int i = 0; i < candidate_count; i++)
         {
             for(int b = i; b < candidate_count; b++ )
@@ -243,6 +234,14 @@ bool iscycle(int loser, int winner)
 // Print the winner of the election
 void print_winner(void)
 {
+     for(int c = 0; c < candidate_count; c++)
+        {
+            for(int i = 0; i < candidate_count; i++)
+            {
+                 printf("%i ", locked[c][i]);
+            }
+            printf("\n");
+        }
     int x = 0;
     for(int i = 0; i < candidate_count; i++)
     {
