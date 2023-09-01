@@ -211,17 +211,17 @@ void lock_pairs(void)
              for(int i = 0; i < pair_count; i++)
              {
                 shouldlock = true;
-               for(int b = 0; b < candidate_count - 1; b++)
-               {
-                 if(locked[pairs[i].loser][b] == true)
-                 {
-                   if(locked[b][pairs[i].winner] == true)
+                for(int b = 0; b < candidate_count - 1; b++)
+                {
+                  if(locked[pairs[i].loser][b] == true)
                    {
+                    if(locked[b][pairs[i].winner] == true)
+                    {
                      shouldlock = false;
                      break;
                     }
-                 }
-               }
+                   }
+                }
                if (shouldlock == true && locked[pairs[i].loser][pairs[i].winner] == false)
                {
                 locked[pairs[i].winner][pairs[i].loser] = true;
