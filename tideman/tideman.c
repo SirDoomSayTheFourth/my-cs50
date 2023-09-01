@@ -243,11 +243,16 @@ bool iscycle(int loser, int winner)
 // Print the winner of the election
 void print_winner(void)
 {
+    int x = 0;
     for(int i = 0; i < candidate_count-1; i++)
     {
-        for(int b = 0; i < candidate_count-1; i++)
+        x = 0
+        for(int b = 0; x < candidate_count-1; i++)
         {
+            if(locked[b][i] == true)
+            {
 
+            }
         }
     }
 
