@@ -254,7 +254,10 @@ void print_winner(void)
                 x++
             }
         }
-        if{}
+        if{x == candidate_count}
+        {
+            printf("%s",)
+        }
     }
 
     return;
