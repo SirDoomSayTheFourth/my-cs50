@@ -31,6 +31,7 @@ bool vote(int rank, string name, int ranks[]);
 void record_preferences(int ranks[]);
 void add_pairs(void);
 void sort_pairs(void);
+bool iscycle(int loser, int winner);
 void lock_pairs(void);
 void print_winner(void);
 
@@ -207,11 +208,11 @@ void sort_pairs(void)
 // Lock pairs into the candidate graph in order, without creating cycles
 void lock_pairs(void)
 {
-    bool shouldlock;
+    bool shouldlock = false;
              for(int i = 0; i < pair_count; i++)
              {
-                shouldlock = iscycle(pairs[i].loser, pairs[i].loser);
-               if (shouldlock == true && locked[pairs[i].loser][pairs[i].winner] == false)
+                shouldlock = iscycle(pairs[i].loser, pairs[i].winner);
+               if (shouldlock == false && locked[pairs[i].loser][pairs[i].winner] == false)
                {
                 locked[pairs[i].winner][pairs[i].loser] = true;
                }
@@ -223,18 +224,17 @@ bool iscycle(int loser, int winner)
 {
      if(locked[loser][winner] == true)
         {
-          shouldlock = false;
-           break;
+          return true;
         }
 
     for(int b = 0; b < candidate_count - 1; b++)
-                {
-                  if(locked[loser][b] == true)
-                   {
-                    return iscycle(b, winner);
-                   }
-                }
-
+        {
+           if(locked[loser][b] == true)
+            {
+               return iscycle(b, winner);
+            }
+        }
+        return false;
 }
 
 // Print the winner of the election
