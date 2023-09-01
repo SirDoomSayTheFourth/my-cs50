@@ -246,17 +246,17 @@ void print_winner(void)
     int x = 0;
     for(int i = 0; i < candidate_count-1; i++)
     {
-        x = 0
+        x = 0;
         for(int b = 0; x < candidate_count-1; b++)
         {
             if(locked[b][i] == false)
             {
-                x++
+                x++;
             }
         }
-        if{x == candidate_count}
+        if(x == candidate_count)
         {
-            printf("%s",)
+            printf("%s",candidates[i]);
         }
     }
 
