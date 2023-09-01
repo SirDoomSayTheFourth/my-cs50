@@ -182,7 +182,7 @@ void sort_pairs(void)
     for(int i = 0; swaps > 0; i++)
     {
         swaps = 0;
-        for(int b = i; b < candidate_count - 1; b++)
+        for(int b = i; b < candidate_count; b++)
         {
             if((preferences[pairs[i].winner][pairs[i].loser] - preferences[pairs[i].loser][pairs[i].winner]) > (preferences[pairs[b].winner][pairs[b].loser] - preferences[pairs[b].loser][pairs[b].winner]))
             {
