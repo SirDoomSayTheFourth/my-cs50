@@ -215,7 +215,7 @@ void lock_pairs(void)
                 shouldlock =  true;
                 for(int b = i - 1; 0 <= b; b--)
                 {
-                    if(preferences[pairs[i].winner][pairs[b].loser] > preferences[pairs[b].loser][pairs[i].winner])
+                    if(preferences[pairs[i].winner][pairs[b].loser] < preferences[pairs[b].loser][pairs[i].winner])
                     {
                         shouldlock = false;
                         break;
