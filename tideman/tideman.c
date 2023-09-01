@@ -211,11 +211,12 @@ void lock_pairs(void)
 {
      for(int i = 0; i < pair_count; i++)
         {
-            if (preferences[pairs[i].winner][pairs[i].loser])
+            if (preferences[pairs[i].winner][pairs[i - 1].loser] > preferences[pairs[i - 1].loser][pairs[i].winner])
             {
+                 locked[pairs[i].winner][pairs[i].loser] = true;
 
             }
-                   locked[pairs[i].winner][pairs[i].loser] = true;
+
         }
         for(int c = 0; c < candidate_count; c++)
         {
