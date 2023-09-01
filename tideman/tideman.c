@@ -231,7 +231,7 @@ bool iscycle(int loser, int winner)
         {
            if(locked[loser][b] == true)
             {
-               return iscycle(b, winner);
+               iscycle(b, winner);
             }
         }
         return false;
