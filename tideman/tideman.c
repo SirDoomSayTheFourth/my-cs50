@@ -257,7 +257,6 @@ void print_winner(void)
         if(x == candidate_count - 1)
         {
             printf("%s\n",candidates[i]);
-            break;
         }
     }
 
