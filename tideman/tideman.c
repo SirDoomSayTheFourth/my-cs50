@@ -212,7 +212,7 @@ void lock_pairs(void)
     bool loserlockoverb = false;
     bool blockedoverwinner = false;
     bool shouldlock = true;
-             for(int i = 0; i < candidate_count; i++)
+             for(int i = 0; i < pair_count; i++)
              {
                 loserlockoverb = false;
                 blockedoverwinner = false;
