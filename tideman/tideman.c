@@ -213,7 +213,7 @@ void lock_pairs(void)
              for(int i = 0; i < pair_count; i++)
              {
                 shouldlock = true;
-               for(int b = 0; b < candidate_count - 1; b++)
+               for(int b = 0; b < candidate_count; b++)
                {
                  if(locked[pairs[i].loser][b] == true)
                  {
