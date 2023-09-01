@@ -225,6 +225,15 @@ void lock_pairs(void)
             }
 
         }
+        for(int c = 0; c < candidate_count; c++)
+        {
+            for(int i = 0; i < candidate_count; i++)
+            {
+                 printf("%s ", locked[c][i]);
+            }
+            printf("\n");
+        }
+
     return;
 }
 
