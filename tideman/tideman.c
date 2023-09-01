@@ -16,8 +16,7 @@ typedef struct
 {
     int winner;
     int loser;
-}
-pair;
+} pair;
 
 // Array of candidates
 string candidates[MAX];
@@ -101,12 +100,12 @@ int main(int argc, string argv[])
 // Update ranks given a new vote
 bool vote(int rank, string name, int ranks[])
 {
-    for(int b = 0; b < candidate_count; b++)
+    for (int b = 0; b < candidate_count; b++)
     {
         if (strcmp(name, candidates[b]) == 0)
         {
-           ranks[rank] = b;
-           return true;
+            ranks[rank] = b;
+            return true;
         }
     }
 
@@ -117,34 +116,24 @@ bool vote(int rank, string name, int ranks[])
 void record_preferences(int ranks[])
 {
     // TODO=
-        for(int i = 0; i < candidate_count - 1; i++)
+    for (int i = 0; i < candidate_count - 1; i++)
+    {
+        for (int b = i; b < candidate_count - 1; b++)
         {
-            for(int b = i; b < candidate_count - 1; b++)
-            {
-               preferences[ranks[i]][ranks[b + 1]] =  preferences[ranks[i]][ranks[b + 1]] + 1;
-            }
+            preferences[ranks[i]][ranks[b + 1]] = preferences[ranks[i]][ranks[b + 1]] + 1;
         }
+    }
     return;
 }
 
 
-// Record pairs of candidates where one is preferred over the other for(int i = 0; i < candidate_count; i++)
-    //{
-       // for(int b = 0; b < candidate_count; b++)
-       // {
-         //   printf("%i ",preferences[i][b]);
-
-       // }
-     //   printf("\n");
-
-   // }
 
 void add_pairs(void)
 {
 
-        for(int i = 0; i < candidate_count; i++)
-        {
-            for(int b = i; b < candidate_count; b++ )
+    for (int i = 0; i < candidate_count; i++)
+    {
+        for(int b = i; b < candidate_count; b++ )
             {
                 if(preferences[b][i] < preferences[i][b])
                 {
