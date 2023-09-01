@@ -133,27 +133,26 @@ void add_pairs(void)
 
     for (int i = 0; i < candidate_count; i++)
     {
-        for(int b = i; b < candidate_count; b++ )
+        for (int b = i; b < candidate_count; b++)
+        {
+            if (preferences[b][i] < preferences[i][b])
             {
-                if(preferences[b][i] < preferences[i][b])
-                {
-                    pairs[pair_count].winner = i;
-                    pairs[pair_count].loser = b;
-                    pair_count++;
-
-                 }
-                else if (preferences[b][i] == preferences[i][b])
-                {
-                 //do nothing lol
-                 }
-                 else
-                  {
-                      pairs[pair_count].winner = b;
-                      pairs[pair_count].loser = i;
-                     pair_count++;
-                   }
+                pairs[pair_count].winner = i;
+                pairs[pair_count].loser = b;
+                pair_count++;
+            }
+            else if (preferences[b][i] == preferences[i][b])
+            {
+                // do nothing lol
+            }
+            else
+            {
+                pairs[pair_count].winner = b;
+                pairs[pair_count].loser = i;
+                pair_count++;
             }
         }
+    }
     return;
 }
 
@@ -162,19 +161,19 @@ void sort_pairs(void)
 {
     pair temppair;
     int swaps = 1;
-    for(int i = 0; swaps > 0; i++)
+    for (int i = 0; swaps > 0; i++)
     {
         swaps = 0;
-        for(int b = i; b < candidate_count; b++)
+        for (int b = i; b < candidate_count; b++)
         {
-            if((preferences[pairs[i].winner][pairs[i].loser] - preferences[pairs[i].loser][pairs[i].winner]) < (preferences[pairs[b].winner][pairs[b].loser] - preferences[pairs[b].loser][pairs[b].winner]))
+            if ((preferences[pairs[i].winner][pairs[i].loser] - preferences[pairs[i].loser][pairs[i].winner]) <
+                (preferences[pairs[b].winner][pairs[b].loser] - preferences[pairs[b].loser][pairs[b].winner]))
             {
                 temppair = pairs[b];
                 pairs[b] = pairs[i];
                 pairs[i] = temppair;
                 swaps++;
             }
-
         }
     }
     return;
@@ -184,35 +183,35 @@ void sort_pairs(void)
 void lock_pairs(void)
 {
     bool shouldlock = false;
-             for(int i = 0; i < pair_count; i++)
-             {
-                shouldlock = iscycle(pairs[i].loser, pairs[i].winner);
-               if (shouldlock == false && locked[pairs[i].loser][pairs[i].winner] == false)
-               {
-                locked[pairs[i].winner][pairs[i].loser] = true;
-               }
-             }
+    for (int i = 0; i < pair_count; i++)
+    {
+        shouldlock = iscycle(pairs[i].loser, pairs[i].winner);
+        if (shouldlock == false && locked[pairs[i].loser][pairs[i].winner] == false)
+        {
+            locked[pairs[i].winner][pairs[i].loser] = true;
+        }
+    }
 
     return;
 }
 bool iscycle(int loser, int winner)
 {
-     if(locked[loser][winner] == true)
-        {
-          return true;
-        }
+    if (locked[loser][winner] == true)
+    {
+        return true;
+    }
 
-    for(int b = 0; b < candidate_count - 1; b++)
+    for (int b = 0; b < candidate_count - 1; b++)
+    {
+        if (locked[loser][b] == true)
         {
-           if(locked[loser][b] == true)
+            if (iscycle(b, winner) == true)
             {
-               if(iscycle(b, winner) == true)
-               {
                 return true;
-               }
             }
         }
-        return false;
+    }
+    return false;
 }
 
 // Print the winner of the election
@@ -220,19 +219,19 @@ void print_winner(void)
 {
 
     int x = 0;
-    for(int i = 0; i < candidate_count; i++)
+    for (int i = 0; i < candidate_count; i++)
     {
         x = 0;
-        for(int b = 0; b < candidate_count; b++)
+        for (int b = 0; b < candidate_count; b++)
         {
-            if(locked[b][i] == 0)
+            if (locked[b][i] == 0)
             {
                 x++;
             }
         }
-        if(x == candidate_count)
+        if (x == candidate_count)
         {
-            printf("%s\n",candidates[i]);
+            printf("%s\n", candidates[i]);
         }
     }
 
