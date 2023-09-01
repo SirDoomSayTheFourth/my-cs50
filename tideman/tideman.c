@@ -141,6 +141,15 @@ void record_preferences(int ranks[])
 void add_pairs(void)
 {
 
+    for(int c = 0; c < candidate_count; c++)
+        {
+            for(int i = 0; i < candidate_count; i++)
+            {
+                 printf("%i ", preferences[c][i]);
+            }
+            printf("\n");
+        }
+
         for(int i = 0; i < candidate_count; i++)
         {
             for(int b = i; b < candidate_count; b++ )
