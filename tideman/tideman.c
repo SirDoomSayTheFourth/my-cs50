@@ -214,41 +214,30 @@ void lock_pairs(void)
     bool shouldlock;
              for(int i = 0; i < pair_count; i++)
              {
-                loserlockoverb = false;
+                loserlockoverb = false; b
                 blockedoverwinner = false;
                 shouldlock = true;
-               for(int b = 0; b < candidate_count; b++)
+               for(int b = 0; b < candidate_count - 1; b++)
                {
-                if(preferences[pairs[i].loser][b] > preferences[b][pairs[i].loser])
-                {
+                 if(preferences[pairs[i].loser][b] > preferences[b][pairs[i].loser])
+                 {
                     loserlockoverb = true;
-                }
-                if(preferences[b][pairs[i].winner] > preferences[pairs[i].winner][b])
-                {
+                 }
+                 if(preferences[b][pairs[i].winner] > preferences[pairs[i].winner][b])
+                 {
                     blockedoverwinner = true;
-                }
-                if(blockedoverwinner == true && loserlockoverb == true)
-                {
+                 }
+                 if(blockedoverwinner == true && loserlockoverb == true)
+                 {
                     shouldlock = false;
-                    break;
-                }
+                     break;
+                  }
                }
                if (shouldlock == true && locked[pairs[i].loser][pairs[i].winner] == false)
                {
                 locked[pairs[i].winner][pairs[i].loser] = true;
                }
              }
-
-
-
-        for(int c = 0; c < candidate_count; c++)
-        {
-            for(int i = 0; i < candidate_count; i++)
-            {
-                 printf("%d ", locked[c][i]);
-            }
-            printf("\n");
-        }
 
     return;
 }
