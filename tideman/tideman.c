@@ -179,10 +179,10 @@ void sort_pairs(void)
             printf("%i-%i ", pairs[c].winner, pairs[c].loser);
             printf("\n");
         }
-    for(int i = 0; i > candidate_count - 1; i++)
+    for(int i = 0; swaps > 0; i++)
     {
         swaps = 0;
-        for(int b = i; swaps > 0; b++)
+        for(int b = i; b > candidate_count; b++)
         {
             if(preferences[pairs[b].winner][pairs[b].loser] - preferences[pairs[b].loser][pairs[b].winner] > preferences[pairs[b + 1].winner][pairs[b + 1].loser] - preferences[pairs[b +1].loser][pairs[b + 1].winner])
             {
