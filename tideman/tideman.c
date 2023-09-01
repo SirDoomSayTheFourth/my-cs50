@@ -244,7 +244,7 @@ bool iscycle(int loser, int winner)
 void print_winner(void)
 {
     int x = 0;
-    for(int i = 0; i < candidate_count-1; i++)
+    for(int i = 0; i < candidate_count; i++)
     {
         x = 0;
         for(int b = 0; x < candidate_count-1; b++)
