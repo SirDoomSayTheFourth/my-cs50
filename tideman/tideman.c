@@ -208,7 +208,7 @@ void sort_pairs(void)
 void lock_pairs(int r)
 {
     bool shouldlock = true;
-    int i = r;
+    int i = 0;
                 for(int b = 0; b < candidate_count - 1; b++)
                 {
                   if(locked[pairs[i].loser][b] == true)
@@ -226,13 +226,11 @@ void lock_pairs(int r)
                 locked[pairs[i].winner][pairs[i].loser] = true;
 
                }
-               if (i < pair_count)
+               if (r < pair_count)
                {
-                i++;
-                lock_pairs(i);
+                r++;
+                lock_pairs(r);
                }
-
-
     return;
 }
 
