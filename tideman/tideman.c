@@ -220,7 +220,7 @@ void lock_pairs(void)
             {
                 if(preferences[i][b] > preferences[b][i])
                 {
-                   
+                   locked[i][b] = true;
                  }
             }
 
