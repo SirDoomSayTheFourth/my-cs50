@@ -221,7 +221,7 @@ void lock_pairs(void)
                  {
                     loserlockoverb = true;
                  }
-                 if(preferences[b][pairs[i].winner] == true)
+                 if(locked[b][pairs[i].winner] == true)
                  {
                     blockedoverwinner = true;
                  }
