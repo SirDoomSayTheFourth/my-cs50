@@ -214,7 +214,7 @@ void lock_pairs(void)
     bool shouldlock;
              for(int i = 0; i < pair_count; i++)
              {
-                loserlockoverb = false; b
+                loserlockoverb = false;
                 blockedoverwinner = false;
                 shouldlock = true;
                for(int b = 0; b < pair_count; b++)
