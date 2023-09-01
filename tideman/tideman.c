@@ -221,7 +221,8 @@ void lock_pairs(void)
                      break;
                     }
                    }
-                
+                }
+
                if (shouldlock == true && locked[pairs[i].loser][pairs[i].winner] == false)
                {
                 locked[pairs[i].winner][pairs[i].loser] = true;
