@@ -230,6 +230,7 @@ void lock_pairs(void)
                 if(blockedoverwinner == true && loserlockoverb == true)
                 {
                     shouldlock = false;
+                    break;
                 }
                }
                if (shouldlock == true)
