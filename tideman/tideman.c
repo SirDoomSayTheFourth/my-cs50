@@ -230,6 +230,7 @@ void lock_pairs(void)
 
     return;
 }
+bool iscycle()
 
 // Print the winner of the election
 void print_winner(void)
