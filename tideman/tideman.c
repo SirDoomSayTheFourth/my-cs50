@@ -222,6 +222,7 @@ void lock_pairs(void)
 }
 bool iscycle(int loser, int winner)
 {
+    bool should;
      if(locked[loser][winner] == true)
         {
           return true;
