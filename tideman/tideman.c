@@ -247,14 +247,14 @@ void print_winner(void)
     for(int i = 0; i < candidate_count; i++)
     {
         x = 0;
-        for(int b = 0; x < candidate_count-1; b++)
+        for(int b = 0; x < candidate_count; b++)
         {
             if(locked[b][i] == false)
             {
                 x++;
             }
         }
-        if(x == candidate_count - 1)
+        if(x == candidate_count)
         {
             printf("%s\n",candidates[i]);
         }
