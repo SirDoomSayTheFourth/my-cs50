@@ -254,9 +254,10 @@ void print_winner(void)
                 x++;
             }
         }
-        if(x == candidate_count)
+        if(x == candidate_count - 1)
         {
-            printf("%s",candidates[i]);
+            printf("%s\n",candidates[i]);
+            break;
         }
     }
 
