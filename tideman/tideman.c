@@ -221,7 +221,7 @@ void lock_pairs(void)
 }
 bool iscycle(int loser)
 {
-     if(locked[b][pairs[i].winner] == true)
+     if(locked[loser][pairs[i].winner] == true)
         {
           shouldlock = false;
            break;
