@@ -252,6 +252,7 @@ void print_winner(void)
             if(locked[b][i] == false)
             {
                 x++;
+                printf("x is %i\n",x);
             }
         }
         if(x == candidate_count)
