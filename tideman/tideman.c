@@ -214,7 +214,7 @@ void lock_pairs(void)
                bool blockedoverwinner
                for(int b = 0; b < candidate_count - 1; b++)
                {
-                if((preferences[pairs[i].loser][pairs[i].loser])
+                if(preferences[pairs[i].loser][b] > preferences[pairs[i].loser][b])
 
                }
                     locked[pairs[i].winner][pairs[i].loser] = true;
