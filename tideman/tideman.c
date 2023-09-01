@@ -31,7 +31,7 @@ bool vote(int rank, string name, int ranks[]);
 void record_preferences(int ranks[]);
 void add_pairs(void);
 void sort_pairs(void);
-void lock_pairs(int r);
+void lock_pairs(void);
 void print_winner(void);
 
 int main(int argc, string argv[])
@@ -92,7 +92,7 @@ int main(int argc, string argv[])
 
     add_pairs();
     sort_pairs();
-    lock_pairs(0);
+    lock_pairs();
     print_winner();
     return 0;
 }
@@ -205,10 +205,12 @@ void sort_pairs(void)
 }
 
 // Lock pairs into the candidate graph in order, without creating cycles
-void lock_pairs(int r)
+void lock_pairs(void)
 {
-    bool shouldlock = true;
-    int i = 0;
+    bool shouldlock;
+             for(int i = 0; i < pair_count; i++)
+             {
+                shouldlock = true;
                 for(int b = 0; b < candidate_count - 1; b++)
                 {
                   if(locked[pairs[i].loser][b] == true)
@@ -220,17 +222,12 @@ void lock_pairs(int r)
                     }
                    }
                 }
-
                if (shouldlock == true && locked[pairs[i].loser][pairs[i].winner] == false)
                {
                 locked[pairs[i].winner][pairs[i].loser] = true;
+               }
+             }
 
-               }
-               if (r < pair_count)
-               {
-                r++;
-                lock_pairs(r);
-               }
     return;
 }
 
