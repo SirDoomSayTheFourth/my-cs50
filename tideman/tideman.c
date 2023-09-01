@@ -209,24 +209,12 @@ void sort_pairs(void)
 // Lock pairs into the candidate graph in order, without creating cycles
 void lock_pairs(void)
 {
-    bool shouldlock;
             for(int i = 0; i < pair_count; i++)
             {
-                shouldlock =  true;
-                for(int b = i - 1; 0 <= b; b--)
-                {
-                    if(preferences[pairs[i].winner][pairs[b].loser] < preferences[pairs[b].loser][pairs[i].winner])
-                    {
-                        shouldlock = false;
-                        break;
-                    }
-                }
-                if(shouldlock == true)
-                {
                     locked[pairs[i].winner][pairs[i].loser] = true;
-                }
+             }
 
-            }
+            
 
         for(int c = 0; c < candidate_count; c++)
         {
