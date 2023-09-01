@@ -229,7 +229,7 @@ void lock_pairs(void)
         {
             for(int i = 0; i < candidate_count; i++)
             {
-                 printf("%s ", locked[c][i]);
+                 printf("%d ", locked[c][i]);
             }
             printf("\n");
         }
