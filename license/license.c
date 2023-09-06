@@ -28,7 +28,7 @@ int main(int argc, char *argv[])
 
 
         // Save plate number in array
-        strcopy();
+        strcpy(plates[idx], buffer);
         idx++;
     }
 
