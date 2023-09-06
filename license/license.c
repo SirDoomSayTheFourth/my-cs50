@@ -1,6 +1,5 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include <string.h>
 
 int main(int argc, char *argv[])
 {
@@ -12,10 +11,10 @@ int main(int argc, char *argv[])
     }
 
     // Create buffer to read into
-    char *buffer = malloc(7);
+    char buffer[7];
 
     // Create array to store plate numbers
-    char *plates[8];
+    char *plates = malloc(8);
 
     FILE *infile = fopen(argv[1], "r");
 
@@ -26,9 +25,8 @@ int main(int argc, char *argv[])
         // Replace '\n' with '\0'
         buffer[6] = '\0';
 
-
         // Save plate number in array
-        strcpy(plates[idx], buffer);
+        plates[idx] = buffer;
         idx++;
     }
 
