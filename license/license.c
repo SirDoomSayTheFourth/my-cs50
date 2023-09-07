@@ -22,7 +22,7 @@ int main(int argc, char *argv[])
     for (int i = 0; i < 7; i++)
     {
         // Replace '\n' with '\0'
-        fread(buffer, 7, 7, infile);
+        fread(buffer, 1, 7, infile);
         buffer[6] = '\0';
 
         // Save plate number in array
