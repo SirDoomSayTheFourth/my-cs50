@@ -21,6 +21,11 @@ int main(int argc, char *argv[])
     {
         return 1;
     }
+    else
+    {
+        printf("%p\n", infile);
+
+    }
 
     int idx = 0;
 
