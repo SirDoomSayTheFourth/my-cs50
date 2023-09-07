@@ -6,7 +6,14 @@
 
 int main(void)
 {
-    char *bruh = "bruh";
-    printf("%s\n", bruh);
+    char *bruh[8];
+    for(int i = 0; i < 5; i++)
+    {
+        
+        bruh[i] = "bruh";
+
+       printf("%s\n", bruh[i]);
+    }
+
 
 }
