@@ -21,16 +21,12 @@ int main(int argc, char *argv[])
     {
         return 1;
     }
-    else
-    {
-        printf("%p\n", infile);
 
-    }
 
     int idx = 0;
 
 
-    while (fread(buffer, 1, 7, infile) == 7)
+    while (fread(buffer[idx], 1, 7, infile) == 7)
     {
         // Replace '\n' with '\0'
         buffer[idx][6] = '\0';
