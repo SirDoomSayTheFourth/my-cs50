@@ -8,6 +8,7 @@
         "string_view": "c",
         "random": "c",
         "numbers": "c",
-        "typeinfo": "c"
+        "typeinfo": "c",
+        "stdlib.h": "c"
     }
 }
