@@ -8,7 +8,7 @@
 
 int main(void)
 {
-    char *bruh[5] = malloc(5);
+    char bruh= malloc(5*5);
     for(int i = 0; i < 5; i++)
     {
 
