@@ -11,7 +11,7 @@ int main(int argc, char *argv[])
     }
 
     // Create buffer to read into
-    char *buffer = malloc(7);
+    char *buffer = malloc(7000);
 
     // Create array to store plate numbers
     char *plates[8];
@@ -19,7 +19,7 @@ int main(int argc, char *argv[])
     FILE *infile = fopen(argv[1], "r");
 
     int idx = 0;
-    
+
 
     while (fread(buffer, 1, 7, infile) == 7)
     {
