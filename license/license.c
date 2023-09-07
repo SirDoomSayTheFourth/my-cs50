@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <stdlib.h>
 
 int main(int argc, char *argv[])
 {
@@ -10,7 +11,7 @@ int main(int argc, char *argv[])
     }
 
     // Create buffer to read into
-    char *buffer[7];
+    char *buffer = malloc(7);
 
     // Create array to store plate numbers
     char *plates[8];
@@ -25,7 +26,7 @@ int main(int argc, char *argv[])
         buffer[6] = '\0';
 
         // Save plate number in array
-        plates[idx] = buffer[idx];
+        plates[idx] = buffer;
         idx++;
     }
 
