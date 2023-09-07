@@ -8,11 +8,11 @@
 
 int main(void)
 {
-    char bruh= malloc(5*5);
+    char bruh[6][6];
     for(int i = 0; i < 5; i++)
     {
 
-        bruh[i] = "bruh";
+        *bruh[i] = "bruh";
 
        printf("%s\n", bruh[i]);
     }
