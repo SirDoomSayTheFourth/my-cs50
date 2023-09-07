@@ -19,16 +19,14 @@ int main(int argc, char *argv[])
 
     FILE *infile = fopen(argv[1], "r");
 
-    int idx = 0;
-
-    while (fread(buffer, 1, 7, infile) == 0)
+    for (int i = 0; i < 7; i++)
     {
         // Replace '\n' with '\0'
+        fread(buffer, 1, 7, infile);
         buffer[6] = '\0';
 
         // Save plate number in array
-        strcpy(plates[idx], buffer);
-        idx++;
+        strcpy(plates[i], buffer);
     }
 
     for (int i = 0; i < 8; i++)
