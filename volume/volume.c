@@ -32,9 +32,10 @@ int main(int argc, char *argv[])
     }
 
     float factor = atof(argv[3]);
+    char *buffer = malloc(44);
 
-    fread(HEADER_SIZE, 44, 1, input);
-    fwrite
+    fread(buffer, 44, 1, input);
+    fwrite(buffer, 44, 1, output);
 
 
     // TODO: Read samples from input file and write updated data to output file
