@@ -40,7 +40,8 @@ int main(int argc, char *argv[])
     int16_t buffer[2];
     while(fread(&buffer, 2*sizeof(int16_t), 2, input) > 0)
     {
-        buffer = factor * buffer;
+        buffer[0] = factor * buffer[0];
+        buffer[1] = factor * buffer[1];
         fwrite(&buffer, 2*sizeof(int16_t), 2, output);
     }
 
