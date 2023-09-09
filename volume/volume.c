@@ -33,7 +33,9 @@ int main(int argc, char *argv[])
 
     float factor = atof(argv[3]);
 
-    fread(input, )
+    fread(HEADER_SIZE, 44, 1, input);
+    fwrite
+
 
     // TODO: Read samples from input file and write updated data to output file
 
