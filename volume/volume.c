@@ -32,7 +32,7 @@ int main(int argc, char *argv[])
     }
 
     float factor = atof(argv[3]);
-    char *buffer = malloc(44);
+    char *buffer = malloc(HEADER_SIZE);
 
     fread(buffer, 44, 1, input);
     fwrite(buffer, 44, 1, output);
