@@ -37,8 +37,8 @@ int main(int argc, char *argv[])
     fread(header, HEADER_SIZE, 1, input);
     fwrite(header, HEADER_SIZE, 1, output);
 
-    int16_t *buffer = malloc(2*sizeof(int16_t));
-    while(fread(buffer, 2*sizeof(int16_t), 2, input) > 0)
+    int16_t buffer[2];
+    while(fread(&buffer, 2*sizeof(int16_t), 2, input) > 0)
     {
         buffer = factor * buffer;
         fwrite(buffer, 2*sizeof(int16_t), 2, output);
