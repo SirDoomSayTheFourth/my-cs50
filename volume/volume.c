@@ -37,6 +37,8 @@ int main(int argc, char *argv[])
     fread(buffer, 44, 1, input);
     fwrite(buffer, 44, 1, output);
 
+    while(fread(, 2, 1, input))
+
 
     // TODO: Read samples from input file and write updated data to output file
 
