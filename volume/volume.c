@@ -38,7 +38,7 @@ int main(int argc, char *argv[])
     fwrite(header, HEADER_SIZE, 1, output);
 
     int16_t buffer[2];
-    while(fread(&buffer, 2*sizeof(int16_t), 2, input) > 0)
+    while(fread(*buffer, 2*sizeof(int16_t), 2, input) > 0)
     {
         buffer = factor * buffer;
         fwrite(buffer, 2*sizeof(int16_t), 2, output);
