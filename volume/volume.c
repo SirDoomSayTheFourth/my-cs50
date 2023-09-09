@@ -32,12 +32,17 @@ int main(int argc, char *argv[])
     }
 
     float factor = atof(argv[3]);
-    char *buffer = malloc(HEADER_SIZE);
+    uint8_t header[HEADER_SIZE];
 
-    fread(buffer, HEADER_SIZE, 1, input);
-    fwrite(buffer, HEADER_SIZE, 1, output);
+    fread(header, HEADER_SIZE, 1, input);
+    fwrite(header, HEADER_SIZE, 1, output);
 
-    while(fread(, 2, 1, input) > 0)
+    int16_t buffer = malloc(2*sizeof(int16_t));
+    while(fread(buffer, 2*sizeof(int16_t), 2, input) > 0)
+    {
+        buffer = volume * buffer;
+        fwrite(buffer, 2*sizeof(int16_t), 2, output);
+    }
 
 
     // TODO: Read samples from input file and write updated data to output file
