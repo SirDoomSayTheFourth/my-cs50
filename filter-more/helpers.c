@@ -79,9 +79,14 @@ void checkavg(RGBTRIPLE surpixels[], RGBTRIPLE image, int numbpixels)
     int green;
     for(int i = 0; i < numbpixels; i++)
     {
-        red = red + surpixels[i].rgbtRed
-
+        red = red + surpixels[i].rgbtRed;
+        blue = blue + surpixels[i].rgbtBlue;
+        green = green + surpixels[i].rgbtgreen;
     }
+    red = red / numbpixels;
+    blue = blue / numbpixels;
+    green = green / numbpixels;
+    image.rgbtblue
 }
 
 // Detect edges
