@@ -1,0 +1,53 @@
+#include "helpers.h"
+
+// Convert image to grayscale
+void grayscale(int height, int width, RGBTRIPLE image[height][width])
+{
+    int avg;
+    int rgb[3];
+    for(int i = 0; i < height; i++)
+    {
+        for(int b = 0; b < width; b++)
+        {
+           rgb[0] = image[i][b].rgbtBlue;
+           rgb[1] = image[i][b].rgbtGreen;
+           rgb[2] = image[i][b].rgbtRed;
+           avg = (rgb[0] + rgb[1] + rgb[2]) / 3;
+           image[i][b].rgbtBlue = avg;
+           image[i][b].rgbtGreen = avg;
+           image[i][b].rgbtRed = avg;
+
+        }
+    }
+    return;
+}
+
+// Reflect image horizontally
+void reflect(int height, int width, RGBTRIPLE image[height][width])
+{
+    RGBTRIPLE tempixel;
+    for(int i = 0; i < height/2; i++)
+    {
+        for(int b = 0, half = width/2; b < half; b++)
+        {
+          tempixel = image[b][i];
+          image[b][i] = image[width - b][i - height];
+          image[width - b][i - height] = tempixel;
+
+
+        }
+    }
+    return;
+}
+
+// Blur image
+void blur(int height, int width, RGBTRIPLE image[height][width])
+{
+    return;
+}
+
+// Detect edges
+void edges(int height, int width, RGBTRIPLE image[height][width])
+{
+    return;
+}
