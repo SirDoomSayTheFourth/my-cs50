@@ -49,6 +49,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
     {
         for(int b = 0; b < width; b++)
         {
+            for()
 
 
         }
@@ -61,3 +62,4 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
 {
     return;
 }
+
