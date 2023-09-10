@@ -54,7 +54,10 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             for(int j = i - 1; j <= (i+1); j++)
             {
                 checkery = j;
-                if (checkery < 0 || checkery > height)
+                if (checkery > -1 || checkery < height)
+                {
+                    
+                }
             }
 
 
