@@ -57,7 +57,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                 {
                     for(int checkerx = row - 1; checkerx < 2; checkerx++)
                     {
-                        if(checkerx > -1 || checkerx < height)
+                        if(checkerx > -1 || checkerx < width)
                         {
                             surpixels[numbpixels] = image[checkery][checkerx];
                             numbpixels++;
