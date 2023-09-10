@@ -52,14 +52,15 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
         for(int b = 0; b < width; b++)
         {
             //following 2 loops are for checking the surrounding pixels
-            for(int j = i - 1; j <= (i+1); j++)
+            for(int j = i - 1; j < 2; j++)
             {
                 checkery = j;
                 if (checkery > -1 || checkery < height)
                 {
-                    for(int c = i - 1; c <= (i+1); c++)
+                    for(int c = i - 1; c < 2; c++)
                     {
-                        
+                        checkerx =
+
                     }
                 }
             }
