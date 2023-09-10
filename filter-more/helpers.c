@@ -66,11 +66,13 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                 }
             }
             //all surronding pixels checked
+
         }
     }
     //this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
     return;
 }
+void checkavg()
 
 // Detect edges
 void edges(int height, int width, RGBTRIPLE image[height][width])
