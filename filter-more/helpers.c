@@ -66,7 +66,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                 }
             }
             //all surronding pixels checked
-            image[row][column] =checkavg(surpixels[9], numbpixels);
+            image[row][column] =checkavg(surpixels, numbpixels);
 
         }
     }
@@ -90,7 +90,7 @@ RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
     green = green / numbpixels;
     image.rgbtRed = red;
     image.rgbtBlue = blue;
-    image.rgbt.Green = green;
+    image.rgbtGreen = green;
     return image;
 }
 
