@@ -26,12 +26,12 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
 void reflect(int height, int width, RGBTRIPLE image[height][width])
 {
     RGBTRIPLE tempixel;
-    for(int i = 0; i < height; i++)
+    for(int i = 0; i < width; i++)
     {
-        for(int b = 0, half = width/2; b < 100; b++)
+        for(int b = 0, half = width/2; b < height/2; b++)
         {
             tempixel = image[b][i];
-            image[b][i] =image [height - b][width - i];
+            image[b][i] =image [height - b][i];
             image [height - b][width - i] = tempixel;
         }
     }
