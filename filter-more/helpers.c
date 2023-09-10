@@ -30,8 +30,8 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
     {
         for(int b = 0, half = height/2; b < half; b++)
         {
-            tempixel = image[b][width];
-            image[b][width] =image [b][i];
+            tempixel = image[b][width -b];
+            image[b][width -b] =image [b][i];
             image [b][i] = tempixel;
         }
     }
