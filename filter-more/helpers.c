@@ -42,14 +42,21 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
 // Blur image
 void blur(int height, int width, RGBTRIPLE image[height][width])
 {
-    int surpixels;
-    int checkerx;
+    int numbpixels;
+    RGBTRIPLE surpixels;
     int checkery;
+    int checkerx;
+
     for(int i = 0; i < height; i++)
     {
         for(int b = 0; b < width; b++)
         {
-            
+            for(int j = i - 1; j <= (i+1); j++)
+            {
+                checkery = j;
+                if (checkery < 0 || checkery > height)
+            }
+
 
 
         }
