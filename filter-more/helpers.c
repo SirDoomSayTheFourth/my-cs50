@@ -44,29 +44,26 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
 {
     int numbpixels;
     RGBTRIPLE surpixels[9];
-    int checkery;
-    int checkerx;
     //first 2 loops are for checking every pixel
-    for(int i = 0; i < height; i++)
+    for(int row = 0; row < height; row++)
     {
-        for(int b = 0; b < width; b++)
+        for(int column = 0; column < width; column++)
         {
+            numbpixels = 0
             //following 2 loops are for checking the surrounding pixels
-            for(int j = i - 1; j < 2; j++)
+            for(int checkery = row - 1; checkery < 2; checkery++)
             {
-                checkery = j;
                 if (checkery > -1 || checkery < height)
                 {
-                    for(int c = i - 1; c < 2; c++)
+                    for(int checkerx = row - 1; checkerx < 2; checkerx++)
                     {
-                        checkerx =
+                        if(checkerx > -1 || checkerx < height)
+                        {
 
+                        }
                     }
                 }
             }
-
-
-
         }
     }
     //this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
