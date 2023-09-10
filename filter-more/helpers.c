@@ -72,14 +72,14 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
     //this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
     return;
 }
-void checkavg(RGBTRIPLE surpixels, RGBTRIPLE image, int numbpixels)
+void checkavg(RGBTRIPLE surpixels[], RGBTRIPLE image, int numbpixels)
 {
     int red;
     int blue;
     int green;
     for(int i = 0; i < numbpixels; i++)
     {
-        
+        red = red + surpixels[i].rgbtRed
 
     }
 }
