@@ -56,7 +56,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                 checkery = j;
                 if (checkery > -1 || checkery < height)
                 {
-                    
+                    checkerx = j - 1
                 }
             }
 
