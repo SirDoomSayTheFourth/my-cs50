@@ -59,11 +59,14 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                     {
                         if(checkerx > -1 || checkerx < height)
                         {
+                            surpixels[numbpixels] = image[checkery][checkerx];
+                            
 
                         }
                     }
                 }
             }
+            //all surronding pixels checked
         }
     }
     //this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
