@@ -49,7 +49,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
     {
         for(int column = 0; column < width; column++)
         {
-            numbpixels = 0
+            numbpixels = 0;
             //following 2 loops are for checking the surrounding pixels of the pixel in question
             for(int checkery = row - 1; checkery < 2; checkery++)
             {
@@ -66,22 +66,24 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                 }
             }
             //all surronding pixels checked
+            image[row][column] =checkavg(surpixels[9], numbpixels);
 
         }
     }
     //this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
     return;
 }
-RGBTRIPLE checkavg(RGBTRIPLE surpixels[], RGBTRIPLE image, int numbpixels)
+RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
 {
     int red;
     int blue;
     int green;
+    RGBTRIPLE image;
     for(int i = 0; i < numbpixels; i++)
     {
         red = red + surpixels[i].rgbtRed;
         blue = blue + surpixels[i].rgbtBlue;
-        green = green + surpixels[i].rgbtgreen;
+        green = green + surpixels[i].rgbtGreen;
     }
     red = red / numbpixels;
     blue = blue / numbpixels;
