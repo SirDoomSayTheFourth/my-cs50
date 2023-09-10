@@ -28,7 +28,7 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
     RGBTRIPLE tempixel;
     for(int i = 0; i < height; i++)
     {
-        for(int b = 0, half = width/2; b < half; b++)
+        for(int b = 0, half = width/2; b < 299; b++)
         {
             tempixel = image[b][i];
             image[b][i] =image [height - b][width - i];
