@@ -66,10 +66,11 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                 }
             }
             //all surronding pixels checked
+            if(numbpixels > 0)
+            {
+                image[row][column] =checkavg(surpixels, numbpixels);
 
-                image[row][column] = image[1][2];
-
-            
+            }
 
 
         }
