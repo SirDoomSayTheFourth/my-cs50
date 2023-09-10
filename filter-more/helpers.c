@@ -50,7 +50,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
         for(int column = 0; column < width; column++)
         {
             numbpixels = 0
-            //following 2 loops are for checking the surrounding pixels
+            //following 2 loops are for checking the surrounding pixels of the pixel in question
             for(int checkery = row - 1; checkery < 2; checkery++)
             {
                 if (checkery > -1 || checkery < height)
@@ -60,8 +60,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                         if(checkerx > -1 || checkerx < height)
                         {
                             surpixels[numbpixels] = image[checkery][checkerx];
-                            
-
+                            numbpixels++;
                         }
                     }
                 }
