@@ -13,5 +13,5 @@ void edges(int height, int width, RGBTRIPLE image[height][width]);
 void blur(int height, int width, RGBTRIPLE image[height][width]);
 
 
-RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels);
+
 
