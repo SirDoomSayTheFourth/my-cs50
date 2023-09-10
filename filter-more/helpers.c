@@ -72,7 +72,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
     //this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
     return;
 }
-void checkavg(RGBTRIPLE surpixels[], RGBTRIPLE image, int numbpixels)
+RGBTRIPLE checkavg(RGBTRIPLE surpixels[], RGBTRIPLE image, int numbpixels)
 {
     int red;
     int blue;
@@ -86,7 +86,10 @@ void checkavg(RGBTRIPLE surpixels[], RGBTRIPLE image, int numbpixels)
     red = red / numbpixels;
     blue = blue / numbpixels;
     green = green / numbpixels;
-    image.rgbtblue
+    image.rgbtRed = red;
+    image.rgbtBlue = blue;
+    image.rgbt.Green = green;
+    return image;
 }
 
 // Detect edges
