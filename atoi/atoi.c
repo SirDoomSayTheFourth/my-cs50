@@ -8,14 +8,9 @@
 
 int main(int argc, char *argv[])
 {
-    char *bruh[6] =malloc(6);
-    for(int i = 0; i < 5; i++)
-    {
-
-        bruh[i] = "bruh";
-
-       printf("%s\n", bruh[i]);
-    }
-
+    int checker;
+    int bruh[3];
+    checker = bruh[4];
+    printf("%i",checker);
 
 }
