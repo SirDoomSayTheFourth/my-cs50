@@ -43,20 +43,24 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
 void blur(int height, int width, RGBTRIPLE image[height][width])
 {
     int numbpixels;
-    RGBTRIPLE surpixels;
+    RGBTRIPLE surpixels[9];
     int checkery;
     int checkerx;
-
+    //first 2 loops are for checking every pixel
     for(int i = 0; i < height; i++)
     {
         for(int b = 0; b < width; b++)
         {
+            //following 2 loops are for checking the surrounding pixels
             for(int j = i - 1; j <= (i+1); j++)
             {
                 checkery = j;
                 if (checkery > -1 || checkery < height)
                 {
-                    checkerx = j - 1
+                    for(int c = i - 1; c <= (i+1); c++)
+                    {
+                        
+                    }
                 }
             }
 
@@ -64,6 +68,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
 
         }
     }
+    //this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
     return;
 }
 
