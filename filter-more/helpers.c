@@ -43,6 +43,7 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
 void blur(int height, int width, RGBTRIPLE image[height][width])
 {
     int surpixels;
+    int checker;
     for(int i = 0; i < height; i++)
     {
         for(int b = 0; b < width; b++)
