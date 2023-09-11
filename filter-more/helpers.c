@@ -66,8 +66,17 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                 }
             }
             //all surronding pixels checked
-
+            if(numbpixels == 0)
+            {
+                numbpixels = numbpixels;
+            }
+            if(numbpixels > 0)
+            {
                 image[row][column] =checkavg(surpixels, numbpixels);
+
+            }
+
+
         }
     }
     //this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
@@ -85,12 +94,9 @@ RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
         blue = blue + surpixels[i].rgbtBlue;
         green = green + surpixels[i].rgbtGreen;
     }
-    if(numbpixels > 0)
-    {
     red = red / numbpixels;
     blue = blue / numbpixels;
     green = green / numbpixels;
-    }
     image.rgbtRed = red;
     image.rgbtBlue = blue;
     image.rgbtGreen = green;
