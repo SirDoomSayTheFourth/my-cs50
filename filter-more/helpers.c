@@ -205,7 +205,6 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     GXb += surpixels[b].rgbtBlue * multiplier;
     GXg += surpixels[b].rgbtGreen * multiplier;
     GXr += surpixels[b].rgbtRed * multiplier;
-    multiplier = multiplier + fabsf(absmulti);
     b++;
     if(multiplier == 1)
     {
