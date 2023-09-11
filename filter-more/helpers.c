@@ -165,7 +165,7 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
                 }
             }
             //all surronding pixels checked
-                copy[row][column] =GMATRIX(surpixels);
+                copy[row][column] = GMATRIX(surpixels);
         }
     }
     for(int row = 0; row < height; row++)
