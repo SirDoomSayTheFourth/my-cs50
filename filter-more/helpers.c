@@ -179,6 +179,7 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
 }
 RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
 {
+    float absmulti = -1;
     float multiplier = -1;
     float GXr = 0;
     float GXb = 0;
@@ -193,14 +194,14 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     GXb += surpixels[i].rgbtBlue * multiplier;
     GXg += surpixels[i].rgbtGreen * multiplier;
     GXr += surpixels[i].rgbtRed * multiplier;
-    multiplier = multiplier +fabsf(multiplier);
+    multiplier = multiplier + fabsf(absmulti);
     if(multiplier == 1)
     {
-        multiplier = -2;
+        absmulti = -2;
     }
     else if (multiplier == 2)
     {
-        multiplier = -1;
+        absmulti = -1;
     }
   }
   int b = 0;
