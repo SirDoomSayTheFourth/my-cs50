@@ -109,6 +109,9 @@ RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
     red = red / numbpixel;
     blue = blue / numbpixel;
     green = green / numbpixel;
+    red = round(red);
+    blue = round (blue);
+    green = round (green);
     image.rgbtRed = red;
     image.rgbtBlue = blue;
     image.rgbtGreen = green;
