@@ -188,19 +188,9 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     float GYb = 0;
     float GYg = 0;
     RGBTRIPLE image;
+
   for(int i = 0; i < 9; i++)
   {
-    if(multiplier == 1)
-    {
-        multiplier = -2;
-        absmulti = -2;
-    }
-    else if (multiplier == 2)
-    {
-         multiplier = -1;
-        absmulti = -1;
-    }
-
     GXb += surpixels[i].rgbtBlue * multiplier;
     GXg += surpixels[i].rgbtGreen * multiplier;
     GXr += surpixels[i].rgbtRed * multiplier;
