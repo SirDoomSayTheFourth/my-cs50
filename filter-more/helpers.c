@@ -3,8 +3,8 @@ RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels);
 // Convert image to grayscale
 void grayscale(int height, int width, RGBTRIPLE image[height][width])
 {
-    int avg;
-    int rgb[3];
+    float avg;
+    float rgb[3];
     for(int i = 0; i < height; i++)
     {
         for(int b = 0; b < width; b++)
@@ -16,7 +16,6 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
            image[i][b].rgbtBlue = avg;
            image[i][b].rgbtGreen = avg;
            image[i][b].rgbtRed = avg;
-
         }
     }
     return;
