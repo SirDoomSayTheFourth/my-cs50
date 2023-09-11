@@ -68,7 +68,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             //all surronding pixels checked
             if(numbpixels == 0)
             {
-                numbpixels = numbpixels;
+                numbpixels = numbpixels + 0;
             }
             if(numbpixels > 0)
             {
