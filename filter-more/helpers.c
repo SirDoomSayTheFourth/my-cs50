@@ -95,9 +95,9 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
 }
 RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
 {
-    int red = 0;
-    int blue = 0;
-    int green = 0;
+    float red = 0;
+    float blue = 0;
+    float green = 0;
     float numbpixel = numbpixels;
     RGBTRIPLE image;
     for(int i = 0; i < numbpixels; i++)
