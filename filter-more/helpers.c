@@ -47,6 +47,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
     int numbpixels;
     RGBTRIPLE surpixels[9];
     RGBTRIPLE copy[height][width];
+    //copy the pixels onto a temp pixel
     for(int row = 0; row < height; row++)
     {
         for(int column = 0; column < width; column++)
@@ -54,7 +55,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             copy[row][column] = image[row][column];
         }
     }
-    //first 2 loops are for checking every pixel
+    //next 2 loops are for checking every pixel
     for(int row = 0; row < height; row++)
     {
         for(int column = 0; column < width; column++)
