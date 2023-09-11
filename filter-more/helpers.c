@@ -69,7 +69,6 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             if(numbpixels > 0)
             {
                 image[row][column] =checkavg(surpixels, numbpixels);
-
             }
 
 
