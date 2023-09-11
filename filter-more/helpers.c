@@ -188,16 +188,39 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     float GYb = 0;
     float GYg = 0;
     RGBTRIPLE image;
+    int b = 0;
 
-  for(int i = 0; i < 9; i++)
+  for(int i = 0; i < 3; i++)
   {
-    GXb += surpixels[i].rgbtBlue * multiplier;
-    GXg += surpixels[i].rgbtGreen * multiplier;
-    GXr += surpixels[i].rgbtRed * multiplier;
+    GXb += surpixels[b].rgbtBlue * multiplier;
+    GXg += surpixels[b].rgbtGreen * multiplier;
+    GXr += surpixels[b].rgbtRed * multiplier;
     multiplier = multiplier + fabsf(absmulti);
+    b++;
+    GXb += surpixels[b].rgbtBlue * multiplier;
+    GXg += surpixels[b].rgbtGreen * multiplier;
+    GXr += surpixels[b].rgbtRed * multiplier;
+    multiplier = multiplier + fabsf(absmulti);
+    b++;
+    GXb += surpixels[b].rgbtBlue * multiplier;
+    GXg += surpixels[b].rgbtGreen * multiplier;
+    GXr += surpixels[b].rgbtRed * multiplier;
+    multiplier = multiplier + fabsf(absmulti);
+    b++;
+    multiplier = multiplier + fabsf(absmulti);
+    if(multiplier == 1)
+    {
+        multiplier = -2;
+        absmulti = -2;
+    }
+    else if (multiplier == 2)
+    {
+         multiplier = -1;
+        absmulti = -1;
+    }
 
   }
-  int b = 0;
+  b = 0;
   multiplier = -1;
    for(int i = 0; i < 3; i++)
   {
