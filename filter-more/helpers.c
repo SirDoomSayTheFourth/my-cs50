@@ -83,7 +83,7 @@ RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
     int blue = 0;
     int green = 0;
     RGBTRIPLE image;
-    for(int i = 0; i < numbpixels - 1; i++)
+    for(int i = 0; i < numbpixels; i++)
     {
         red = red + surpixels[i].rgbtRed;
         blue = blue + surpixels[i].rgbtBlue;
