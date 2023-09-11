@@ -1,6 +1,8 @@
 #include "helpers.h"
 #include <math.h>
+#include <stdlib.h>
 RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels);
+RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[]);
 // Convert image to grayscale
 void grayscale(int height, int width, RGBTRIPLE image[height][width])
 {
@@ -122,6 +124,106 @@ RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
 // Detect edges
 void edges(int height, int width, RGBTRIPLE image[height][width])
 {
+    int numbpixels;
+    RGBTRIPLE surpixels[9];
+    RGBTRIPLE copy[height][width];
+    //copy the pixels onto a temp pixel
+    for(int row = 0; row < height; row++)
+    {
+        for(int column = 0; column < width; column++)
+        {
+            copy[row][column] = image[row][column];
+        }
+    }
+    //next 2 loops are for checking every pixel
+    for(int row = 0; row < height; row++)
+    {
+        for(int column = 0; column < width; column++)
+        {
+            numbpixels = 0;
+            //following 2 loops are for checking the surrounding pixels of the pixel in question
+            for(int checkery = row - 1; checkery < row + 2; checkery++)
+            {
+                if (checkery > -1 && checkery < height)
+                {
+                    for(int checkerx = column - 1; checkerx < column + 2; checkerx++)
+                    {
+                        if(checkerx > -1 && checkerx < width)
+                        {
+                            surpixels[numbpixels] = image[checkery][checkerx];
+                            numbpixels++;
+                        }
+                        else
+                        {
+                            surpixels[numbpixels] = image[checkery][checkerx];
+                           surpixels[numbpixels].rgbtBlue = 0;
+                           surpixels[numbpixels].rgbtGreen = 0;
+                           surpixels[numbpixels].rgbtRed = 0;
+                           numbpixels++;
+                        }
+                    }
+                }
+            }
+            //all surronding pixels checked
+                copy[row][column] =GMATRIX(surpixels);
+        }
+    }
+    for(int row = 0; row < height; row++)
+    {
+        for(int column = 0; column < width; column++)
+        {
+            image[row][column] = copy[row][column];
+        }
+    }
     return;
 }
+RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
+{
+    float multiplier = -1;
+    float GXr = 0;
+    float GXb = 0;
+    float GXg = 0;
+    float GYr = 0;
+    float GYb = 0;
+    float GYg = 0;
+    RGBTRIPLE image;
+  for(int i = 0; i < 9; i++)
+  {
 
+    GXb += surpixels[i].rgbtBlue * multiplier;
+    GXg += surpixels[i].rgbtGreen * multiplier;
+    GXr += surpixels[i].rgbtRed * multiplier;
+    multiplier = multiplier +fabsf(multiplier);
+    if(multiplier == 1)
+    {
+        multiplier = -2;
+    }
+    else if (multiplier == 2)
+    {
+        multiplier = -1;
+    }
+  }
+  int b = 0;
+  multiplier = -1;
+   for(int i = 0; i < 3; i++)
+  {
+    GYb += surpixels[b].rgbtBlue * multiplier;
+    GYg += surpixels[b].rgbtGreen * multiplier;
+    GYr += surpixels[b].rgbtRed * multiplier;
+    b++;
+    GYb += surpixels[b].rgbtBlue * (multiplier +multiplier);
+    GYg += surpixels[b].rgbtGreen * (multiplier +multiplier);
+    GYr += surpixels[b].rgbtRed * (multiplier +multiplier);
+    b++;
+    GYb += surpixels[b].rgbtBlue * multiplier;
+    GYg += surpixels[b].rgbtGreen * multiplier;
+    GYr += surpixels[b].rgbtRed * multiplier;
+    b++;
+    multiplier++;
+  }
+  image.rgbtRed = sqrt((pow(GXr, 2) +pow(GYr, 2)));
+  image.rgbtGreen = sqrt((pow(GXg, 2) +pow(GYg, 2)));
+  image.rgbtBlue = sqrt((pow(GXb, 2) +pow(GYb, 2)));
+  return image;
+
+}
