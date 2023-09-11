@@ -1,4 +1,5 @@
 #include "helpers.h"
+#include <math.h>
 RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels);
 // Convert image to grayscale
 void grayscale(int height, int width, RGBTRIPLE image[height][width])
@@ -13,6 +14,7 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
            rgb[1] = image[i][b].rgbtGreen;
            rgb[2] = image[i][b].rgbtRed;
            avg = (rgb[0] + rgb[1] + rgb[2]) / 3.0;
+           avg = round(avg);
            image[i][b].rgbtBlue = avg;
            image[i][b].rgbtGreen = avg;
            image[i][b].rgbtRed = avg;
