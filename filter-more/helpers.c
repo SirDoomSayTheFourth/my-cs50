@@ -197,10 +197,12 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     multiplier = multiplier + fabsf(absmulti);
     if(multiplier == 1)
     {
+        multiplier = -2;
         absmulti = -2;
     }
     else if (multiplier == 2)
     {
+         multiplier = -1;
         absmulti = -1;
     }
   }
