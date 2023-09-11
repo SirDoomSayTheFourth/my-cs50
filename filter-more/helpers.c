@@ -12,7 +12,7 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
            rgb[0] = image[i][b].rgbtBlue;
            rgb[1] = image[i][b].rgbtGreen;
            rgb[2] = image[i][b].rgbtRed;
-           avg = (rgb[0] + rgb[1] + rgb[2]) / 3;
+           avg = (rgb[0] + rgb[1] + rgb[2]) / 3.0;
            image[i][b].rgbtBlue = avg;
            image[i][b].rgbtGreen = avg;
            image[i][b].rgbtRed = avg;
@@ -42,8 +42,17 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
 // Blur image
 void blur(int height, int width, RGBTRIPLE image[height][width])
 {
+    //there are so many forloops in this function it makes my stomach hurt
     int numbpixels;
     RGBTRIPLE surpixels[9];
+    RGBTRIPLE copy[height][width];
+    for(int row = 0; row < height; row++)
+    {
+        for(int column = 0; column < width; column++)
+        {
+            copy[row][column] = image[row][column];
+        }
+    }
     //first 2 loops are for checking every pixel
     for(int row = 0; row < height; row++)
     {
@@ -68,13 +77,19 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             //all surronding pixels checked
             if(numbpixels > 0)
             {
-                image[row][column] =checkavg(surpixels, numbpixels);
+                copy[row][column] =checkavg(surpixels, numbpixels);
             }
-
-
         }
     }
     //this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
+    for(int row = 0; row < height; row++)
+    {
+        for(int column = 0; column < width; column++)
+        {
+            image[row][column] = copy[row][column];
+        }
+    }
+
     return;
 }
 RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
@@ -82,6 +97,7 @@ RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
     int red = 0;
     int blue = 0;
     int green = 0;
+    float numbpixel = numbpixels;
     RGBTRIPLE image;
     for(int i = 0; i < numbpixels; i++)
     {
@@ -89,9 +105,9 @@ RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
         blue = blue + surpixels[i].rgbtBlue;
         green = green + surpixels[i].rgbtGreen;
     }
-    red = red / numbpixels;
-    blue = blue / numbpixels;
-    green = green / numbpixels;
+    red = red / numbpixel;
+    blue = blue / numbpixel;
+    green = green / numbpixel;
     image.rgbtRed = red;
     image.rgbtBlue = blue;
     image.rgbtGreen = green;
