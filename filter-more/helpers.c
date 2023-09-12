@@ -235,12 +235,12 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     }
     b = 0;
     multiplier = -1;
-   for (int i = 0; i < 3; i++)
-  {
-    GYb += surpixel[b].rgbtBlue * multiplier;
-    GYg += surpixel[b].rgbtGreen * multiplier;
-    GYr += surpixel[b].rgbtRed * multiplier;
-    b++;
+    for (int i = 0; i < 3; i++)
+    {
+        GYb += surpixel[b].rgbtBlue * multiplier;
+        GYg += surpixel[b].rgbtGreen * multiplier;
+        GYr += surpixel[b].rgbtRed * multiplier;
+        b++;
     GYb += surpixel[b].rgbtBlue * (multiplier +multiplier);
     GYg += surpixel[b].rgbtGreen * (multiplier +multiplier);
     GYr += surpixel[b].rgbtRed * (multiplier +multiplier);
