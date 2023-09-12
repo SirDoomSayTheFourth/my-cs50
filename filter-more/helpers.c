@@ -209,19 +209,19 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
 
   for(int i = 0; i < 3; i++)
   {
-    GXb += surpixels[b].rgbtBlue * multiplier;
-    GXg += surpixels[b].rgbtGreen * multiplier;
-    GXr += surpixels[b].rgbtRed * multiplier;
+    GXb += surpixel[b].rgbtBlue * multiplier;
+    GXg += surpixel[b].rgbtGreen * multiplier;
+    GXr += surpixel[b].rgbtRed * multiplier;
     multiplier = multiplier + fabsf(absmulti);
     b++;
-    GXb += surpixels[b].rgbtBlue * multiplier;
-    GXg += surpixels[b].rgbtGreen * multiplier;
-    GXr += surpixels[b].rgbtRed * multiplier;
+    GXb += surpixel[b].rgbtBlue * multiplier;
+    GXg += surpixel[b].rgbtGreen * multiplier;
+    GXr += surpixel[b].rgbtRed * multiplier;
     multiplier = multiplier + fabsf(absmulti);
     b++;
-    GXb += surpixels[b].rgbtBlue * multiplier;
-    GXg += surpixels[b].rgbtGreen * multiplier;
-    GXr += surpixels[b].rgbtRed * multiplier;
+    GXb += surpixel[b].rgbtBlue * multiplier;
+    GXg += surpixel[b].rgbtGreen * multiplier;
+    GXr += surpixel[b].rgbtRed * multiplier;
     b++;
     if(multiplier == 1)
     {
@@ -239,17 +239,17 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
   multiplier = -1;
    for(int i = 0; i < 3; i++)
   {
-    GYb += surpixels[b].rgbtBlue * multiplier;
-    GYg += surpixels[b].rgbtGreen * multiplier;
-    GYr += surpixels[b].rgbtRed * multiplier;
+    GYb += surpixel[b].rgbtBlue * multiplier;
+    GYg += surpixel[b].rgbtGreen * multiplier;
+    GYr += surpixel[b].rgbtRed * multiplier;
     b++;
-    GYb += surpixels[b].rgbtBlue * (multiplier +multiplier);
-    GYg += surpixels[b].rgbtGreen * (multiplier +multiplier);
-    GYr += surpixels[b].rgbtRed * (multiplier +multiplier);
+    GYb += surpixel[b].rgbtBlue * (multiplier +multiplier);
+    GYg += surpixel[b].rgbtGreen * (multiplier +multiplier);
+    GYr += surpixel[b].rgbtRed * (multiplier +multiplier);
     b++;
-    GYb += surpixels[b].rgbtBlue * multiplier;
-    GYg += surpixels[b].rgbtGreen * multiplier;
-    GYr += surpixels[b].rgbtRed * multiplier;
+    GYb += surpixel[b].rgbtBlue * multiplier;
+    GYg += surpixel[b].rgbtGreen * multiplier;
+    GYr += surpixel[b].rgbtRed * multiplier;
     b++;
     multiplier++;
   }
