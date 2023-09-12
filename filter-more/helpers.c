@@ -8,18 +8,18 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
 {
     float avg;
     float rgb[3];
-    for(int i = 0; i < height; i++)
+    for (int i = 0; i < height; i++)
     {
-        for(int b = 0; b < width; b++)
+        for (int b = 0; b < width; b++)
         {
-           rgb[0] = image[i][b].rgbtBlue;
-           rgb[1] = image[i][b].rgbtGreen;
-           rgb[2] = image[i][b].rgbtRed;
-           avg = (rgb[0] + rgb[1] + rgb[2]) / 3.0;
-           avg = round(avg);
-           image[i][b].rgbtBlue = avg;
-           image[i][b].rgbtGreen = avg;
-           image[i][b].rgbtRed = avg;
+            rgb[0] = image[i][b].rgbtBlue;
+            rgb[1] = image[i][b].rgbtGreen;
+            rgb[2] = image[i][b].rgbtRed;
+            avg = (rgb[0] + rgb[1] + rgb[2]) / 3.0;
+            avg = round(avg);
+            image[i][b].rgbtBlue = avg;
+            image[i][b].rgbtGreen = avg;
+            image[i][b].rgbtRed = avg;
         }
     }
     return;
@@ -29,14 +29,13 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
 void reflect(int height, int width, RGBTRIPLE image[height][width])
 {
     RGBTRIPLE tempixel;
-    for(int i = 0; i < height; i++)
+    for (int i = 0; i < height; i++)
     {
-        for(int b = 0, half = width/2; b < half; b++)
+        for (int b = 0, half = width / 2; b < half; b++)
         {
             tempixel = image[i][b];
-            image[i][b] = image [i][width - b - 1];
-            image [i][width - b - 1] = tempixel;
-
+            image[i][b] = image[i][width - b - 1];
+            image[i][width - b - 1] = tempixel;
         }
     }
     return;
@@ -45,19 +44,19 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
 // Blur image
 void blur(int height, int width, RGBTRIPLE image[height][width])
 {
-    //there are so many forloops in this function it makes my stomach hurt
+    // there are so many forloops in this function it makes my stomach hurt
     int numbpixels;
     RGBTRIPLE surpixels[9];
     RGBTRIPLE copy[height][width];
-    //copy the pixels onto a temp pixel
-    for(int row = 0; row < height; row++)
+    // copy the pixels onto a temp pixel
+    for (int row = 0; row < height; row++)
     {
-        for(int column = 0; column < width; column++)
+        for (int column = 0; column < width; column++)
         {
             copy[row][column] = image[row][column];
         }
     }
-    //next 2 loops are for checking every pixel
+    // next 2 loops are for checking every pixel
     for(int row = 0; row < height; row++)
     {
         for(int column = 0; column < width; column++)
