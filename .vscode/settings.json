@@ -9,6 +9,7 @@
         "random": "c",
         "numbers": "c",
         "typeinfo": "c",
-        "stdlib.h": "c"
+        "stdlib.h": "c",
+        "cmath": "c"
     }
 }
