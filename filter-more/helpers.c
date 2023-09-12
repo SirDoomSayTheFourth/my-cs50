@@ -155,13 +155,22 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
                         }
                         else
                         {
-                            surpixels[numbpixels] = image[checkery][checkerx];
+                            surpixels[numbpixels] = image[1][1];
                            surpixels[numbpixels].rgbtBlue = 0;
                            surpixels[numbpixels].rgbtGreen = 0;
                            surpixels[numbpixels].rgbtRed = 0;
                            numbpixels++;
                         }
                     }
+                }
+                else
+                {
+                          surpixels[numbpixels] = image[1][1];
+                           surpixels[numbpixels].rgbtBlue = 0;
+                           surpixels[numbpixels].rgbtGreen = 0;
+                           surpixels[numbpixels].rgbtRed = 0;
+                           numbpixels++;
+
                 }
             }
             //all surronding pixels checked
