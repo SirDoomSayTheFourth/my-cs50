@@ -84,10 +84,10 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
         }
     }
-    //this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
+    // this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
     for (int row = 0; row < height; row++)
     {
-        for(int column = 0; column < width; column++)
+        for (int column = 0; column < width; column++)
         {
             image[row][column] = copy[row][column];
         }
@@ -102,7 +102,7 @@ RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
     float green = 0;
     float numbpixel = numbpixels;
     RGBTRIPLE image;
-    for(int i = 0; i < numbpixels; i++)
+    for (int i = 0; i < numbpixels; i++)
     {
         red = red + surpixels[i].rgbtRed;
         blue = blue + surpixels[i].rgbtBlue;
@@ -112,8 +112,8 @@ RGBTRIPLE checkavg(RGBTRIPLE surpixels[], int numbpixels)
     blue = blue / numbpixel;
     green = green / numbpixel;
     red = round(red);
-    blue = round (blue);
-    green = round (green);
+    blue = round(blue);
+    green = round(green);
     image.rgbtRed = red;
     image.rgbtBlue = blue;
     image.rgbtGreen = green;
