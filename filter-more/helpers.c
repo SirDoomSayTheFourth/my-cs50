@@ -253,9 +253,12 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     b++;
     multiplier++;
   }
-
-
-
+    GXr = round(GXr);
+    GXg = round (GXg);
+    GXb = round (GXb);
+    GYr = round(GYr);
+    GYg = round (GYg);
+    GYb = round (GYb);
   image.rgbtRed = sqrt((pow(GXr, 2) +pow(GYr, 2)));
   image.rgbtGreen = sqrt((pow(GXg, 2) +pow(GYg, 2)));
   image.rgbtBlue = sqrt((pow(GXb, 2) +pow(GYb, 2)));
