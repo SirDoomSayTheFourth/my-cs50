@@ -241,31 +241,30 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
         GYg += surpixel[b].rgbtGreen * multiplier;
         GYr += surpixel[b].rgbtRed * multiplier;
         b++;
-    GYb += surpixel[b].rgbtBlue * (multiplier +multiplier);
-    GYg += surpixel[b].rgbtGreen * (multiplier +multiplier);
-    GYr += surpixel[b].rgbtRed * (multiplier +multiplier);
-    b++;
-    GYb += surpixel[b].rgbtBlue * multiplier;
-    GYg += surpixel[b].rgbtGreen * multiplier;
-    GYr += surpixel[b].rgbtRed * multiplier;
-    b++;
-    multiplier++;
-  }
-  image.rgbtRed = round(sqrt((pow(GXr, 2) +pow(GYr, 2))));
-  image.rgbtGreen = round(sqrt((pow(GXg, 2) +pow(GYg, 2))));
-  image.rgbtBlue = round(sqrt((pow(GXb, 2) +pow(GYb, 2))));
-  if (sqrt((pow(GXr, 2) + pow(GYr, 2))) > 255)
-  {
-    image.rgbtRed = 255;
-  }
-  if (sqrt((pow(GXg, 2) + pow(GYg, 2))) > 255)
-  {
-    image.rgbtGreen = 255;
-  }
-  if (sqrt((pow(GXb, 2) + pow(GYb, 2))) > 255)
-  {
-    image.rgbtBlue = 255;
-  }
-  return image;
-
+        GYb += surpixel[b].rgbtBlue * (multiplier + multiplier);
+        GYg += surpixel[b].rgbtGreen * (multiplier + multiplier);
+        GYr += surpixel[b].rgbtRed * (multiplier + multiplier);
+        b++;
+        GYb += surpixel[b].rgbtBlue * multiplier;
+        GYg += surpixel[b].rgbtGreen * multiplier;
+        GYr += surpixel[b].rgbtRed * multiplier;
+        b++;
+        multiplier++;
+    }
+    image.rgbtRed = round(sqrt((pow(GXr, 2) + pow(GYr, 2))));
+    image.rgbtGreen = round(sqrt((pow(GXg, 2) + pow(GYg, 2))));
+    image.rgbtBlue = round(sqrt((pow(GXb, 2) + pow(GYb, 2))));
+    if (sqrt((pow(GXr, 2) + pow(GYr, 2))) > 255)
+    {
+        image.rgbtRed = 255;
+    }
+    if (sqrt((pow(GXg, 2) + pow(GYg, 2))) > 255)
+    {
+        image.rgbtGreen = 255;
+    }
+    if (sqrt((pow(GXb, 2) + pow(GYb, 2))) > 255)
+    {
+        image.rgbtBlue = 255;
+    }
+    return image;
 }
