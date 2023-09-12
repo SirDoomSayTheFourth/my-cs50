@@ -69,7 +69,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                 {
                     for (int checkerx = column - 1; checkerx < column + 2; checkerx++)
                     {
-                        if(checkerx > -1 && checkerx < width)
+                        if (checkerx > -1 && checkerx < width)
                         {
                             surpixels[numbpixels] = image[checkery][checkerx];
                             numbpixels++;
@@ -77,15 +77,15 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                     }
                 }
             }
-            //all surronding pixels checked
-            if(numbpixels > 0)
+            // all surronding pixels checked
+            if (numbpixels > 0)
             {
-                copy[row][column] =checkavg(surpixels, numbpixels);
+                copy[row][column] = checkavg(surpixels, numbpixels);
             }
         }
     }
     //this is an ugly quadriple forloop, near incomphrensible, will appear in my nightmares
-    for(int row = 0; row < height; row++)
+    for (int row = 0; row < height; row++)
     {
         for(int column = 0; column < width; column++)
         {
