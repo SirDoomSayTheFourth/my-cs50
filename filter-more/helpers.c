@@ -268,7 +268,6 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
   {
     image.rgbtBlue = 255;
   }
-  image.rgbtBlue = 255;
   return image;
 
 }
