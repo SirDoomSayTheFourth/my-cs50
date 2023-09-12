@@ -164,25 +164,24 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
                 }
                 else
                 {
-                    for(int checkerx = column - 1; checkerx < column + 2; checkerx++)
+                    for (int checkerx = column - 1; checkerx < column + 2; checkerx++)
                     {
-                           surpixels[numbpixels] = image[1][1];
-                           surpixels[numbpixels].rgbtBlue = 0;
-                           surpixels[numbpixels].rgbtGreen = 0;
-                           surpixels[numbpixels].rgbtRed = 0;
-                           numbpixels++;
+                        surpixels[numbpixels] = image[1][1];
+                        surpixels[numbpixels].rgbtBlue = 0;
+                        surpixels[numbpixels].rgbtGreen = 0;
+                        surpixels[numbpixels].rgbtRed = 0;
+                        numbpixels++;
                     }
-
                 }
             }
-            //all surronding pixels checked
-                copy[row][column] = GMATRIX(surpixels);
+            // all surronding pixels checked
+            copy[row][column] = GMATRIX(surpixels);
         }
     }
-    //copy the temp pixels into the og image
-    for(int row = 0; row < height; row++)
+    // copy the temp pixels into the og image
+    for (int row = 0; row < height; row++)
     {
-        for(int column = 0; column < width; column++)
+        for (int column = 0; column < width; column++)
         {
             image[row][column] = copy[row][column];
         }
@@ -202,39 +201,38 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     RGBTRIPLE image;
     int b = 0;
     RGBTRIPLE surpixel[9];
-    for(int i = 0; i < 9; i++)
+    for (int i = 0; i < 9; i++)
     {
         surpixel[i] = surpixels[i];
     }
 
-  for(int i = 0; i < 3; i++)
-  {
-    GXb += surpixel[b].rgbtBlue * multiplier;
-    GXg += surpixel[b].rgbtGreen * multiplier;
-    GXr += surpixel[b].rgbtRed * multiplier;
-    multiplier = multiplier + abs(absmulti);
-    b++;
-    GXb += surpixel[b].rgbtBlue * multiplier;
-    GXg += surpixel[b].rgbtGreen * multiplier;
-    GXr += surpixel[b].rgbtRed * multiplier;
-    multiplier = multiplier + abs(absmulti);
-    b++;
-    GXb += surpixel[b].rgbtBlue * multiplier;
-    GXg += surpixel[b].rgbtGreen * multiplier;
-    GXr += surpixel[b].rgbtRed * multiplier;
-    b++;
-    if(multiplier == 1)
+    for (int i = 0; i < 3; i++)
     {
-        multiplier = -2;
-        absmulti = -2;
+        GXb += surpixel[b].rgbtBlue * multiplier;
+        GXg += surpixel[b].rgbtGreen * multiplier;
+        GXr += surpixel[b].rgbtRed * multiplier;
+        multiplier = multiplier + abs(absmulti);
+        b++;
+        GXb += surpixel[b].rgbtBlue * multiplier;
+        GXg += surpixel[b].rgbtGreen * multiplier;
+        GXr += surpixel[b].rgbtRed * multiplier;
+        multiplier = multiplier + abs(absmulti);
+        b++;
+        GXb += surpixel[b].rgbtBlue * multiplier;
+        GXg += surpixel[b].rgbtGreen * multiplier;
+        GXr += surpixel[b].rgbtRed * multiplier;
+        b++;
+        if (multiplier == 1)
+        {
+            multiplier = -2;
+            absmulti = -2;
+        }
+        else if (multiplier == 2)
+        {
+            multiplier = -1;
+            absmulti = -1;
+        }
     }
-    else if (multiplier == 2)
-    {
-         multiplier = -1;
-        absmulti = -1;
-    }
-
-  }
   b = 0;
   multiplier = -1;
    for(int i = 0; i < 3; i++)
