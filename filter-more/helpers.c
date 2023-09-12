@@ -201,6 +201,11 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     float GYg = 0;
     RGBTRIPLE image;
     int b = 0;
+    RGBTRIPLE surpixel[9];
+    for(int i = 0; i < 9; i++)
+    {
+        surpixel[i] = surpixels[i];
+    }
 
   for(int i = 0; i < 3; i++)
   {
