@@ -191,14 +191,14 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
 }
 RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
 {
-    float absmulti = -1;
-    float multiplier = -1;
-    float GXr = 0;
-    float GXb = 0;
-    float GXg = 0;
-    float GYr = 0;
-    float GYb = 0;
-    float GYg = 0;
+    int absmulti = -1;
+    int multiplier = -1;
+    int GXr = 0;
+    int GXb = 0;
+    int GXg = 0;
+    int GYr = 0;
+    int GYb = 0;
+    int GYg = 0;
     RGBTRIPLE image;
     int b = 0;
     RGBTRIPLE surpixel[9];
@@ -212,12 +212,12 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     GXb += surpixel[b].rgbtBlue * multiplier;
     GXg += surpixel[b].rgbtGreen * multiplier;
     GXr += surpixel[b].rgbtRed * multiplier;
-    multiplier = multiplier + fabsf(absmulti);
+    multiplier = multiplier + abs(absmulti);
     b++;
     GXb += surpixel[b].rgbtBlue * multiplier;
     GXg += surpixel[b].rgbtGreen * multiplier;
     GXr += surpixel[b].rgbtRed * multiplier;
-    multiplier = multiplier + fabsf(absmulti);
+    multiplier = multiplier + abs(absmulti);
     b++;
     GXb += surpixel[b].rgbtBlue * multiplier;
     GXg += surpixel[b].rgbtGreen * multiplier;
@@ -253,12 +253,6 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     b++;
     multiplier++;
   }
-    GXr = round(GXr);
-    GXg = round (GXg);
-    GXb = round (GXb);
-    GYr = round(GYr);
-    GYg = round (GYg);
-    GYb = round (GYb);
   image.rgbtRed = sqrt((pow(GXr, 2) +pow(GYr, 2)));
   image.rgbtGreen = sqrt((pow(GXg, 2) +pow(GYg, 2)));
   image.rgbtBlue = sqrt((pow(GXb, 2) +pow(GYb, 2)));
