@@ -57,17 +57,17 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
         }
     }
     // next 2 loops are for checking every pixel
-    for(int row = 0; row < height; row++)
+    for (int row = 0; row < height; row++)
     {
-        for(int column = 0; column < width; column++)
+        for (int column = 0; column < width; column++)
         {
             numbpixels = 0;
-            //following 2 loops are for checking the surrounding pixels of the pixel in question
-            for(int checkery = row - 1; checkery < row + 2; checkery++)
+            // following 2 loops are for checking the surrounding pixels of the pixel in question
+            for (int checkery = row - 1; checkery < row + 2; checkery++)
             {
                 if (checkery > -1 && checkery < height)
                 {
-                    for(int checkerx = column - 1; checkerx < column + 2; checkerx++)
+                    for (int checkerx = column - 1; checkerx < column + 2; checkerx++)
                     {
                         if(checkerx > -1 && checkerx < width)
                         {
