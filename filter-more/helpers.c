@@ -155,7 +155,7 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
                         }
                         else
                         {
-                            surpixels[numbpixels] = image[1][1];
+                            surpixels[numbpixels] = image[checkery][checkerx];
                            surpixels[numbpixels].rgbtBlue = 0;
                            surpixels[numbpixels].rgbtGreen = 0;
                            surpixels[numbpixels].rgbtRed = 0;
@@ -165,11 +165,14 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
                 }
                 else
                 {
-                          surpixels[numbpixels] = image[1][1];
+                    for(int checkerx = column - 1; checkerx < column + 2; checkerx++)
+                    {
+                           surpixels[numbpixels] = image[1][1];
                            surpixels[numbpixels].rgbtBlue = 0;
                            surpixels[numbpixels].rgbtGreen = 0;
                            surpixels[numbpixels].rgbtRed = 0;
                            numbpixels++;
+                    }
 
                 }
             }
