@@ -263,7 +263,15 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
   image.rgbtBlue = sqrt(image.rgbtBlue);
   if (image.rgbtRed > 255)
   {
-    image.rgbtRed = 225
+    image.rgbtRed = 225;
+  }
+  if (image.rgbtGreen > 255)
+  {
+    image.rgbtGreen = 225;
+  }
+  if (image.rgbtBlue > 255)
+  {
+    image.rgbtBlue = 225;
   }
   return image;
 
