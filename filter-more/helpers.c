@@ -127,7 +127,7 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
     int numbpixels;
     RGBTRIPLE surpixels[9];
     RGBTRIPLE copy[height][width];
-    //copy the pixels onto a temp pixel
+    //copy the pixels onto a temp image
     for(int row = 0; row < height; row++)
     {
         for(int column = 0; column < width; column++)
@@ -180,6 +180,7 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
                 copy[row][column] = GMATRIX(surpixels);
         }
     }
+    //copy the temp pixels into the og image
     for(int row = 0; row < height; row++)
     {
         for(int column = 0; column < width; column++)
