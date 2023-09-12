@@ -126,28 +126,28 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
     int numbpixels;
     RGBTRIPLE surpixels[9];
     RGBTRIPLE copy[height][width];
-    //copy the pixels onto a temp image
-    for(int row = 0; row < height; row++)
+    // copy the pixels onto a temp image
+    for (int row = 0; row < height; row++)
     {
-        for(int column = 0; column < width; column++)
+        for (int column = 0; column < width; column++)
         {
             copy[row][column] = image[row][column];
         }
     }
-    //next 2 loops are for checking every pixel
-    for(int row = 0; row < height; row++)
+    // next 2 loops are for checking every pixel
+    for (int row = 0; row < height; row++)
     {
-        for(int column = 0; column < width; column++)
+        for (int column = 0; column < width; column++)
         {
             numbpixels = 0;
-            //following 2 loops are for checking the surrounding pixels of the pixel in question
-            for(int checkery = row - 1; checkery < row + 2; checkery++)
+            // following 2 loops are for checking the surrounding pixels of the pixel in question
+            for (int checkery = row - 1; checkery < row + 2; checkery++)
             {
                 if (checkery > -1 && checkery < height)
                 {
-                    for(int checkerx = column - 1; checkerx < column + 2; checkerx++)
+                    for (int checkerx = column - 1; checkerx < column + 2; checkerx++)
                     {
-                        if(checkerx > -1 && checkerx < width)
+                        if (checkerx > -1 && checkerx < width)
                         {
                             surpixels[numbpixels] = image[checkery][checkerx];
                             numbpixels++;
@@ -155,10 +155,10 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
                         else
                         {
                             surpixels[numbpixels] = image[checkery][checkerx];
-                           surpixels[numbpixels].rgbtBlue = 0;
-                           surpixels[numbpixels].rgbtGreen = 0;
-                           surpixels[numbpixels].rgbtRed = 0;
-                           numbpixels++;
+                            surpixels[numbpixels].rgbtBlue = 0;
+                            surpixels[numbpixels].rgbtGreen = 0;
+                            surpixels[numbpixels].rgbtRed = 0;
+                            numbpixels++;
                         }
                     }
                 }
