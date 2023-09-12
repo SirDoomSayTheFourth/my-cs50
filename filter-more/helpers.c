@@ -254,11 +254,17 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     multiplier++;
   }
   image.rgbtRed = pow(GXr, 2) +pow(GYr, 2);
-  image.rgbtRed = sqrt(image.rgbtRed);
   image.rgbtGreen = pow(GXg, 2) +pow(GYg, 2);
-  image.rgbtGreen = sqrt(image.rgbtGreen);
   image.rgbtBlue = pow(GXb, 2) +pow(GYb, 2);
+
+
+  image.rgbtRed = sqrt(image.rgbtRed);
+  image.rgbtGreen = sqrt(image.rgbtGreen);
   image.rgbtBlue = sqrt(image.rgbtBlue);
+  if (image.rgbtRed > 255)
+  {
+    image.rgbtRed = 225
+  }
   return image;
 
 }
