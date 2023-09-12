@@ -261,7 +261,7 @@ RGBTRIPLE GMATRIX(RGBTRIPLE surpixels[])
     if (sqrt((pow(GXg, 2) + pow(GYg, 2))) > 255)
     {
         image.rgbtGreen = 255;
-    }
+    } 
     if (sqrt((pow(GXb, 2) + pow(GYb, 2))) > 255)
     {
         image.rgbtBlue = 255;
