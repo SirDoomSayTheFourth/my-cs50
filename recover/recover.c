@@ -43,5 +43,6 @@ int main(int argc, char *argv[])
     }
    fclose(input);
    free(buffer);
+   free(filename);
 
 }
