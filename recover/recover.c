@@ -21,7 +21,7 @@ int main(int argc, char *argv[])
     while(fread(buffer, sizeof(int), 512, input) > 0)
     {
         fread(buffer, sizeof(int), 512, input);
-        if(buffer[0 == ])
+        if(buffer[0] == 0xff && buffer[1] == 0xd8)
         {
             if(jpegs == 0)
             {
