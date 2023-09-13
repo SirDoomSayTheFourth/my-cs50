@@ -21,7 +21,7 @@ int main(int argc, char *argv[])
     while(fread(buffer, sizeof(char), 512, input) > 0)
     {
         fread(buffer, sizeof(char), 512, input);
-        printf("%s\n", buffer);
+        printf("%c%c%c%c\n", buffer[0] , buffer[1] , buffer[2] , buffer[3] );
         if(1 ==1)
         {
             if(jpegs == 0)
