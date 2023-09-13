@@ -9,7 +9,7 @@ int main(int argc, char *argv[])
         printf("Usage: ./recover IMAGE\n");
         return 1;
     }
-    char *buffer = malloc(512);
+    int *buffer = malloc(4 * 512);
     char *filename = malloc(3);
     FILE *output = fopen(filename, "w");
     char *infile = argv[1];
