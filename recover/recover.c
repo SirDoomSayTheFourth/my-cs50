@@ -15,7 +15,7 @@ int main(int argc, char *argv[])
     char *infile = argv[1];
     FILE *input = fopen(argv[1], "r");
     int jpegs = 0;
-    while(fread(buffer, 512, 1, input) > 0)
+    while(fread(buffer, 1, 512, input) > 0)
     {
         fread(&buffer, 1, 512, input);
         if(1 == 1)
