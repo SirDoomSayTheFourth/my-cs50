@@ -9,15 +9,15 @@ int main(int argc, char *argv[])
         printf("Usage: ./recover IMAGE\n");
         return 1;
     }
-    char buffer[512]
+    char buffer[512];
     char *filename = malloc(3);
     FILE *output = fopen(filename, "w");
     char *infile = argv[1];
     FILE *input = fopen(argv[1], "r");
     int jpegs = 0;
-    while(fread(buffer, 1, 512, input) > 0)
+    while(fread(&buffer, 1, 512, input) > 0)
     {
-        fread(buffer, 1, 512, input);
+        fread(&buffer, 1, 512, input);
         if(1 == 1)
         {
             if(jpegs == 0)
@@ -42,7 +42,6 @@ int main(int argc, char *argv[])
         }
     }
    fclose(input);
-   free(buffer);
    free(filename);
 
 }
