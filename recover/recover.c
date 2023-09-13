@@ -11,6 +11,7 @@ int main(int argc, char *argv[])
     }
     char *buffer = malloc(512);
     char *filename = malloc(3);
+    FILE *filename = fopen(filename, "w");
     char *infile = argv[1];
     FILE *input = fopen(argv[1], "r");
     int jpegs = 0;
