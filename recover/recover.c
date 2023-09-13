@@ -11,7 +11,7 @@ int main(int argc, char *argv[])
         return 1;
     }
     uint8_t *buffer = malloc(sizeof(uint8_t) *512);
-    char *filename = malloc(3);
+    char *filename = malloc(4);
     FILE *output = fopen(filename, "w");
     FILE *input = fopen(argv[1], "r");
     if(fopen(argv[1], "r") == NULL)
