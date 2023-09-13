@@ -12,7 +12,7 @@ int main(int argc, char *argv[])
     }
     uint8_t *buffer = malloc(sizeof(uint8_t) *512);
     char *filename = malloc(4);
-
+    FILE *output = fopen(filename, "w");
     FILE *input = fopen(argv[1], "r");
     if(fopen(argv[1], "r") == NULL)
     {
@@ -27,7 +27,7 @@ int main(int argc, char *argv[])
             if(jpegs == 0)
             {
                 sprintf(filename ,"%03i.jpg", jpegs);
-                FILE *output = fopen(filename, "w");
+                output = fopen(filename, "w");
                 fwrite(buffer, 1, 512, output);
                 jpegs++;
             }
@@ -35,7 +35,7 @@ int main(int argc, char *argv[])
             {
                 fclose(output);
                 sprintf(filename ,"%03i.jpg", jpegs);
-                FILE *output = fopen(filename, "w");
+                output = fopen(filename, "w");
                 fwrite(buffer,1, 512, output);
                 jpegs++;
 
