@@ -28,14 +28,15 @@ int main(int argc, char *argv[])
                 sprintf(filename ,"%03i.jpg", jpegs);
                 output = fopen(filename, "w");
                 fwrite(buffer, sizeof(int), 512, output);
+                jpegs++;
             }
             else
             {
                 fclose(output);
-                jpegs++;
                 sprintf(filename ,"%03i.jpg", jpegs);
                 output = fopen(filename, "w");
                 fwrite(buffer, sizeof(int), 512, output);
+                jpegs++;
 
             }
         }
