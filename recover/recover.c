@@ -22,22 +22,22 @@ int main(int argc, char *argv[])
             if(jpegs == 0)
             {
                 sprintf(filename ,"%03i.jpg", jpegs);
-                FILE *output = fopen(filename, "w");
-                fwrite(buffer, 1, 512, output);
+                fopen(filename, "w");
+                fwrite(buffer, 1, 512, filename);
             }
             else
             {
-                fclose(output);
+                fclose(filename);
                 jpegs++;
                 sprintf(filename ,"%03i.jpg", jpegs);
-                FILE *output = fopen(filename, "w");
-                fwrite(buffer, 1, 512, output);
+                fopen(filename, "w");
+                fwrite(buffer, 1, 512, filename);
 
             }
         }
         else
         {
-            fwrite(buffer, 1, 512, outfile);
+            fwrite(buffer, 1, 512, filename);
         }
     }
    fclose(input);
