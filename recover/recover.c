@@ -1,6 +1,7 @@
+#include <cs50.h>
+#include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
-#include <stdint.h>
 
 int main(int argc, char *argv[])
 {
@@ -10,23 +11,22 @@ int main(int argc, char *argv[])
         printf("Usage: ./recover IMAGE\n");
         return 1;
     }
-    uint8_t *buffer = malloc(sizeof(uint8_t) *512);
-    char *filename = malloc(4);
-    FILE *output = fopen(filename, "w");
+    uint8_t *buffer = malloc(512);
+    char *filename = malloc(9);
+    FILE *output;
     FILE *input = fopen(argv[1], "r");
-    if(fopen(argv[1], "r") == NULL)
+    if (input == NULL)
     {
         return 1;
     }
     int jpegs = 0;
-    while(fread(buffer, 1, 512, input) > 0)
+    while (fread(buffer, 1, 512, input) == 512)
     {
-        fread(buffer, 1, 512, input);
-        if(buffer[0] == 0xff && buffer[1] == 0xd8 && buffer[2] == 0xff && (buffer[3] & 0xf0) == 0xe0)
+        if (buffer[0] == 0xff && buffer[1] == 0xd8 && buffer[2] == 0xff && (buffer[3] & 0xf0) == 0xe0)
         {
-            if(jpegs == 0)
+            if (jpegs == 0)
             {
-                sprintf(filename ,"%03i.jpg", jpegs);
+                sprintf(filename, "%03i.jpg", jpegs);
                 output = fopen(filename, "w");
                 fwrite(buffer, 1, 512, output);
                 jpegs++;
@@ -34,24 +34,20 @@ int main(int argc, char *argv[])
             else
             {
                 fclose(output);
-                sprintf(filename ,"%03i.jpg", jpegs);
+                sprintf(filename, "%03i.jpg", jpegs);
                 output = fopen(filename, "w");
-                fwrite(buffer,1, 512, output);
+                fwrite(buffer, 1, 512, output);
                 jpegs++;
-
             }
         }
-        else
+        else if (jpegs > 0)
         {
-            if (jpegs > 0)
-            {
-                fwrite(buffer, 1, 512, output);
-            }
-
+            fwrite(buffer, 1, 512, output);
         }
     }
-   fclose(input);
-   free(filename);
-   free(buffer);
-
+    fclose(input);
+    fclose(output);
+    free(filename);
+    free(buffer);
+    return 0;
 }
