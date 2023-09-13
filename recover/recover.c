@@ -19,8 +19,13 @@ int main(int argc, char *argv[])
         {
             if(jpegs == 0)
             {
-                FILE *outfile = fopen(argv[1], "r");
-                fwrite(buffer, 1, 512, infile)
+                sprintf(filename ,"%03i.jpg", jpegs);
+                FILE *outfile = fopen(filename, "w");
+                fwrite(buffer, 1, 512, outfile);
+            }
+            else
+            {
+                close
             }
         }
     }
