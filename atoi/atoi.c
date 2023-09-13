@@ -8,8 +8,8 @@
 
 int main(int argc, char *argv[])
 {
-   int bruh = 0xaf & 0xf0;
-   printf("bruh %p\n", bruh);
+   int bruh = 0xbc & 0xf0;
+   printf("bruh %x\n", bruh);
 
 
 }
