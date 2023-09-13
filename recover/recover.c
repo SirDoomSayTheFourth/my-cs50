@@ -11,7 +11,10 @@ int main(int argc, char *argv[])
     }
     char *buffer = malloc(8*512);
     FILE *infile = fopen(argv[1], "r");
-    while(fread(buffer, 1, 512))
+    while(fread(buffer, 1, 512, infile) > 1)
+    {
+        fread(buffer, 1, 512, infile)
+    }
 
 
 
