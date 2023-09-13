@@ -8,7 +8,8 @@ int main(int argc, char *argv[])
         printf("Usage: ./recover IMAGE\n");
         return 1;
     }
-    FILE *F
+    FILE *infile = fopen(argv[1], "r");
+
 
 
 }
