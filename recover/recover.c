@@ -9,7 +9,7 @@ int main(int argc, char *argv[])
         printf("Usage: ./recover IMAGE\n");
         return 1;
     }
-    BYTE *buffer = malloc(sizeof(int) *512);
+    uint8_t *buffer = malloc(sizeof(uint8_t) *512);
     char *filename = malloc(3);
     FILE *output = fopen(filename, "w");
     FILE *input = fopen(argv[1], "r");
@@ -18,9 +18,9 @@ int main(int argc, char *argv[])
         return 1;
     }
     int jpegs = 0;
-    while(fread(buffer, sizeof(int), 512, input) > 0)
+    while(fread(buffer, sizeof(uint8_t), 512, input) > 0)
     {
-        fread(buffer, sizeof(int), 512, input);
+        fread(buffer, sizeof(uint8_t), 512, input);
         printf("%i %i %i %i\n", buffer[0] , buffer[1] , buffer[2] , buffer[3] );
         if(1 ==1)
         {
@@ -28,7 +28,7 @@ int main(int argc, char *argv[])
             {
                 sprintf(filename ,"%03i.jpg", jpegs);
                 output = fopen(filename, "w");
-                fwrite(buffer, sizeof(int), 512, output);
+                fwrite(buffer, sizeof(uint8_t), 512, output);
                 jpegs++;
             }
             else
@@ -36,7 +36,7 @@ int main(int argc, char *argv[])
                 fclose(output);
                 sprintf(filename ,"%03i.jpg", jpegs);
                 output = fopen(filename, "w");
-                fwrite(buffer, sizeof(int), 512, output);
+                fwrite(buffer, sizeof(uint8_t), 512, output);
                 jpegs++;
 
             }
@@ -45,7 +45,7 @@ int main(int argc, char *argv[])
         {
             if (jpegs > 0)
             {
-                fwrite(buffer, sizeof(int), 512, output);
+                fwrite(buffer, sizeof(uint8_t), 512, output);
             }
 
         }
