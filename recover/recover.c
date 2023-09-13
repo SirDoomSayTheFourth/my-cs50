@@ -13,10 +13,14 @@ int main(int argc, char *argv[])
     char *filename = malloc(3);
     FILE *output = fopen(filename, "w");
     FILE *input = fopen(argv[1], "r");
+    if(fopen(argv[1], "r") == NULL)
+    {
+        return 1;
+    }
     int jpegs = 0;
     while(fread(buffer, 1, 512, input) > 0)
     {
-        fread(&buffer, 1, 512, input);
+        fread(buffer, 1, 512, input);
         if(1 == 1)
         {
             if(jpegs == 0)
