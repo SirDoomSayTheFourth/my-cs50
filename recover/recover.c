@@ -23,7 +23,7 @@ int main(int argc, char *argv[])
     {
         fread(buffer, sizeof(uint8_t), 512, input);
         printf("%i %i %i %i\n", buffer[0] , buffer[1] , buffer[2] , buffer[3] );
-        if(1 ==1)
+        if(buffer[0] == 0xff && buffer[1] == 0xd8 && buffer[2] == 0xff && (buffer[3] & 0xf0) == 0xe0)
         {
             if(jpegs == 0)
             {
