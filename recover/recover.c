@@ -25,11 +25,20 @@ int main(int argc, char *argv[])
             }
             else
             {
-                close
+                fclose(outfile);
+                jpegs++;
+                sprintf(filename ,"%03i.jpg", jpegs);
+                FILE *outfile = fopen(filename, "w");
+                fwrite(buffer, 1, 512, outfile);
+
             }
         }
+        else
+        {
+            fwrite(buffer, 1, 512, outfile);
+        }
     }
-
-
+   fclose(infile);
+   free(buffer);
 
 }
