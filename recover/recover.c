@@ -42,7 +42,11 @@ int main(int argc, char *argv[])
         }
         else
         {
-            fwrite(buffer, sizeof(int), 512, output);
+            if (jpegs > 0)
+            {
+                fwrite(buffer, sizeof(int), 512, output);
+            }
+
         }
     }
    fclose(input);
