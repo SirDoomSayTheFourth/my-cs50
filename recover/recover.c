@@ -10,6 +10,7 @@ int main(int argc, char *argv[])
         return 1;
     }
     char *buffer = malloc(8*512);
+    char *filename = malloc
     FILE *infile = fopen(argv[1], "r");
     int jpegs = 0;
     while(fread(buffer, 1, 512, infile) > 1)
