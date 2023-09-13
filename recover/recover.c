@@ -9,8 +9,8 @@ int main(int argc, char *argv[])
         printf("Usage: ./recover IMAGE\n");
         return 1;
     }
-    char *buffer = malloc(8*512);
-    char *filename = malloc
+    char *buffer = malloc(512);
+    char *filename = malloc(3);
     FILE *infile = fopen(argv[1], "r");
     int jpegs = 0;
     while(fread(buffer, 1, 512, infile) > 1)
