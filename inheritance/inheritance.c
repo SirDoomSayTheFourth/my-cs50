@@ -10,8 +10,7 @@ typedef struct person
 {
     struct person *parents[2];
     char alleles[2];
-}
-person;
+} person;
 
 const int GENERATIONS = 3;
 const int INDENT_LENGTH = 4;
@@ -39,7 +38,7 @@ int main(void)
 // Create a new individual with `generations`
 person *create_family(int generations)
 {
-     person* newperson = malloc(sizeof([person]));
+    person *newperson = malloc(sizeof(person));
 
     // If there are still generations left to create
     if (generations > 1)
@@ -47,34 +46,42 @@ person *create_family(int generations)
         // Create two new parents for current person by recursively calling create_family
         person *parent0 = create_family(generations - 1);
         person *parent1 = create_family(generations - 1);
-        newperson.parents[0] = *parent0;
-        newperson.parents[1] = *parent1;
+        newperson->parents[0] = parent0;
+        newperson->parents[1] = parent1;
+        newperson->alleles[0] = parent0->alleles[rand() % 2];
+        newperson->alleles[1] = parent1->alleles[rand() % 2];
         // TODO: Randomly assign current person's alleles based on the alleles of their parents
-
     }
 
     // If there are no generations left to create
     else
     {
-        // TODO: Set parent pointers to NULL
+        newperson->parents[0] = NULL;
+        newperson->parents[1] = NULL;
 
         // TODO: Randomly assign alleles
-
+        newperson->alleles[0] = random_allele();
+        newperson->alleles[1] = random_allele();
     }
 
     // TODO: Return newly created person
-    return NULL;
+    return newperson;
 }
 
 // Free `p` and all ancestors of `p`.
 void free_family(person *p)
 {
+    if (p == NULL)
+    {
+        return;
+    }
     // TODO: Handle base case
-
+    free_family(p->parents[0]);
+    free_family(p->parents[1]);
     // TODO: Free parents recursively
 
     // TODO: Free child
-
+    free(p);
 }
 
 // Print each family member and their alleles.
