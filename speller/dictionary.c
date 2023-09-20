@@ -15,7 +15,7 @@ node;
 
 // TODO: Choose number of buckets in hash table
 const unsigned int N = 26;
-int 
+int wordcount = 0;
 
 // Hash table
 node *table[N];
@@ -51,6 +51,7 @@ bool load(const char *dictionary)
         }
         strcpy(newword->word, word);
         newword->next = NULL;
+        wordcount++;
         int index = hash(newword);
         if (table[index] =! NULL)
         {
@@ -67,7 +68,8 @@ bool load(const char *dictionary)
 unsigned int size(void)
 {
     // TODO
-    return 0;
+    int count = wordcount;
+    return count;
 }
 
 // Unloads dictionary from memory, returning true if successful, else false
