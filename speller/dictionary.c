@@ -25,7 +25,8 @@ bool check(const char *word)
 {
     // TODO
     int index = hash(word);
-    
+    node *cursor = table[index];
+
     return false;
 }
 
