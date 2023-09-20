@@ -36,8 +36,13 @@ unsigned int hash(const char *word)
 // Loads dictionary into memory, returning true if successful, else false
 bool load(const char *dictionary)
 {
-    FILE *textfile = fopen(dictionary, r);
-    
+    FILE *txtfile = fopen(dictionary, r);
+    while (fscanf(txtfile, "%s", word) == 0)
+    {
+        node *word = malloc(sizeof(node));
+        
+    }
+
     return false;
 }
 
