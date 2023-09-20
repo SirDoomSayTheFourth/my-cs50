@@ -26,6 +26,10 @@ bool check(const char *word)
     // TODO
     int index = hash(word);
     node *cursor = table[index];
+    while(cursor != NULL)
+    {
+        
+    }
 
     return false;
 }
