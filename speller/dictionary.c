@@ -39,8 +39,9 @@ bool load(const char *dictionary)
     FILE *txtfile = fopen(dictionary, r);
     while (fscanf(txtfile, "%s", word) == 0)
     {
-        node *word = malloc(sizeof(node));
-        
+        node *newword = malloc(sizeof(node));
+        newword->
+
     }
 
     return false;
