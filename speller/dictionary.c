@@ -24,7 +24,7 @@ node *table[N];
 bool check(const char *word)
 {
     // TODO
-    
+    int index = 
     return false;
 }
 
