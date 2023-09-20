@@ -28,7 +28,11 @@ bool check(const char *word)
     node *cursor = table[index];
     while(cursor != NULL)
     {
-        
+        if(cursor->*word == *word)
+        {
+            return true;
+        }
+        *cursor == cursor->next;
     }
 
     return false;
