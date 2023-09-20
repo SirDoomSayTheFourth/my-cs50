@@ -40,21 +40,22 @@ bool load(const char *dictionary)
     while (fscanf(txtfile, "%s", word) == 0)
     {
         node *newword = malloc(sizeof(node));
+        if (newword == NULL)
+        {
+            return false;
+        }
         newword->word = word;
         newword->next = NULL;
         int index = hash(newword);
         if (table[index] =! NULL)
         {
-            newword->next table[index];
+            newword->next = table[index];
             table[index] = *newword;
+            return true;
         }
-        else
-        {
-            table[index] = *newword;
-        }
+        table[index] = *newword;
+        return true;
     }
-
-    return false;
 }
 
 // Returns number of words in dictionary if loaded, else 0 if not yet loaded
