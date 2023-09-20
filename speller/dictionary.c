@@ -42,8 +42,9 @@ bool load(const char *dictionary)
         node *newword = malloc(sizeof(node));
         newword->word = word;
         newword->next = NULL;
-        if (table[hash(newword)] =!)
-        table[hash(newword)] = *newword;
+        int index = hash(newword);
+        if (table[index] =! NULL)
+        table[index] = *newword;
 
     }
 
