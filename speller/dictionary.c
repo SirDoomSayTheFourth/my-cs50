@@ -24,7 +24,8 @@ node *table[N];
 bool check(const char *word)
 {
     // TODO
-    int index = hash()
+    int index = hash(word);
+    
     return false;
 }
 
