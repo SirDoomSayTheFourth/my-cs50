@@ -40,7 +40,7 @@ bool load(const char *dictionary)
     while (fscanf(txtfile, "%s", word) == 0)
     {
         node *newword = malloc(sizeof(node));
-        newword->word = name;
+        newword->word = word;
         newword->next = NULL;
         table[hash(newword)] = *newword;
 
