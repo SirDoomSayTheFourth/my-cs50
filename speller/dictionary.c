@@ -37,6 +37,10 @@ unsigned int hash(const char *word)
 bool load(const char *dictionary)
 {
     FILE *txtfile = fopen(dictionary, r);
+    if (txtfile == NULL)
+    {
+        return false;
+    }
     while (fscanf(txtfile, "%s", word) == 0)
     {
         node *newword = malloc(sizeof(node));
