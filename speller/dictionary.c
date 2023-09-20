@@ -44,9 +44,14 @@ bool load(const char *dictionary)
         newword->next = NULL;
         int index = hash(newword);
         if (table[index] =! NULL)
-        newword->next table[index];
-        table[index] = *newword;
-
+        {
+            newword->next table[index];
+            table[index] = *newword;
+        }
+        else
+        {
+            table[index] = *newword;
+        }
     }
 
     return false;
