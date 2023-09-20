@@ -48,7 +48,7 @@ bool load(const char *dictionary)
         {
             return false;
         }
-        newword->word = word;
+        strcpy(newword->word, word);
         newword->next = NULL;
         int index = hash(newword);
         if (table[index] =! NULL)
