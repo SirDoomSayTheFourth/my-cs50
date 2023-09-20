@@ -8,8 +8,9 @@
 
 int main(int argc, char *argv[])
 {
-   int bruh = 0xbc & 0xf0;
-   printf("bruh %x\n", bruh);
+   char *bruh = "bruh";
+   bruh = "new bruh";
+   printf("bruh %s\n", bruh);
 
 
 }
