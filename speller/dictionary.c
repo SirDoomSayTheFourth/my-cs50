@@ -20,7 +20,7 @@ node;
 // TODO: Choose number of buckets in hash table
 const unsigned int N = 26;
 int wordcount = 0;
-char word[LENGTH];
+char bufword[LENGTH];
 
 // Hash table
 node *table[N];
@@ -33,11 +33,11 @@ bool check(const char *word)
     node *cursor = table[index];
     while(cursor != NULL)
     {
-        if(cursor->*word == *word)
+        if(cursor->word == word)
         {
             return true;
         }
-        *cursor == cursor->next;
+        cursor = cursor->next;
     }
 
     return false;
@@ -53,19 +53,19 @@ unsigned int hash(const char *word)
 // Loads dictionary into memory, returning true if successful, else false
 bool load(const char *dictionary)
 {
-    FILE *txtfile = fopen(dictionary, r);
+    FILE *txtfile = fopen(dictionary, "r");
     if (txtfile == NULL)
     {
         return false;
     }
-    while (fscanf(txtfile, "%s", word) == 0)
+    while (fscanf(txtfile, "%s", bufword) == 0)
     {
         node *newword = malloc(sizeof(node));
         if (newword == NULL)
         {
             return false;
         }
-        strcpy(newword->word, word);
+        strcpy(newword->word, bufword);
         newword->next = NULL;
         wordcount++;
         int index = hash(newword->word);
@@ -76,8 +76,8 @@ bool load(const char *dictionary)
             return true;
         }
         table[index] = newword;
-        return true;
     }
+     return true;
 }
 
 // Returns number of words in dictionary if loaded, else 0 if not yet loaded
