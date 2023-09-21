@@ -67,7 +67,7 @@ bool load(const char *dictionary)
         strcpy(newword->word, word);
         newword->next = NULL;
         wordcount++;
-        int index = hash(newword);
+        int index = hash(newword->word);
         if (table[index] != NULL)
         {
             newword->next = table[index];
