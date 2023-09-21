@@ -3,6 +3,9 @@
 #include <ctype.h>
 #include <stdbool.h>
 #include <stddef.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 
 #include "dictionary.h"
 
@@ -65,13 +68,13 @@ bool load(const char *dictionary)
         newword->next = NULL;
         wordcount++;
         int index = hash(newword);
-        if (table[index] =! NULL)
+        if (table[index] != NULL)
         {
             newword->next = table[index];
-            table[index] = *newword;
+            table[index] = newword;
             return true;
         }
-        table[index] = *newword;
+        table[index] = newword;
         return true;
     }
 }
