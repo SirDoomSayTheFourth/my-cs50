@@ -20,6 +20,7 @@ node;
 // TODO: Choose number of buckets in hash table
 const unsigned int N = 26;
 int wordcount = 0;
+char word[LENGTH];
 
 // Hash table
 node *table[N];
