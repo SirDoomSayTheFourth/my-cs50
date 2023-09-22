@@ -73,7 +73,7 @@ bool load(const char *dictionary)
         newword->next = table[index];
         table[index] = newword;
     }
-    
+
     fclose(txtfile);
      return true;
 }
@@ -88,21 +88,19 @@ unsigned int size(void)
 
 // Unloads dictionary from memory, returning true if successful, else false
 
-bool unload()
+bool unload(void)
 {
-   for(int i = 0; i < N; i++)
+   for (int i = 0; i < N; i++)
    {
-    node* cursor = NULL;
-    node* temp = table[i];
-    while (cursor != NULL)
-    {
-        cursor = temp->next;
-        free(temp);
-        temp = cursor;
-    }
-    free(temp);
-   free(cursor);
+   node *tmp = malloc(sizeof(node));
+   node *cursor = table[i];
+   while(cursor -> next != NULL)
+   {
+       tmp = cursor;
+       cursor = cursor -> next;
+       free(tmp);
    }
 
+   }
    return true;
 }
