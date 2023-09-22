@@ -72,8 +72,9 @@ bool load(const char *dictionary)
         int index = hash(newword->word);
         newword->next = table[index];
         table[index] = newword;
+        free(newword);
     }
-    
+
     fclose(txtfile);
      return true;
 }
