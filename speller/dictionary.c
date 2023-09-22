@@ -91,10 +91,13 @@ bool unload()
    for(int i = 0; i < N; i++)
    {
     node* cursor = table[i];
-    node* temp = cursor
+    node* temp = cursor;
     while (cursor != NULL)
     {
-        cursor = cursor->next
+        cursor = cursor->next;
+        free(temp);
+        temp = cursor;
     }
    }
+   return true;
 }
