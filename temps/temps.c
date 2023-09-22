@@ -70,12 +70,12 @@ void sort_cities(int length, avg_temp temp[])
         return;
     }
     int middle = length - length/2;
-    avg_temp *left = malloc(length/2 * sizeof(avg_temp));
+    avg_temp left[length/2];
     for(int i = 0; i < length/2; i++)
     {
         left[i] = temp[i];
     }
-    avg_temp *right = malloc(middle * sizeof(avg_temp));
+    avg_temp right[middle];
     for(int b = length/2; b < length; b++)
     {
         right[b] = temp[b];
@@ -83,8 +83,6 @@ void sort_cities(int length, avg_temp temp[])
        sort_cities(length/2, left);
        sort_cities(middle, right);
        merge(right, left, length);
-       free(right);
-    free(left);
 
 }
 void merge (avg_temp r[], avg_temp l[], int length)
