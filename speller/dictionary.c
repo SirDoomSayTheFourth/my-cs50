@@ -73,7 +73,7 @@ bool load(const char *dictionary)
         newword->next = table[index];
         table[index] = newword;
     }
-    
+
     fclose(txtfile);
      return true;
 }
@@ -92,7 +92,7 @@ bool unload()
 {
    for(int i = 0; i < N; i++)
    {
-    node* cursor = NULL;
+    node* cursor = table[i];
     node* temp = table[i];
     while (cursor != NULL)
     {
@@ -100,8 +100,6 @@ bool unload()
         free(temp);
         temp = cursor;
     }
-    free(temp);
-   free(cursor);
    }
 
    return true;
