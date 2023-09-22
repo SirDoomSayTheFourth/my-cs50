@@ -87,10 +87,12 @@ void sort_cities(int length, avg_temp temp[])
 }
 void merge (avg_temp r[], avg_temp l[], int length)
 {
+    avg_temp tmptemp;
    for(int i = 0; i < length/2; i++)
    {
     if (l[i].temp < r[i].temp)
     {
+        tmptemp = temps[i]
         temps[i] = l[i];
 
     }
