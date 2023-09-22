@@ -92,10 +92,12 @@ bool unload(int index, node* cursor)
     {
         return true;
     }
-    if(cursor == NULL)
+    if(cursor == NULL && index == 0)
     {
         cursor = table[index];
     }
+    
+
     unload(index, cursor->next);
     return false;
 }
