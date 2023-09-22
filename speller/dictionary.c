@@ -73,9 +73,12 @@ bool load(const char *dictionary)
         {
             newword->next = table[index];
             table[index] = newword;
-            return true;
         }
-        table[index] = newword;
+        else
+        {
+            table[index] = newword;
+        }
+
     }
      return true;
 }
