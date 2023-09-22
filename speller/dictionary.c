@@ -88,19 +88,21 @@ unsigned int size(void)
 
 // Unloads dictionary from memory, returning true if successful, else false
 
-bool unload(void)
+bool unload()
 {
-   for (int i = 0; i < N; i++)
+   for(int i = 0; i < N; i++)
    {
-   node *tmp = malloc(sizeof(node));
-   node *cursor = table[i];
-   while(cursor -> next != NULL)
-   {
-       tmp = cursor;
-       cursor = cursor -> next;
-       free(tmp);
+    node* cursor = NULL;
+    node* temp = table[i];
+    while (cursor != NULL)
+    {
+        cursor = temp->next;
+        free(temp);
+        temp = cursor;
+    }
+    free(temp);
+   free(cursor);
    }
 
-   }
    return true;
 }
