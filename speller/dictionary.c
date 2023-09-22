@@ -69,9 +69,8 @@ bool load(const char *dictionary)
         newword->next = NULL;
         wordcount++;
         int index = hash(newword->word);
-
-            newword->next = table[index];
-            table[index] = newword;
+        newword->next = table[index];
+        table[index] = newword;
     }
      return true;
 }
