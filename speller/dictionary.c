@@ -59,13 +59,13 @@ bool load(const char *dictionary)
     {
         return false;
     }
-    node *newword = malloc(sizeof(node));
-    if (newword == NULL)
+    while (fscanf(txtfile, "%s", bufword) > 0)
+    {
+        node *newword = malloc(sizeof(node));
+        if (newword == NULL)
         {
             return false;
         }
-    while (fscanf(txtfile, "%s", bufword) > 0)
-    {
         strcpy(newword->word, bufword);
         newword->next = NULL;
         wordcount++;
@@ -74,7 +74,6 @@ bool load(const char *dictionary)
         table[index] = newword;
 
     }
-    free(newword);
 
     fclose(txtfile);
      return true;
