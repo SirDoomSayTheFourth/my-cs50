@@ -92,13 +92,14 @@ void merge (avg_temp r[], avg_temp l[], int length)
    {
     if (l[i].temp < r[i].temp)
     {
-        tmptemp = temps[i]
         temps[i] = l[i];
+        temps[i + 1] = r[i];
 
     }
     else
     {
         temps[i] = r[i];
+        temps[i + 1] = l[i];
     }
    }
 
