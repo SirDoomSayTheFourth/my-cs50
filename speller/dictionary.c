@@ -60,12 +60,12 @@ bool load(const char *dictionary)
         return false;
     }
     node *newword = malloc(sizeof(node));
-    while (fscanf(txtfile, "%s", bufword) > 0)
-    {
-        if (newword == NULL)
+    if (newword == NULL)
         {
             return false;
         }
+    while (fscanf(txtfile, "%s", bufword) > 0)
+    {
         strcpy(newword->word, bufword);
         newword->next = NULL;
         wordcount++;
