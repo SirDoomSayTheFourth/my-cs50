@@ -1,22 +1,21 @@
 // Implements a dictionary's functionality
 
+#include "dictionary.h"
+#include <cs50.h>
 #include <ctype.h>
 #include <stdbool.h>
 #include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
-#include <cs50.h>
-#include <strings.h>
 #include <string.h>
-#include "dictionary.h"
+#include <strings.h>
 
 // Represents a node in a hash table
 typedef struct node
 {
     char word[LENGTH + 1];
     struct node *next;
-}
-node;
+} node;
 
 // TODO: Choose number of buckets in hash table
 const unsigned int N = 26;
@@ -32,9 +31,9 @@ bool check(const char *word)
     // TODO
     int index = hash(word);
     node *cursor = table[index];
-    while(cursor != NULL)
+    while (cursor != NULL)
     {
-        if(strcasecmp(cursor->word, word) == 0)
+        if (strcasecmp(cursor->word, word) == 0)
         {
             return true;
         }
@@ -75,7 +74,7 @@ bool load(const char *dictionary)
     }
 
     fclose(txtfile);
-     return true;
+    return true;
 }
 
 // Returns number of words in dictionary if loaded, else 0 if not yet loaded
@@ -90,17 +89,17 @@ unsigned int size(void)
 
 bool unload()
 {
-   for(int i = 0; i < N; i++)
-   {
-    node* cursor = table[i];
-    node* temp = table[i];
-    while (cursor != NULL)
+    for (int i = 0; i < N; i++)
     {
-        cursor = temp->next;
-        free(temp);
-        temp = cursor;
+        node *cursor = table[i];
+        node *temp = table[i];
+        while (cursor != NULL)
+        {
+            cursor = temp->next;
+            free(temp);
+            temp = cursor;
+        }
     }
-   }
 
-   return true;
+    return true;
 }

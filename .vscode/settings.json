@@ -10,6 +10,7 @@
         "numbers": "c",
         "typeinfo": "c",
         "stdlib.h": "c",
-        "cmath": "c"
+        "cmath": "c",
+        "stdbool.h": "c"
     }
 }
