@@ -85,18 +85,20 @@ unsigned int size(void)
 }
 
 // Unloads dictionary from memory, returning true if successful, else false
-node *cursor = malloc(sizeof(node));
+node *unloadcursor = malloc(sizeof(node));
+unloadcursor = table[index];
 bool unload(int index)
 {
     if(index > N)
     {
         return true;
     }
-    if(cursor == NULL)
+    if(unloadcursor == NULL)
     {
+        unloadcursor = table[index++];
         unload{index++};
     }
-    cursor =
-    unload(index;)
+    
+    unload(index);
     return false;
 }
