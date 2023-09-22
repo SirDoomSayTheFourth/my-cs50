@@ -73,7 +73,7 @@ bool load(const char *dictionary)
         newword->next = table[index];
         table[index] = newword;
     }
-    free(newword);
+    
     fclose(txtfile);
      return true;
 }
