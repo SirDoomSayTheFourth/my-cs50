@@ -98,6 +98,9 @@ bool unload()
         free(temp);
         temp = cursor;
     }
+    free(temp);
+   free(cursor);
    }
+
    return true;
 }
