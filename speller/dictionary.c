@@ -94,7 +94,7 @@ bool unload(int index)
     }
     if(cursor == NULL)
     {
-        return true;
+        unload{index++};
     }
     cursor =
     unload(index;)
