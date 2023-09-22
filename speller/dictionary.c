@@ -59,9 +59,9 @@ bool load(const char *dictionary)
     {
         return false;
     }
+    node *newword = malloc(sizeof(node));
     while (fscanf(txtfile, "%s", bufword) > 0)
     {
-        node *newword = malloc(sizeof(node));
         if (newword == NULL)
         {
             return false;
@@ -72,8 +72,9 @@ bool load(const char *dictionary)
         int index = hash(newword->word);
         newword->next = table[index];
         table[index] = newword;
-        
+
     }
+    free(newword);
 
     fclose(txtfile);
      return true;
