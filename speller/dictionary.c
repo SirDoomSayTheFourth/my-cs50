@@ -7,6 +7,7 @@
 #include <stdlib.h>
 #include <cs50.h>
 #include <strings.h>
+#include <string.h>
 #include "dictionary.h"
 
 // Represents a node in a hash table
