@@ -87,6 +87,10 @@ unsigned int size(void)
 // Unloads dictionary from memory, returning true if successful, else false
 bool unload(int index)
 {
-    // TODO
+    if(index > N)
+    {
+        return true;
+    }
+    
     return false;
 }
