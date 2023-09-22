@@ -59,7 +59,7 @@ bool load(const char *dictionary)
     {
         return false;
     }
-    while (fscanf(txtfile, "%s", bufword) == 0)
+    while (fscanf(txtfile, "%s", bufword) > 0)
     {
         node *newword = malloc(sizeof(node));
         if (newword == NULL)
