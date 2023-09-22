@@ -70,7 +70,8 @@ void sort_cities(int length, avg_temp temp[])
         return;
     }
     int middle = length - length/2;
-    avg_temp *left = malloc(length/2 * sizeof(avg_temp));
+    avg_temp right =  malloc(middle * sizeof(avg_temp));
+    avg_temp left = malloc(length/2 * sizeof(avg_temp));
     for(int i = 0; i < length/2; i++)
     {
         left[i] = temp[i];
