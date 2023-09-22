@@ -86,18 +86,15 @@ unsigned int size(void)
 
 // Unloads dictionary from memory, returning true if successful, else false
 
-bool unload(int index, node* cursor)
+bool unload()
 {
-    if(index > N)
+   for(int i = 0; i < N; i++)
+   {
+    node* cursor = table[i];
+    node* temp = cursor
+    while (cursor != NULL)
     {
-        return true;
+        cursor = cursor->next
     }
-    if(cursor == NULL && index == 0)
-    {
-        cursor = table[index];
-    }
-    
-
-    unload(index, cursor->next);
-    return false;
+   }
 }
