@@ -69,7 +69,7 @@ avg_temp* sort_cities(int length, avg_temp temp[])
     }
       sort_cities(length/2, left);
       sort_cities(middle, right);
-      return merge(right, left, length);
+      merge(right, left, length);
 }
 
 void merge (avg_temp r[], avg_temp l[], int length)
