@@ -92,7 +92,7 @@ void merge (avg_temp r[], avg_temp l[], int length)
     int inquestionleft = 0;
     int inquestionright 0;
     int middle = length - length/2;
-    for
+    while ()
 
 
 
