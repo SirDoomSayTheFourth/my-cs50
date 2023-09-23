@@ -104,3 +104,4 @@ void merge (avg_temp r[], avg_temp l[], int length)
 
     }
 }
+void gethalf ()
