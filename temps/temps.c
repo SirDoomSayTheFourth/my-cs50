@@ -54,7 +54,7 @@ avg_temp* sort_cities(int length, avg_temp temp[])
 
     if (2 > length)
     {
-        return;
+        return temp;
     }
     int middle = length - length/2;
     avg_temp *left = malloc(sizeof(avg_temp) * length/2);
