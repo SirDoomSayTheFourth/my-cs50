@@ -16,8 +16,8 @@ avg_temp;
 
 avg_temp temps[NUM_CITIES];
 
-sort_cities(int length, avg_temp temp[]);
-merge (avg_temp r[], avg_temp l[], int length);
+void sort_cities(int length, avg_temp temp[]);
+void merge (avg_temp r[], avg_temp l[], int length);
 
 int main(void)
 {
@@ -67,7 +67,7 @@ void sort_cities(int length, avg_temp temp[])
 
     if (2 > length)
     {
-        return temp;
+        return;
     }
     int middle = length - length/2;
     avg_temp *left = malloc(sizeof(avg_temp) * length/2);
