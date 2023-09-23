@@ -5,7 +5,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#define NUM_CITIES 10
+#define NUM_CITIES 6
 
 typedef struct
 {
@@ -38,20 +38,7 @@ int main(void)
 
     temps[5].city = "Los Angeles";
     temps[5].temp = 82;
-
-    temps[6].city = "Miami";
-    temps[6].temp = 97;
-
-    temps[7].city = "New York";
-    temps[7].temp = 85;
-
-    temps[8].city = "Phoenix";
-    temps[8].temp = 107;
-
-    temps[9].city = "San Francisco";
-    temps[9].temp = 66;
-
-    sort_cities(10, temps);
+    sort_cities(6, temps);
 
     printf("\nAverage July Temperatures by City\n\n");
 
