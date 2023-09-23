@@ -101,7 +101,7 @@ avg_temp* merge (avg_temp r[], avg_temp l[], int length)
         }
         else
         {
-            newlist[i] = r[inquestionleft];
+            newlist[i] = l[inquestionleft];
             i++;
             inquestionleft++;
         }
