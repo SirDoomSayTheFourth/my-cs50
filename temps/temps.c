@@ -82,10 +82,7 @@ avg_temp sort_cities(int length, avg_temp temp[])
     }
       *left = sort_cities(length/2, left);
       *right =sort_cities(middle, right);
-      avg_temp *all = malloc(sizeof(avg_temp) * length);
-       *all = merge(right, left, length);
-       return *all;
-
+       return merge(right, left, length);
 }
 avg_temp merge (avg_temp r[], avg_temp l[], int length)
 {
