@@ -16,8 +16,8 @@ avg_temp;
 
 avg_temp temps[NUM_CITIES];
 
-avg_temp sort_cities(int length, avg_temp temp[]);
-avg_temp merge (avg_temp r[], avg_temp l[], int length);
+avg_temp *sort_cities(int length, avg_temp temp[]);
+avg_temp *merge (avg_temp r[], avg_temp l[], int length);
 
 int main(void)
 {
@@ -62,12 +62,12 @@ int main(void)
 }
 
 // TODO: Sort cities by temperature in descending order
-avg_temp sort_cities(int length, avg_temp temp[])
+avg_temp *sort_cities(int length, avg_temp temp[])
 {
 
     if (2 > length)
     {
-        return *temp;
+        return temp;
     }
     int middle = length - length/2;
     avg_temp *left = malloc(sizeof(avg_temp) * length/2);
@@ -80,11 +80,11 @@ avg_temp sort_cities(int length, avg_temp temp[])
     {
         right[i] = temp[b];
     }
-      *left = sort_cities(length/2, left);
-      *right =sort_cities(middle, right);
+      left = sort_cities(length/2, left);
+      right =sort_cities(middle, right);
        return merge(right, left, length);
 }
-avg_temp merge (avg_temp r[], avg_temp l[], int length)
+avg_temp* merge (avg_temp r[], avg_temp l[], int length)
 {
     int inquestionleft = 0;
     int inquestionright = 0;
@@ -116,5 +116,5 @@ avg_temp merge (avg_temp r[], avg_temp l[], int length)
         }
 
     }
-    return *newlist;
+    return newlist;
 }
