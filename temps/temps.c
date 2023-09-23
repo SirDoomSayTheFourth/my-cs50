@@ -91,11 +91,24 @@ void merge (avg_temp r[], avg_temp l[], int length)
 {
     int inquestionleft = 0;
     int inquestionright = 0;
-    avg_temp *newlist;
+    int i = 0;
+    avg_temp *newlist = malloc(sizeof(avg_temp) * length);
     int middle = length - length/2;
     while (inquestionleft + inquestionright < length)
     {
-        
+        if(l[inquestionleft] > r[inquestionright])
+        {
+            newlist[i] == r[inquestionright];
+            i++;
+            inquestionright++
+        }
+        else
+        {
+            newlist[i] == r[inquestionleft]
+            i++;
+            inquestionleft++;
+        }
+
     }
 
 
