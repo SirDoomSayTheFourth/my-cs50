@@ -93,7 +93,10 @@ void merge (avg_temp r[], avg_temp l[], int length)
     int inquestionright = 0;
     avg_temp *newlist;
     int middle = length - length/2;
-    while (inquestion )
+    while (inquestionleft + inquestionright < length)
+    {
+        
+    }
 
 
 
