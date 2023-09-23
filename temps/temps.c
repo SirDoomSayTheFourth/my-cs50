@@ -17,7 +17,7 @@ avg_temp;
 avg_temp temps[NUM_CITIES];
 
 avg_temp sort_cities(int length, avg_temp temp[]);
-void merge (avg_temp r[], avg_temp l[], int length);
+avg_temp merge (avg_temp r[], avg_temp l[], int length);
 
 int main(void)
 {
@@ -87,7 +87,7 @@ avg_temp sort_cities(int length, avg_temp temp[])
        return *left;
 
 }
-void merge (avg_temp r[], avg_temp l[], int length)
+avg_temp merge (avg_temp r[], avg_temp l[], int length)
 {
     int inquestionleft = 0;
     int inquestionright = 0;
@@ -96,28 +96,28 @@ void merge (avg_temp r[], avg_temp l[], int length)
     int middle = length - length/2;
     while (inquestionleft + inquestionright < length)
     {
-        if(l[inquestionleft] > r[inquestionright])
+        if(l[inquestionleft].temp > r[inquestionright].temp)
         {
-            newlist[i] == r[inquestionright];
+            newlist[i] = r[inquestionright];
             i++;
-            inquestionright++
+            inquestionright++;
         }
         else
         {
-            newlist[i] == r[inquestionleft]
+            newlist[i] = r[inquestionleft];
             i++;
             inquestionleft++;
         }
-        if(inquestionleft > sizeof(l))
+        if(inquestionleft > sizeof(l[]))
         {
-            for(int b = inquestionright; b < sizeof(r); b++)
+            for(int b = inquestionright; b < sizeof(r[]); b++)
             {
-                
+                newlist[i] = r[inquestionright];
+                i++;
+                inquestionright++
             }
         }
 
     }
-
-
-
+    return newlist;
 }
