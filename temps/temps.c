@@ -108,7 +108,7 @@ avg_temp merge (avg_temp r[], avg_temp l[], int length)
             i++;
             inquestionleft++;
         }
-        if(inquestionleft > sizeof(l[]))
+        if(inquestionleft > sizeof(l) / sizeof(l[0]))
         {
             for(int b = inquestionright; b < sizeof(r[]); b++)
             {
