@@ -12,7 +12,7 @@ if len(sys.argv) > 1:
             print("invalid")
             sys.exit
 else:
-      font = 
+      font = figlet.getFonts[2]
       figlet.setFont(font=font)
 word = input("input: ")
 print("output: ")
