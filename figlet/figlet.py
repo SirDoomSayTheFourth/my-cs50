@@ -1,9 +1,8 @@
 from pyfiglet import Figlet
 import sys
 
-if len(argv) > 1:
-
-      list = figlet.getFonts()
+if len(sys.argv) > 1:
+      list = Figlet.getFonts()
       font = sys.argv[2]
       if sys.argv[1] != "-f":
             print("invalid usaghe lmaoe")
