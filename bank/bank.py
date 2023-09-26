@@ -1,7 +1,4 @@
 
-
-
-
 greeting = input("Greeting: ")
 greeting.lower
 
