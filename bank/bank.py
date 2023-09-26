@@ -2,11 +2,11 @@ import cs50
 
 
 
-greeting = tolower(input("Greeting: "))
+greeting = lower(input("Greeting: "))
 
-     if greeting in "hello":
+if greeting in "hello":
           print("0$")
-     elif greeting[0] == "h":
+elif greeting[0] == "h":
           print("20$")
-     else:
+else:
           print("100$")
