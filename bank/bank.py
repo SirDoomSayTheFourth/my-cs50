@@ -1,6 +1,6 @@
 
 greeting = input("Greeting: ")
-greeting.lower()
+greeting = greeting.lower()
 
 
 if "hello" in greeting:
