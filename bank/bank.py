@@ -1,10 +1,11 @@
 
 greeting = input("Greeting: ")
+greeting.lower()
 
 
-if "Hello" in greeting:
+if "hello" in greeting:
           print("$0")
-elif greeting[0] == "h":
+elif greeting[0] == "h" or "H":
           print("$20")
 else:
           print("$100")
