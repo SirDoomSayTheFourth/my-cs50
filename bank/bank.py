@@ -2,9 +2,10 @@
 
 
 
-greeting = 0(input("Greeting: "))
+greeting = input("Greeting: ")
+greeting = greeting.lower
 
-if greeting in "hello":
+if "hello" in greeting:
           print("0$")
 elif greeting[0] == "h":
           print("20$")
