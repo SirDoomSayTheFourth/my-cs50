@@ -11,3 +11,4 @@ elif greeting[0] == "h":
           print("20$")
 else:
           print("100$")
+          
