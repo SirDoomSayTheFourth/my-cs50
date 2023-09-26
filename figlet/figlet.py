@@ -3,8 +3,18 @@ import sys
 
 figlet = Figlet()
 figlet.getFonts()
-word = input("input: ")
-font = sys.argv[2]
-print("output: ")
+if len(sys.argv) > 1:
+      font = sys.argv[2]
+      if font in figlet.getFonts() and sys.argv[1] == "-f" or "-font":
+            figlet.setFont(font=font)
+      else:
+            print("invalid")
+            sys.exit
+else:
 figlet.setFont(font=font)
+word = input("input: ")
+print("output: ")
 print(figlet.renderText(word))
+
+
+
