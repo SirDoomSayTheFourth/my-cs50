@@ -11,8 +11,8 @@ if len(sys.argv) > 1:
       else:
             print("invalid")
             sys.exit
-else:
-      font = figlet.getFonts[2]
+else: 
+      font = bruhlist[1]
       figlet.setFont(font=font)
 word = input("input: ")
 print("output: ")
