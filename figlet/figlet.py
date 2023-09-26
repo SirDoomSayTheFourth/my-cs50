@@ -11,10 +11,11 @@ if len(sys.argv) > 1:
             print("invalid")
             sys.exit
 else:
-figlet.setFont(font=font)
-word = input("input: ")
-print("output: ")
-print(figlet.renderText(word))
+      font = random()
+      figlet.setFont(font=font)
+      word = input("input: ")
+      print("output: ")
+      print(figlet.renderText(word))
 
 
 
