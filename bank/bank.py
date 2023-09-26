@@ -1,8 +1,8 @@
-import cs50
 
 
 
-greeting = lower(input("Greeting: "))
+
+greeting = 0(input("Greeting: "))
 
 if greeting in "hello":
           print("0$")
