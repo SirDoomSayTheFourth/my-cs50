@@ -13,9 +13,9 @@ if len(sys.argv) > 1:
 else:
       font = random()
       figlet.setFont(font=font)
-      word = input("input: ")
-      print("output: ")
-      print(figlet.renderText(word))
+word = input("input: ")
+print("output: ")
+print(figlet.renderText(word))
 
 
 
