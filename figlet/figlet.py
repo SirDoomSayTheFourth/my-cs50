@@ -11,7 +11,7 @@ if len(sys.argv) > 1:
             print("invalid")
             sys.exit
 else:
-      font = random()
+      font = figlet[random()]
       figlet.setFont(font=font)
 word = input("input: ")
 print("output: ")
