@@ -1,6 +1,6 @@
 from pyfiglet import Figlet
 import sys
-from random import randint
+import random
 
 figlet = Figlet()
 figlet.getFonts()
@@ -12,7 +12,7 @@ if len(sys.argv) > 1:
             print("invalid")
             sys.exit
 else:
-      font = figlet[random()]
+      font = 
       figlet.setFont(font=font)
 word = input("input: ")
 print("output: ")
