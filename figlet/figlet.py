@@ -1,4 +1,8 @@
 from pyfiglet import Figlet
 import sys
 
-print(argv[0])
+if argv[1] == NULL
+      print("invalid usaghe lmaoe")
+
+
+stringer = argv[1]
