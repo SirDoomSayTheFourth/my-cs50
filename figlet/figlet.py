@@ -4,6 +4,7 @@ import random
 
 figlet = Figlet()
 figlet.getFonts()
+print(sys.argv[1])
 if len(sys.argv) > 1:
       font = sys.argv[2]
       if font in figlet.getFonts() and sys.argv[1] == "-f" or "-font":
