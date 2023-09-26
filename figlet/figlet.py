@@ -13,8 +13,8 @@ if len(sys.argv) > 1:
             sys.exit
 else:
 
-      font = font.getFonts()
-      font = bruhlist[1]
+
+      font = 
       figlet.setFont(font=font)
 word = input("input: ")
 print("output: ")
