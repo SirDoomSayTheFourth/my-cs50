@@ -1,6 +1,6 @@
 from pyfiglet import Figlet
 import sys
-from random import random
+from random import randint
 
 figlet = Figlet()
 figlet.getFonts()
