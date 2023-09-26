@@ -10,7 +10,7 @@ if len(sys.argv) > 1:
             figlet.setFont(font=font)
       else:
             print("invalid")
-            exit(1)
+            exit(1d)
 else:
       font = figlet.getFonts()
       figlet.setFont(font=random.choice(font))
