@@ -1,8 +1,13 @@
 from pyfiglet import Figlet
 import sys
 
-if argv[1] == NULL
+list = figlet.getFonts()
+if argv[1] not "-f" or not "-font"
       print("invalid usaghe lmaoe")
-
-
-stringer = argv[1]
+elif argv[2] not in list
+      print("invalid usaghe lmaoe")
+word = input("input: ")
+font = argv[2]
+print("output: ")
+figlet.setFont(font)
+print(figlet.renderText(word))
