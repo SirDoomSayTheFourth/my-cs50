@@ -1,7 +1,6 @@
 from pyfiglet import Figlet
 import sys
 
-
 figlet = Figlet()
 figlet.getFonts()
 word = input("input: ")
