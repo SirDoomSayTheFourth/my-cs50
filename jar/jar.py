@@ -5,8 +5,9 @@ class Jar:
 
     def __str__(self):
         for x in range(self.cookies - 2):
-             print("🍪", end = "")
-        
+             cookie +="🍪"
+        return cookie
+
 
     def deposit(self, n):
         self.cookies = self.cookies + n
