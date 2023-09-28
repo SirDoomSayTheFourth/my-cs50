@@ -11,17 +11,15 @@ class Jar:
 
 
     def deposit(self, n):
-        if (n + self.cookies) <= self.maxcookiejar:
-            self.cookies = self.cookies + n
+        if (n + self.cookies) > self.maxcookiejar:
+            print("not enough space in jar")
         else:
-            return("not enough space in jar")
-
+           self.cookies = self.cookies + n
     def withdraw(self, n):
-        if (n + self.cookies) >= 0:
-           self.cookies = self.cookies - n
+        if (n - self.cookies) < 0:
+           print("no more cookies :(")
         else:
-            return ("no more cookies :(")
-
+            self.cookies = self.cookies - n
     @property
     def capacity(self):
         return capacity
