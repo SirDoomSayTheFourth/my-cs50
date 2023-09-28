@@ -1,6 +1,6 @@
 class Jar:
     def __init__(self, capacity=12):
-        self.cookiejar = capacity
+        self.maxcookiejar = capacity
 
     def __str__(self):
         for x in range(capacity);
