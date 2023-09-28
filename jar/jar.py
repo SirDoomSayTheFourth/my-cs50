@@ -1,7 +1,8 @@
 class Jar:
     def __init__(self, capacity=12):
         self.maxcookiejar = capacity
-        self.cookies = 12
+        self.cookies = 9
+
 
     def __str__(self):
         cookie = ""
@@ -16,7 +17,7 @@ class Jar:
         else:
            self.cookies = self.cookies + n
     def withdraw(self, n):
-        if (n - self.cookies) < 0:
+        if (self.cookies - 10) < 0:
            print("no more cookies :(")
         else:
             self.cookies = self.cookies - n
@@ -29,6 +30,6 @@ class Jar:
         return self.cookies
 def main():
     jar = Jar()
-    jar.deposit(2)
+    jar.withdraw(10)
     print(str(jar))
 main()
