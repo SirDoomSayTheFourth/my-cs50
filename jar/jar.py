@@ -1,9 +1,10 @@
 class Jar:
     def __init__(self, capacity=12):
-        ...
+        self.cookiejar = capacity
 
     def __str__(self):
-        ...
+        for 1 in capacity;
+            print("🍪")
 
     def deposit(self, n):
         ...
