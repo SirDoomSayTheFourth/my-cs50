@@ -22,5 +22,5 @@ class Jar:
         return self.cookies
 def main():
     jar = Jar()
-    print(str(jar.capacity))
+    print(str(jar.maxcookiejar))
 main()
