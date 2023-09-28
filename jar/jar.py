@@ -4,16 +4,23 @@ class Jar:
         self.cookies = 12
 
     def __str__(self):
-        for x in range(self.cookies - 2):
-             cookie +="🍪"
+        cookie = ""
+        for x in range(self.cookies):
+             cookie = cookie + "🍪"
         return cookie
 
 
     def deposit(self, n):
-        self.cookies = self.cookies + n
+        if (n + self/=cookies) <= maxcookiejar:
+            self.cookies = self.cookies + n
+        else:
+            return("not enough space in jar")
 
     def withdraw(self, n):
-        self.cookies = self.cookies - n
+        if (n + cookies) >= 0:
+           self.cookies = self.cookies - n
+        else:
+            return ("no more cookies :(")
 
     @property
     def capacity(self):
@@ -24,5 +31,6 @@ class Jar:
         return self.cookies
 def main():
     jar = Jar()
+    jar.deposit(2)
     print(str(jar))
 main()
