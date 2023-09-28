@@ -3,7 +3,7 @@ class Jar:
         self.cookiejar = capacity
 
     def __str__(self):
-        for 1 in capacity;
+        for x in range(capacity);
             print("🍪")
 
     def deposit(self, n):
