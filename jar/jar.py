@@ -7,10 +7,10 @@ class Jar:
             print("🍪")
 
     def deposit(self, n):
-        ...
+        self.cookies = self.cookies + n
 
     def withdraw(self, n):
-        ...
+        self.cookies = self.cookies - n
 
     @property
     def capacity(self):
