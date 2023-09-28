@@ -4,8 +4,8 @@ class Jar:
         self.cookies = 12
 
     def __str__(self):
-        for x in range(self.cookies):
-            print("🍪" end = "")
+        for x in range(self.cookies - 1):
+            print("🍪", end = "")
 
     def deposit(self, n):
         self.cookies = self.cookies + n
