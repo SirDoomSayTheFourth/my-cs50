@@ -1,9 +1,10 @@
 class Jar:
     def __init__(self, capacity=12):
         self.maxcookiejar = capacity
+        self.cookies = 0
 
     def __str__(self):
-        for x in range(capacity);
+        for x in range(self.cookies):
             print("🍪")
 
     def deposit(self, n):
@@ -14,12 +15,12 @@ class Jar:
 
     @property
     def capacity(self):
-        ...
+        return capacity
 
     @property
     def size(self):
-        ...
-def main();
+        return self.cookies
+def main():
     jar = Jar()
     print(str(jar.capacity))
 main()
