@@ -21,7 +21,6 @@ def main():
         for row in reader:
             teams.append(row) == row
 
-    teams.keys = int(teams.key)
     print(teams)
 
     counts = {}
