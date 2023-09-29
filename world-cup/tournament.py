@@ -18,7 +18,7 @@ def main():
     # TODO: Read teams into memory from file
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
-        print(dir(reader))
+        reader.getattribute("France")
 
     counts = {}
     # TODO: Simulate N tournaments and keep track of win counts
