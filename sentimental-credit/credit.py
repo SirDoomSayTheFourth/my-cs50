@@ -8,16 +8,14 @@ while numberinquestion < number:
             checksum1 = checksum1 + (b % 10) + (b // 10)
         else:
             checksum1 = checksum1 + b
-        print(checksum1)
         numberinquestion = numberinquestion * 100
 numberinquestion = pow(10, len(str(number)) - 1)
-while numberinquestion > 1:
+while numberinquestion > 0:
      b = number // (numberinquestion)
      if b > 9:
           b = b % 10
      checksum1 = checksum1 + b
      numberinquestion = numberinquestion // 100
-     print(checksum1)
 
 
 
