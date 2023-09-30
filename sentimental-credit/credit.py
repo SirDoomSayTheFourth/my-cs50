@@ -10,7 +10,7 @@ while numberinquestion < number * 10:
         else:
             checksum1 = checksum1 + b
         numberinquestion = numberinquestion * 100
-        
+
 numberinquestion = pow(10, len(str(number)) - 1)
 while numberinquestion > 0:
      b = number // (numberinquestion)
@@ -21,7 +21,7 @@ while numberinquestion > 0:
 
 numberinquestion = number / (pow(10, len(str(number)) - 2))
 numberinquestion = math.floor(numberinquestion)
-print (numberinquestion)if checksum1 % 10 != 0:
+if checksum1 % 10 != 0:
     print("INVALID")
 elif numberinquestion == 34 or numberinquestion == 37:
     print("AMEX")
