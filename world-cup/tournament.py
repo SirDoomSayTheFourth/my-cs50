@@ -25,6 +25,7 @@ def main():
     # TODO: Simulate N tournaments and keep track of win counts
     for i in N:
         winner = simulate_tournament(teams)
+        print(winner)
 
     # Print each team's chances of winning, according to simulation
     for team in sorted(counts, key=lambda team: counts[team], reverse=True):
@@ -57,9 +58,9 @@ def simulate_tournament(teams):
     """Simulate a tournament. Return name of winning team."""
     # TODO
     winners = simulate_round(teams)
-    if len(winners) > 1:
-        
-
+    while (len(winners) > 1):
+        winners = simulate_round(winners)
+    return winners
 
 if __name__ == "__main__":
     main()
