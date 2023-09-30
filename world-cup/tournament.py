@@ -27,7 +27,9 @@ def main():
         winner = simulate_tournament(teams)
         winner = (winner[0]['team'])
         if counts.get[winner]:
-           
+           count[winner] = count[winner] + 1
+        else:
+            counts.update({winner: 1})
 
     # Print each team's chances of winning, according to simulation
     for team in sorted(counts, key=lambda team: counts[team], reverse=True):
