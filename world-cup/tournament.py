@@ -23,7 +23,7 @@ def main():
             teams.append(row)
     counts = {}
     # TODO: Simulate N tournaments and keep track of win counts
-    for i in N:
+    for i in range(1):
         winner = simulate_tournament(teams)
         print(winner)
 
