@@ -13,7 +13,7 @@ while numberinquestion < number * 10:
         print("b is", b)
         print(checksum1)
 
-numberinquestion = pow(10, len(str(number)))
+numberinquestion = pow(10, len(str(number)) + 1)
 while numberinquestion > 0:
      b = number // (numberinquestion)
      if b > 9:
