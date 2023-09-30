@@ -10,11 +10,11 @@ while numberinquestion < number * 10:
         else:
             checksum1 = checksum1 + b
         numberinquestion = numberinquestion * 100
-       
 
-numberinquestion = pow(10, len(str(number))-2)
+tempnumber = number
+numberinquestion = pow(10, len(str(tempnumber))-2)
 for i in range(8):
-     b = number // (numberinquestion)
+     b = tempnumber // (numberinquestion)
      if b > 9:
           b = b % 10
      checksum1 = checksum1 + b
