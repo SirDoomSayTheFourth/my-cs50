@@ -21,11 +21,7 @@ def main():
         for row in reader:
             row["rating"] = int(row["rating"])
             teams.append(row)
-        for dict in teams:
-            for key, value in dict:
-                if value.isdecimal:
-                    print(value)
-                    print(key)
+        print[teams[1]]
 
 
     counts = {}
