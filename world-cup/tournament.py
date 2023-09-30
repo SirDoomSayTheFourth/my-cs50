@@ -14,15 +14,14 @@ def main():
     if len(sys.argv) != 2:
         sys.exit("Usage: python tournament.py FILENAME")
 
-    teams = []
-    i = 1
+    teams = {}
     # TODO: Read teams into memory from file
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         for row in reader:
-            teams.append(row) == row
-            print(teams[::i])
-            i = i + 3
+            teams.update(row)
+            print(teams)
+
 
     counts = {}
     # TODO: Simulate N tournaments and keep track of win counts
