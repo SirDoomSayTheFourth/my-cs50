@@ -23,7 +23,7 @@ def main():
             teams.append(row)
         for dict in teams:
             for key in dict:
-                if int(key) == int(key):
+                if key.isdecimal:
                     print(key)
 
 
