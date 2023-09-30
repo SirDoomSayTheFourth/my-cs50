@@ -26,7 +26,7 @@ def main():
     for i in range(1):
         winner = simulate_tournament(teams)
         winner = (winner[0]['team'])
-        if counts.get[winner]:
+        if counts.get[winner] == winner:
            count[winner] = count[winner] + 1
         else:
             counts.update({winner: 1})
