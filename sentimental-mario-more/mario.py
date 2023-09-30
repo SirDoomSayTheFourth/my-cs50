@@ -1,4 +1,7 @@
-height = int(input("enter height "))
+try:
+    height = int(input("enter height "))
+except ValueError:
+    print("invalid height")
 hashs = 1
 for i in range(height):
     for b in range(height - hashs):
