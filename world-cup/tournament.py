@@ -22,9 +22,9 @@ def main():
             row["rating"] = int(row["rating"])
             teams.append(row)
         for dict in teams:
-            for key in dict:
-                if key.isdecimal:
-                    print(key)
+            for value in dict:
+                if value.isdecimal:
+                    print(value["rating"])
 
 
     counts = {}
