@@ -1,6 +1,10 @@
-height = int(input("enter height "))
-while height != int or height < 9:
-    height = int (input("invalud, height must be lower than 9 and an int"))
+while True:
+    try:
+       height = int(input("enter height "))
+       break
+    except ValueError:
+        print("invalid try again")
+        continue
 hashs = 1
 for i in range(height):
     for b in range(height - hashs):
