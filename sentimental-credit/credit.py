@@ -18,13 +18,13 @@ while numberinquestion > 0:
      numberinquestion = numberinquestion // 100
 numberinquestion = number / pow(10, len(str(number)) - 2)
 if checksum1 % 10 != 0:
-    print("invalid")
+    print("INVALID")
 elif numberinquestion == 34 or 37:
-    print("amex")
+    print("AMEX")
 elif numberinquestion > 49 and numberinquestion < 56:
-    print("mastercard")
+    print("MASTERCARD")
 else:
-    print("visa")
+    print("VISA")
 
 
 
