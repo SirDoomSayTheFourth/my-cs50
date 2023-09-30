@@ -9,6 +9,7 @@ while numberinquestion < number:
         else:
             checksum1 = checksum1 + b
 
+
         print(checksum1)
         numberinquestion = numberinquestion * 100
 
