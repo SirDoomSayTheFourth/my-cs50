@@ -25,7 +25,6 @@ def main():
     # TODO: Simulate N tournaments and keep track of win counts
     for i in range(N):
         winner = simulate_tournament(teams)
-        winner = (winner[0]['team'])
         if counts.get(winner):
            counts[winner] = counts[winner] + 1
         else:
@@ -64,7 +63,7 @@ def simulate_tournament(teams):
     winners = teams
     while (len(winners) > 1):
         winners = simulate_round(winners)
-    return winners['team']
+    return winners[0]['team']
 
 if __name__ == "__main__":
     main()
