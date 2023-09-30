@@ -61,7 +61,7 @@ def simulate_round(teams):
 def simulate_tournament(teams):
     """Simulate a tournament. Return name of winning team."""
     # TODO
-    winners = simulate_round(teams)
+    winners = teams
     while (len(winners) > 1):
         winners = simulate_round(winners)
     return winners
