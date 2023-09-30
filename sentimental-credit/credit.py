@@ -19,7 +19,7 @@ while numberinquestion > 0:
      checksum1 = checksum1 + b
      numberinquestion = numberinquestion // 100
      print(checksum1)
-numberinquestion = number / floor(pow(10, len(str(number)) - 2))
+numberinquestion = number / math.floor(pow(10, len(str(number)) - 2))
 print (numberinquestion)
 if checksum1 % 10 != 0:
     print("INVALID")
