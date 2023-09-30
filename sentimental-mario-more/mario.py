@@ -2,7 +2,7 @@ while True:
     try:
        height = int(input("enter height "))
        break
-    except ValueError or:
+    except ValueError or height > 8 or height < 0:
         print("invalid try again")
         continue
 hashs = 1
