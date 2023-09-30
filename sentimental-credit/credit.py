@@ -18,11 +18,11 @@ while numberinquestion > 0:
      checksum1 = checksum1 + b
      numberinquestion = numberinquestion // 100
      print(checksum1)
-numberinquestion = number / round(pow(10, len(str(number)) - 2))
+numberinquestion = number / floor(pow(10, len(str(number)) - 2))
 print (numberinquestion)
 if checksum1 % 10 != 0:
     print("INVALID")
-elif numberinquestion == 34 or 37:
+elif numberinquestion == 34 or numberinquestion == 37:
     print("AMEX")
 elif numberinquestion > 49 and numberinquestion < 56:
     print("MASTERCARD")
