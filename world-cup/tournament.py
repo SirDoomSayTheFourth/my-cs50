@@ -21,9 +21,6 @@ def main():
         for row in reader:
             row["rating"] = int(row["rating"])
             teams.append(row)
-        print(teams[1]['rating'])
-
-
     counts = {}
     # TODO: Simulate N tournaments and keep track of win counts
 
