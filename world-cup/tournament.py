@@ -9,7 +9,6 @@ N = 10000
 
 
 def main():
-
     # Ensure correct usage
     if len(sys.argv) != 2:
         sys.exit("Usage: python tournament.py FILENAME")
@@ -26,7 +25,7 @@ def main():
     for i in range(N):
         winner = simulate_tournament(teams)
         if counts.get(winner):
-           counts[winner] = counts[winner] + 1
+            counts[winner] = counts[winner] + 1
         else:
             counts.update({winner: 1})
 
@@ -61,9 +60,10 @@ def simulate_tournament(teams):
     """Simulate a tournament. Return name of winning team."""
     # TODO
     winners = teams
-    while (len(winners) > 1):
+    while len(winners) > 1:
         winners = simulate_round(winners)
-    return winners[0]['team']
+    return winners[0]["team"]
+
 
 if __name__ == "__main__":
     main()
