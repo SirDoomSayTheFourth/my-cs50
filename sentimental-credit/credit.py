@@ -9,6 +9,7 @@ while numberinquestion < number * 10:
         else:
             checksum1 = checksum1 + b
         numberinquestion = numberinquestion * 100
+        print(checksum1)
 numberinquestion = pow(10, len(str(number)) - 1)
 while numberinquestion > 0:
      b = number // (numberinquestion)
@@ -16,7 +17,9 @@ while numberinquestion > 0:
           b = b % 10
      checksum1 = checksum1 + b
      numberinquestion = numberinquestion // 100
-numberinquestion = number / 100
+     print(checksum1)
+numberinquestion = number / power
+print (numberinquestion)
 if checksum1 % 10 != 0:
     print("INVALID")
 elif numberinquestion == 34 or 37:
