@@ -9,12 +9,14 @@ while numberinquestion < number:
         else:
             checksum1 = checksum1 + b
         numberinquestion = numberinquestion * 100
+        print(checksum1)
 numberinquestion = pow(10, len(str(number)) - 1)
 while numberinquestion > 0:
      b = number // (numberinquestion)
      if b > 9:
           b = b % 10
      checksum1 = checksum1 + b
+     print(checksum1)
      numberinquestion = numberinquestion // 100
 numberinquestion = number / pow(10, len(str(number)) - 2)
 if checksum1 % 10 != 0:
