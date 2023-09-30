@@ -15,11 +15,13 @@ def main():
         sys.exit("Usage: python tournament.py FILENAME")
 
     teams = []
+    i = 0
     # TODO: Read teams into memory from file
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         for row in reader:
             teams.append(row) == row
+            teams[0]
 
     print(teams)
 
