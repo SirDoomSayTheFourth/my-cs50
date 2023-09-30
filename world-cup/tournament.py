@@ -21,9 +21,8 @@ def main():
         reader = csv.DictReader(file)
         for row in reader:
             teams.append(row) == row
-            teams[i] = int(teams[i])
-
-    print(teams)
+            print(teams.key[i])
+            i = i + 1
 
     counts = {}
     # TODO: Simulate N tournaments and keep track of win counts
