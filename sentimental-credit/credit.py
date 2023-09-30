@@ -12,7 +12,10 @@ while numberinquestion < number:
         numberinquestion = numberinquestion * 100
 numberinquestion = pow(10, len(str(number)) - 1)
 while numberinquestion > 1:
-     checksum1 = checksum1 + number // (numberinquestion % 10)
+     b = number // (numberinquestion)
+     if b > 9:
+          b = b & 10
+     checksum1 = checksum1 + b
      numberinquestion = numberinquestion // 100
      print(checksum1)
 
