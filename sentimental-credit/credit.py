@@ -14,7 +14,8 @@ while numberinquestion < number * 10:
         print(checksum1)
 
 numberinquestion = pow(10, len(str(number)))
-while numberinquestion > 0:
+tempnumber = number
+while number > 0:
      b = number // (numberinquestion)
      if b > 9:
           b = b % 10
