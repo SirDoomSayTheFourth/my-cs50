@@ -21,9 +21,9 @@ print(numberinquestion)
 if checksum1 % 10 != 0:
     print("invalid")
 elif numberinquestion == 34 or 37:
-    print("mastercard")
-elif numberinquestion > 49 and numberinquestion < 56:
     print("amex")
+elif numberinquestion > 49 and numberinquestion < 56:
+    print("mastercard")
 else:
     print("visa")
 
