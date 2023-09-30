@@ -20,7 +20,9 @@ def main():
         reader = csv.DictReader(file)
         for row in reader:
             teams.update(row)
-            print(teams)
+        key = teams.keys
+        teams.keys = int(key)
+        print(teams)
 
 
     counts = {}
