@@ -8,6 +8,9 @@ while numberinquestion < number:
             checksum1 = checksum1 + (b % 10) + (b // 10)
         else:
             checksum1 = checksum1 + b
+numberinquestion = 10
+while numberinquestion < number:
+        
 
 
         print(checksum1)
