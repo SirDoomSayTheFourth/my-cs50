@@ -1,8 +1,9 @@
 while True:
     try:
        height = int(input("enter height "))
-       while height > 8 or height < 0
-            
+       while height > 8 or height < 0:
+            print("invalid, height must be greater than 0 and smaller than 9")
+            height = int(input("enter height "))
        break
     except ValueError:
         print("invalid try again")
