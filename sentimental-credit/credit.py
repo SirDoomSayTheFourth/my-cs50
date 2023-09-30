@@ -5,7 +5,7 @@ checksum1 = 0
 while numberinquestion < number:
         b = (number % numberinquestion // (numberinquestion// 10)) * 2
         if b > 9:
-            checksum1 = checksum1 + b[0] + b[1]
+            checksum1 = checksum1 + (b % 10) + (b // 10)
         else:
             checksum1 = checksum1 + b
 
