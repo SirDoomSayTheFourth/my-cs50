@@ -19,7 +19,8 @@ def main():
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         for row in reader:
-            teams.append({"Team": row[eam], "rating": int(row[rating])})
+            row["rating"] == int(row["rating"])
+            teams.append(row)
         print(teams)
 
 
