@@ -25,9 +25,9 @@ def main():
     # TODO: Simulate N tournaments and keep track of win counts
     for i in range(1):
         winner = simulate_tournament(teams)
-        print(winner)
-        if counts.get[winner[0]['team']]:
-            winner = winner
+        winner = (winner[0]['team'])
+        if counts.get[winner]:
+           
 
     # Print each team's chances of winning, according to simulation
     for team in sorted(counts, key=lambda team: counts[team], reverse=True):
