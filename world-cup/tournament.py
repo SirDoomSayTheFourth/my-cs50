@@ -21,7 +21,7 @@ def main():
         reader = csv.DictReader(file)
         for row in reader:
             teams.append(row) == row
-            teams[0]
+            teams[i] = int(teams[i])
 
     print(teams)
 
