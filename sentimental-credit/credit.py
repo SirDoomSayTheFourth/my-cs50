@@ -1,4 +1,5 @@
 # TODO
+import math
 number = int(input("enter your credit card number:"))
 numberinquestion = 100
 checksum1 = 0
