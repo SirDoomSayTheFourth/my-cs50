@@ -20,10 +20,12 @@ numberinquestion = number / pow(10, len(str(number)) - 2)
 print(numberinquestion)
 if checksum1 % 10 != 0:
     print("invalid")
-else if numberinquestion = 34 or 37
+else if: numberinquestion = 34 or 37
     print("mastercard")
-else if numberinquestion > 49 and numberinquestion < 56
+elif numberinquestion > 49 and numberinquestion < 56
     print("amex")
+else:
+    print("visa")
 
 
 
