@@ -20,8 +20,9 @@ def main():
         reader = csv.DictReader(file)
         for row in reader:
             teams.update(row)
-        key = teams.keys
-        teams.keys = int(key)
+        for dicts in teams:
+            for keys in dicts:
+                dicts[keys] = int(dicts[keys])
         print(teams)
 
 
