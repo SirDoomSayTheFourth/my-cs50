@@ -9,7 +9,10 @@ Times:
 
 Questions:
 
-Which predictions, if any, proved incorrect as you increased the number of simulations?: not many, most noteable one sweden,
+Which predictions, if any, proved incorrect as you increased the number of simulations?:
+not many, most noteable one is sweden and spain going down after 100, all the others are minor changes alongisde the occasional fluke.
 
 Suppose you're charged a fee for each second of compute time your program uses.
-After how many simulations would you call the predictions "good enough"?: TODO
+After how many simulations would you call the predictions "good enough"?:
+ranks seem to stablize at around 10k, atleast for the top predictions, as for the other lower chance predictions, they never seem to stablize atleast when going up to a million,
+so id probably settle with 10k and would just accept that there will be a bit of discrepency in the lower tiers no matter what.
