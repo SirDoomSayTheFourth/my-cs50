@@ -14,7 +14,5 @@ for i in range(height):
     print("  ", end = "")
     for c in range(hashs):
         print("#", end = "")
-    for b in range(height - hashs):
-        print(" ", end = "")
     print("")
     hashs = hashs + 1
