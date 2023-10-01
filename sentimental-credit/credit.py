@@ -11,22 +11,16 @@ while numberinquestion < number * 10:
         else:
             checksum1 = checksum1 + b
         numberinquestion = numberinquestion * 100
-        print(checksum1)
-        print("b", b)
-
 
 numberinquestion = 10
-for i in range(8):
+for i in range(length / 2):
      b = (number % numberinquestion // (numberinquestion// 10))
      if b > 9:
           b = b % 10
      checksum1 = checksum1 + b
      numberinquestion = numberinquestion * 100
-     print(checksum1)
-     print("b", b)
 
-numberinquestion = number / (pow(10, length - 2))
-numberinquestion = math.floor(numberinquestion)
+numberinquestion = math.floor(number / (pow(10, length - 2)))
 if checksum1 % 10 != 0 or length not in [13, 15, 16]:
     print("INVALID")
 elif numberinquestion == 34 or numberinquestion == 37:
