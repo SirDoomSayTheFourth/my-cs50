@@ -12,8 +12,8 @@ for let in text
         sentences = sentences + 1
     else:
         words = words + 1
-
 )
 
 
-def issent
+def issent:
+    
