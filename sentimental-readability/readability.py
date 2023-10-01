@@ -4,6 +4,8 @@ def issent(char):
         return True
     else:
         return False
+
+
 def main():
     text = input("Text: ")
     letters = 0
@@ -16,11 +18,15 @@ def main():
             sentences = sentences + 1
         elif char == " ":
             words = words + 1
-    index = round(0.0588 * (letters / words * 100) - 0.296 * (sentences / words * 100) - 15.8)
+    index = round(
+        0.0588 * (letters / words * 100) - 0.296 * (sentences / words * 100) - 15.8
+    )
     if index < 1:
         print("Before Grade 1")
     elif index > 16:
-        print("Above Grade 16")
+        print("Grade 16+")
     else:
-        print("Grade" ,index)
+        print("Grade", index)
+
+
 main()
