@@ -13,7 +13,7 @@ while numberinquestion < number * 10:
         numberinquestion = numberinquestion * 100
 
 numberinquestion = 10
-for i in range(length / 2):
+for i in range(length / 2.0):
      b = (number % numberinquestion // (numberinquestion// 10))
      if b > 9:
           b = b % 10
