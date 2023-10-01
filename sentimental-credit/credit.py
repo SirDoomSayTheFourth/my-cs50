@@ -3,6 +3,7 @@ import math
 number = int(input("enter your credit card number:"))
 numberinquestion = 100
 checksum1 = 0
+length = len(str(number))
 while numberinquestion < number * 10:
         b = (number % numberinquestion // (numberinquestion// 10)) * 2
         if b > 9:
@@ -24,9 +25,9 @@ for i in range(8):
      print(checksum1)
      print("b", b)
 
-numberinquestion = number / (pow(10, len(str(number)) - 2))
+numberinquestion = number / (pow(10, length - 2))
 numberinquestion = math.floor(numberinquestion)
-if checksum1 % 10 != 0:
+if checksum1 % 10 != 0 or length not in [13, 15, 16]:
     print("INVALID")
 elif numberinquestion == 34 or numberinquestion == 37:
     print("AMEX")
