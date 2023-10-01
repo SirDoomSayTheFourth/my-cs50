@@ -14,7 +14,7 @@ while numberinquestion < number * 10:
 
 numberinquestion = pow(10, len(str(tempnumber)))
 for i in range(8):
-     b = number // (numberinquestion)
+     b = number // (numberinquestion / 100)
      if b > 9:
           b = b % 10
      checksum1 = checksum1 + b
