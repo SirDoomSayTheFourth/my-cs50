@@ -12,7 +12,7 @@ while numberinquestion < number * 10:
         numberinquestion = numberinquestion * 100
 
 
-numberinquestion = pow(10, len(str(tempnumber)))
+numberinquestion = pow(10, len(str(number)))
 for i in range(8):
      b = number // (numberinquestion / 100)
      if b > 9:
