@@ -14,9 +14,9 @@ while numberinquestion < number * 10:
         print("b", b)
 
 
-
+numberinquestion = 10
 for i in range(8):
-     b = number // (numberinquestion / 100)
+     b = (number % numberinquestion // (numberinquestion// 10))
      if b > 9:
           b = b % 10
      checksum1 = checksum1 + b
