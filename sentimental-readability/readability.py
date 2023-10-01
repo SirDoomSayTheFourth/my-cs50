@@ -10,7 +10,7 @@ def main():
     sentences = 0
     words = 0
     for let in text:
-        char = string[let]
+        char = text[let]
         if char.isalpha():
             letters = letters + 1
         elif issent(char):
