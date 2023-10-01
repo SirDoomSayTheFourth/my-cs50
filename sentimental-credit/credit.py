@@ -14,7 +14,7 @@ while numberinquestion < number * 10:
         print("b", b)
 
 
-numberinquestion = pow(10, len(str(number)))
+
 for i in range(8):
      b = number // (numberinquestion / 100)
      if b > 9:
