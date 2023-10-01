@@ -11,17 +11,15 @@ while numberinquestion < number * 10:
             checksum1 = checksum1 + b
         numberinquestion = numberinquestion * 100
 
-tempnumber = number
+
 numberinquestion = pow(10, len(str(tempnumber))-2)
 for i in range(8):
-     b = tempnumber // (numberinquestion)
+     b = number // (numberinquestion)
      if b > 9:
           b = b % 10
      checksum1 = checksum1 + b
-     tempnumber = tempnumber % numberinquestion
-     numberinquestion = pow(10, len(str(tempnumber)) - 2)
-
-
+     numberinquestion = numberinquestion / 2
+     
 numberinquestion = number / (pow(10, len(str(number)) - 2))
 numberinquestion = math.floor(numberinquestion)
 if checksum1 % 10 != 0:
