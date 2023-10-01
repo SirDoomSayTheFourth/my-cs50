@@ -32,10 +32,10 @@ elif numberinquestion == 34 or numberinquestion == 37:
     print("AMEX")
 elif numberinquestion > 49 and numberinquestion < 56:
     print("MASTERCARD")
-elif numberinquestion / 10 == 4:
+elif math.floor(numberinquestion / 10) == 4:
     print("VISA")
 else:
-    print("invalid")
+    print("INVALID")
 
 
 
