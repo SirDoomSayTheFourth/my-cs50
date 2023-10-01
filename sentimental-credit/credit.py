@@ -23,7 +23,7 @@ for i in range(math.ceil(length / 2)):
 numberinquestion = math.floor(number / (pow(10, length - 2)))
 if checksum1 % 10 != 0 or length not in [13, 15, 16]:
     print("INVALID")
-elif numberinquestion == 34 or numberinquestion == 37:
+elif numberinquestion in [34, 37]:
     print("AMEX")
 elif numberinquestion > 49 and numberinquestion < 56:
     print("MASTERCARD")
