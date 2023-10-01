@@ -10,6 +10,8 @@ while numberinquestion < number * 10:
         else:
             checksum1 = checksum1 + b
         numberinquestion = numberinquestion * 100
+        print(checksum1)
+        print("b", b)
 
 
 numberinquestion = pow(10, len(str(number)))
@@ -19,6 +21,8 @@ for i in range(8):
           b = b % 10
      checksum1 = checksum1 + b
      numberinquestion = numberinquestion / 100
+     print(checksum1)
+     print("b", b)
 
 numberinquestion = number / (pow(10, len(str(number)) - 2))
 numberinquestion = math.floor(numberinquestion)
