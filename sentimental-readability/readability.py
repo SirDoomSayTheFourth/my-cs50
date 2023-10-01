@@ -12,10 +12,8 @@ def main():
     for char in text:
         if char.isalpha():
             letters = letters + 1
-            print("let")
         elif issent(char):
             sentences = sentences + 1
-            print("sent")
         else:
             words = words + 1
     index = round(0.0588 * (letters / words * 100) - 0.296 * (sentences / words * 100) - 15.8)
