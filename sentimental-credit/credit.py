@@ -20,7 +20,7 @@ for i in range(8):
      if b > 9:
           b = b % 10
      checksum1 = checksum1 + b
-     numberinquestion = numberinquestion / 100
+     numberinquestion = numberinquestion * 100
      print(checksum1)
      print("b", b)
 
