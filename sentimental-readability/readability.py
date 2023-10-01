@@ -14,7 +14,7 @@ def main():
             letters = letters + 1
         elif issent(char):
             sentences = sentences + 1
-        else:
+        elif char == " ":
             words = words + 1
     index = round(0.0588 * (letters / words * 100) - 0.296 * (sentences / words * 100) - 15.8)
     if index < 1:
