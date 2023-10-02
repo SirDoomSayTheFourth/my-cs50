@@ -12,7 +12,7 @@ def main():
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         for row in reader:
-            row = int(row)
+            row = int(row.exclude('name'))
             print(row)
 
 
