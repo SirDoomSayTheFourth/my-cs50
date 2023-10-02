@@ -13,9 +13,7 @@ def main():
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         for row in reader:
-            for k,v in row.items():
-                if k != "name":
-                    strs.append(k)
+            strs = get_strs(row)
             break
         for row in reader:
             for x in range(len(strs)):
@@ -69,5 +67,10 @@ def longest_match(sequence, subsequence):
     # After checking for runs at each character in seqeuence, return longest run found
     return longest_run
 
-
+def get_strs(row):
+    strs = []
+    for k,v in row.items():
+        if k != "name":
+            strs.append(k)
+    return strs
 main()
