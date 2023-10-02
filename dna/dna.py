@@ -9,6 +9,11 @@ def main():
         sys.exit("Usage: python dna.py DATABASE SEQUENCE")
 
     # TODO: Read database file into a variable
+    with open(sys.argv[1]) as file:
+        reader = csv.DictReader(file)
+        for row in reader:
+            row["rating"] = int(row["rating"])
+            teams.append(row
 
     # TODO: Read DNA sequence file into a variable
 
