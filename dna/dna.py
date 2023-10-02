@@ -12,10 +12,10 @@ def main():
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         for row in reader:
-            filtered_dict = {k:v for k,v in row.items() if k not in "name"}
-            filtered_dict = list(filtered_dict.keys())
-            for x in range(len(filtered_dict)):
-                row[filtered_dict[x]] = int(row[filtered_dict[x]])
+            strs = {k:v for k,v in row.items() if k not in "name"}
+            strs = list(strs.keys())
+            for x in range(len(strs)):
+                row[strs[x]] = int(row[strs[x]])
             print(row)
 
 
