@@ -12,9 +12,8 @@ def main():
     strs = []
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
-        for row in reader:
-            strs = get_strs(row)
-            break
+        firstrow = next(reader)
+        strs = get_strs(firstrow)
         for row in reader:
             for x in range(len(strs)):
                 row[strs[x]] = int(row[strs[x]])
