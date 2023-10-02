@@ -9,11 +9,12 @@ def main():
         sys.exit("Usage: python dna.py DATABASE SEQUENCE")
 
     # TODO: Read database file into a variable
+    strs = []
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         for row in reader:
-            strs = {k:v for k,v in row.items() if k not in "name"}
-            strs = list(strs.keys())
+            for k,v in row.items() if k not in "name":
+                strs.append(k)
             for x in range(len(strs)):
                 row[strs[x]] = int(row[strs[x]])
             print(row)
