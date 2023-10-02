@@ -22,8 +22,8 @@ def main():
 
 
     # TODO: Read DNA sequence file into a variable
-    with open(sys.argv[2]) as file:
-        reader = csv.reader(file)
+    with open(sys.argv[2]) as file2:
+        reader = csv.reader(file2)
         sequence = next(reader)
         print(sequence)
 
