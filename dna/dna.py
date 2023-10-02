@@ -19,10 +19,14 @@ def main():
             for x in range(len(strs)):
                 row[strs[x]] = int(row[strs[x]])
             names.append(row)
-        print(names)
 
 
     # TODO: Read DNA sequence file into a variable
+     with open(sys.argv[2]) as file:
+        reader = csv.reader(file)
+        for x,c,v,n in reader
+        print(x,c,v,n)
+
 
     # TODO: Find longest match of each STR in DNA sequence
 
