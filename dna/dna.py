@@ -25,7 +25,8 @@ def main():
     with open(sys.argv[2]) as file2:
         reader = csv.reader(file2)
         sequence = next(reader)
-        print(sequence)
+        sequence = sequence[0]
+        print(sequence[0])
 
     # TODO: Find longest match of each STR in DNA sequence
 
