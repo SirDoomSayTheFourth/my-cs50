@@ -12,10 +12,11 @@ def main():
     strs = []
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
-        for row in reader:
-            for k,v in row.items():
+        place = reader
+        for k,v in place.items():
                 if k != "name":
                     strs.append(k)
+        for row in reader:
             for x in range(len(strs)):
                 row[strs[x]] = int(row[strs[x]])
             print(row)
