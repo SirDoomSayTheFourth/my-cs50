@@ -12,8 +12,9 @@ def main():
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         for row in reader:
-            row = int(row.exclude('name'))
-            print(row)
+            filtered_dict = {k:v for k,v in row.items() if k not in "name"}
+            filtered_dict = int(filtered_dict)
+            print(filtered_dict)
 
 
     # TODO: Read DNA sequence file into a variable
