@@ -10,6 +10,7 @@ def main():
 
     # TODO: Read database file into a variable
     strs = []
+    names = []
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         firstrow = next(reader)
@@ -17,7 +18,8 @@ def main():
         for row in reader:
             for x in range(len(strs)):
                 row[strs[x]] = int(row[strs[x]])
-            print(strs)
+            names.append(row)
+        print(names)
 
 
     # TODO: Read DNA sequence file into a variable
