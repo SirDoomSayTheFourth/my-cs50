@@ -11,6 +11,7 @@ def main():
     # TODO: Read database file into a variable
     strs = []
     names = []
+    sequence = []
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         firstrow = next(reader)
@@ -25,8 +26,8 @@ def main():
     with open(sys.argv[2]) as file:
         reader = csv.reader(file)
         for x in reader:
-            print(x)
-
+            sequence.append(x)
+    print(sequence)
 
     # TODO: Find longest match of each STR in DNA sequence
 
