@@ -13,7 +13,7 @@ def main():
         reader = csv.DictReader(file)
         for row in reader:
             filtered_dict = {k:v for k,v in row.items() if k not in "name"}
-            filtered_dict.keys[0] = int(filtered_dict.keys[0])
+            filtered_dict = filtered_dict.keys()
             print(filtered_dict)
 
 
