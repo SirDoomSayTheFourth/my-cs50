@@ -28,7 +28,7 @@ def main():
         sequence = next(reader)
         sequence = sequence[0]
 
-
+    print(names)
     # TODO: Find longest match of each STR in DNA sequence
     for i in range(len(strs)):
         longest_matches.update(longest_match(sequence, strs[i]))
@@ -36,7 +36,7 @@ def main():
     for i in range(len(names)):
         if exempt(names[i], 'name') == longest_matches:
             print(names[i]['name'])
-            break
+            return
     print("No Match")
     return
 
