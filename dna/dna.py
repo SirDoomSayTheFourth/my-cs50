@@ -3,7 +3,6 @@ import sys
 
 
 def main():
-
     # TODO: Check for command-line usage
     if len(sys.argv) != 3:
         sys.exit("Usage: python dna.py DATABASE SEQUENCE")
@@ -20,7 +19,6 @@ def main():
                 row[strs[x]] = int(row[strs[x]])
             names.append(row)
 
-
     # TODO: Read DNA sequence file into a variable
     with open(sys.argv[2]) as file2:
         reader = csv.reader(file2)
@@ -33,8 +31,8 @@ def main():
         longest_matches.update(longest_match(sequence, strs[i]))
     # TODO: Check database for matching profiles
     for i in range(len(names)):
-        if exempt(names[i], 'name') == longest_matches:
-            print(names[i]['name'])
+        if exempt(names[i], "name") == longest_matches:
+            print(names[i]["name"])
             return
     print("No Match")
     return
@@ -50,7 +48,6 @@ def longest_match(sequence, subsequence):
 
     # Check each character in sequence for most consecutive runs of subsequence
     for i in range(sequence_length):
-
         # Initialize count of consecutive runs
         count = 0
 
@@ -58,7 +55,6 @@ def longest_match(sequence, subsequence):
         # If a match, move substring to next potential match in sequence
         # Continue moving substring and checking for matches until out of consecutive matches
         while True:
-
             # Adjust substring start and end
             start = i + count * subsequence_length
             end = start + subsequence_length
@@ -75,19 +71,24 @@ def longest_match(sequence, subsequence):
         longest_run = max(longest_run, count)
 
     # After checking for runs at each character in seqeuence, return longest run found
-    temp_dict = {subsequence:longest_run}
+    temp_dict = {subsequence: longest_run}
     return temp_dict
+
 
 def get_strs(row):
     strs = []
-    for k,v in row.items():
+    for k, v in row.items():
         if k != "name":
             strs.append(k)
     return strs
+
+
 def exempt(dict, exempted):
     temp_dict = {}
-    for k,v in dict.items():
+    for k, v in dict.items():
         if k != "name":
-            temp_dict.update({k:v})
+            temp_dict.update({k: v})
     return temp_dict
+
+
 main()
