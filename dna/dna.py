@@ -33,14 +33,9 @@ def main():
     for i in range(len(strs)):
         longest_matches.append(longest_match(sequence, strs[i]))
     print(longest_matches)
-    print(names)
+    print(names[0].pop('name'))
     # TODO: Check database for matching profiles
-    for i in range(len(names)):
-        if names[i] == longest_matches[i]:
-            print("yeah")
-        else:
-            
-
+    
     return
 
 
