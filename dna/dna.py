@@ -33,6 +33,7 @@ def main():
     for i in range(len(strs)):
         longest_matches.append(longest_match(sequence, strs[i]))
     print(longest_matches)
+    print(names)
     # TODO: Check database for matching profiles
     for i in range(len(names)):
         for b in range(len(strs)):
