@@ -11,7 +11,7 @@ def main():
     # TODO: Read database file into a variable
     strs = []
     names = []
-    longest_matches = []
+    longest_matches = {}
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         firstrow = next(reader)
@@ -32,8 +32,6 @@ def main():
     # TODO: Find longest match of each STR in DNA sequence
     for i in range(len(strs)):
         longest_matches.append(longest_match(sequence, strs[i]))
-    templist = list(for k,v in names.items():if k != "name":)
-    print(names[0])
     print(longest_matches)
     print(longest_matches in templist)
     # TODO: Check database for matching profiles
@@ -76,7 +74,8 @@ def longest_match(sequence, subsequence):
         longest_run = max(longest_run, count)
 
     # After checking for runs at each character in seqeuence, return longest run found
-    return longest_run
+    temp_dict = {subsequnce, longest_run}
+    return temp_dict
 
 def get_strs(row):
     strs = []
