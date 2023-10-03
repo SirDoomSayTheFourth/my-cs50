@@ -15,6 +15,7 @@ def main():
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         firstrow = next(reader)
+        print(firstrow)
         strs = get_strs(firstrow)
         for row in reader:
             for x in range(len(strs)):
@@ -28,7 +29,7 @@ def main():
         sequence = next(reader)
         sequence = sequence[0]
 
-    print(names)
+
     # TODO: Find longest match of each STR in DNA sequence
     for i in range(len(strs)):
         longest_matches.update(longest_match(sequence, strs[i]))
