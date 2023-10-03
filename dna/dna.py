@@ -11,7 +11,7 @@ def main():
     # TODO: Read database file into a variable
     strs = []
     names = []
-    longest_matches = {}
+    longest_matches = []
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         firstrow = next(reader)
@@ -33,7 +33,6 @@ def main():
     for i in range(len(strs)):
         longest_matches.append(longest_match(sequence, strs[i]))
     print(longest_matches)
-    print(longest_matches in templist)
     # TODO: Check database for matching profiles
 
     return
@@ -74,7 +73,7 @@ def longest_match(sequence, subsequence):
         longest_run = max(longest_run, count)
 
     # After checking for runs at each character in seqeuence, return longest run found
-    temp_dict = {subsequnce, longest_run}
+    temp_dict = {subsequence, longest_run}
     return temp_dict
 
 def get_strs(row):
