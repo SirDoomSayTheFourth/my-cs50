@@ -37,7 +37,7 @@ def main():
     # TODO: Check database for matching profiles
     for i in range(len(names)):
         for b in range(len(strs)):
-             print(names[i][strs[b]])
+
 
     return
 
