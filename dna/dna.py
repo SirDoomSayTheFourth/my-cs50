@@ -32,8 +32,8 @@ def main():
     # TODO: Find longest match of each STR in DNA sequence
     for i in range(len(strs)):
         longest_matches.append(longest_match(sequence, strs[i]))
-
-
+    templist = names[0]
+    print(longest_matches in templist)
     # TODO: Check database for matching profiles
 
     return
