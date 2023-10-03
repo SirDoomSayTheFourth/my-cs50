@@ -15,13 +15,12 @@ def main():
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         firstrow = next(reader)
-        print(firstrow)
         strs = get_strs(firstrow)
         for row in reader:
             for x in range(len(strs)):
                 row[strs[x]] = int(row[strs[x]])
             names.append(row)
-
+       
 
     # TODO: Read DNA sequence file into a variable
     with open(sys.argv[2]) as file2:
