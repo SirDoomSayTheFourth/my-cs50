@@ -33,12 +33,9 @@ def main():
     for i in range(len(strs)):
         longest_matches.append(longest_match(sequence, strs[i]))
     print(longest_matches)
-    print(names[0])
+    print(exempt(names[0], 'name'))
     # TODO: Check database for matching profiles
     for i in range(len(names)):
-        second = names[i]
-        first = longest_matches[i]
-        if first.keys() <= second.keys():
             print("yeah")
     return
 
@@ -87,4 +84,9 @@ def get_strs(row):
         if k != "name":
             strs.append(k)
     return strs
+def exempt(dict, exempted):
+    temp_dict = {}
+    for i in range(len(dict)):
+        temp_dict.update(dict[i])
+    return temp_dict
 main()
