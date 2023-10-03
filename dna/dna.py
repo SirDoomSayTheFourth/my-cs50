@@ -20,7 +20,6 @@ def main():
         for row in reader:
             for x in range(len(strs)):
                 row[strs[x]] = int(row[strs[x]])
-                print(row)
             names.append(row)
 
 
