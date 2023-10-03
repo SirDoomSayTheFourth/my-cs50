@@ -88,5 +88,5 @@ def exempt(dict, exempted):
     temp_dict = {}
     for k,v in dict.items():
         if k != "name":
-            temp_dict.update(k, v)
+            temp_dict.update(k:v)
 main()
