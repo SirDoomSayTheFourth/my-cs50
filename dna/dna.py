@@ -26,11 +26,12 @@ def main():
         reader = csv.reader(file2)
         sequence = next(reader)
         sequence = sequence[0]
-        
+
 
     # TODO: Find longest match of each STR in DNA sequence
     for i in range(len(strs)):
         strs[i] = longest_match(sequence, strs[i])
+    print(strs)
 
     # TODO: Check database for matching profiles
 
