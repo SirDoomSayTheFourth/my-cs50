@@ -36,7 +36,7 @@ def main():
     print(names)
     # TODO: Check database for matching profiles
     for i in range(len(names)):
-        if names[i] == longest_matches[i]:
+        if names[i] in longest_matches[i]:
             print("yeah")
     return
 
