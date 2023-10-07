@@ -1,1 +1,1 @@
-SELECT name FROM songs ORDER BY length(songs.name) DESC LIMIT 5;
+SELECT name FROM songs ORDER BY songs.duration_ms  DESC LIMIT 5;
