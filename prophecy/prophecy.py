@@ -1,6 +1,6 @@
 from cs50 import SQL
-db =SQL("sqlite:///students.csv")
+db =SQL("sqlite:///roster.db")
 
-rows = db.execute("SELECT * FROM students")
-row = row[0]
-print[row]
+rows = db.execute("SELECT * AS n FROM students")
+row = rows[0]
+print[row["n"]]
