@@ -1,3 +1,4 @@
 i think that if songs.db was the top 100 songs of a listener, their audio aura would resemble the characteristics of a purple aura with a touch of orange too, i got this answer by getting the avg of the danceability, valence, and energy, danceability was high
 which seems like  a trait of the purple aura that is "amped up" and "moving" as the spotify website would say, and the energy was above average which adds that touch of "high energy" orange that i mentioned, valence was average so it could indict anything about
-the audio aura, this method is flawed because its just based off of instinct, and nothing else, a better way would be to also use the tempo and perhaps make each value a spectrum
+the audio aura, this method is flawed because its just based off of instinct, and nothing else, a better way would be to also use the tempo and then looking at each value, and by attributing a higher or lower value to certain auras (ie higher energy and temp is orange
+ and )
