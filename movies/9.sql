@@ -1,1 +1,1 @@
-SELECT DISTINCT people.name FROM movies JOIN stars JOIN people ON movies.id = movie_id AND person_id = people.id WHERE movies.year = 2004
+SELECT DISTINCT people.name FROM movies JOIN stars JOIN people ON movies.id = movie_id AND person_id = people.id WHERE movies.year = 2004 ORDER BY birth;
