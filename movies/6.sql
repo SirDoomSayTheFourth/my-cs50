@@ -1,1 +1,1 @@
-SELECT avg(rating) FROM ratings JOIN movies ON id = movie_id;SLEC
+SELECT avg(rating) FROM ratings JOIN movies ON id = movie_id;
