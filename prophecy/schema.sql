@@ -10,4 +10,5 @@ CREATE TABLE houses (
 );
 CREATE TABLE assignment (
     student_id INTEGER,
-    house_id INTEGER,);
+    house_id INTEGER,
+);
