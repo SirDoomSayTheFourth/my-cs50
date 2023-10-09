@@ -1,1 +1,1 @@
-SELECT title,rating FROM ratings JOIN movies on id = movie_id WHERE year = 2010 ORDER BY rating,title DESC;
+SELECT title,rating FROM ratings JOIN movies on id = movie_id WHERE year = 2010 ORDER BY rating DESC,title ASC;
