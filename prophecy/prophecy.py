@@ -8,4 +8,4 @@ for row in rows:
 rows = roster.execute("SELECT DISTINCT house, head, house_id  FROM students")
 for row in rows:
     db.execute("INSERT INTO houses (house,head, house_id) VALUES(?,?,?)",row.get("house"), row.get("head"), row.get("house_id") )
-rows = db.execute("SELECT student_id, house_id FROM JOIN")
+rows = db.execute("SELECT student_id, house_id FROM JOIN houses.house ON students.house")
