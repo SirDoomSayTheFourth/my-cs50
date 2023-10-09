@@ -9,7 +9,8 @@ for row in rows:
 rows = roster.execute("SELECT DISTINCT house, head FROM students")
 for row in rows:
     db.execute("INSERT INTO houses (house,head, house_id) VALUES(?,?,?)",row.get("house"), row.get("head"), i)
-    i +
+    i += 1
 rows = db.execute("SELECT students.id, house_id FROM houses JOIN students ON houses.house = students.house")
+print(row)
 for row in rows:
     db.execute("INSERT INTO assignment (student_id, house_id) VALUES(?,?)",row.get("id"), row.get("house_id"))
