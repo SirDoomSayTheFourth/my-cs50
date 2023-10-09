@@ -3,6 +3,7 @@ db = SQL("sqlite:///new.db")
 roster = SQL("sqlite:///roster.db")
 
 rows = roster.execute("SELECT id,student_name,house FROM students")
+i = 1
 for row in rows:
     db.execute("INSERT INTO students (id,student_name,house) VALUES(?,?,?)",row.get("id"), row.get("student_name"), row.get("house") )
 rows = roster.execute("SELECT DISTINCT house, head FROM students")
