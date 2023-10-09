@@ -1,0 +1,1 @@
+SELECT people.name FROM movies JOIN stars JOIN people ON movies.id = movie_id AND person_id = people.id WHERE movies.title = "Toy Story";
