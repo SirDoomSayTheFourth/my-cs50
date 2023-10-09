@@ -4,7 +4,8 @@ roster = SQL("sqlite:///roster.db")
 
 rows = roster.execute("SELECT id,student_name,house FROM students")
 for row in rows:
-    db.execute("INSERT INTO students (id,student_name) VALUES(?,?,?)",row.get("id"), row.get("student_name")rows.get("house") )
+    db.execute("INSERT INTO students (id,student_name) VALUES(?,?,?)",row.get("id"), row.get("student_name")row.get("house") )
 rows = roster.execute("SELECT DISTINCT house, head, house_id  FROM students")
 for row in rows:
-    db.execute("INSERT INTO houses (house,head, house_id) VALUES(?,?,?)",row.get("house"), row.get("head"), rows.get("house_id") )
+    db.execute("INSERT INTO houses (house,head, house_id) VALUES(?,?,?)",row.get("house"), row.get("head"), row.get("house_id") )
+rows = db.execute("SELECT DISTINCT house, head, house_id  FROM students")
