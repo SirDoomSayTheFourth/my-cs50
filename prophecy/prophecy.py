@@ -8,5 +8,6 @@ for row in rows:
     db.execute("INSERT INTO students (id,student_name,house) VALUES(?,?,?)",row.get("id"), row.get("student_name"), row.get("house") )
 rows = roster.execute("SELECT DISTINCT house, head FROM students")
 for row in rows:
-    db.execute("INSERT INTO houses (house,head, house_id) VALUES(?,?,?)",row.get("house"), row.get("head"), row.get("house_id") )
-rows = db.execute("SELECT student_id, house_id FROM houses JOIN students ON houses.house = students.house")
+    db.execute("INSERT INTO houses (house,head, house_id) VALUES(?,?,?)",row.get("house"), row.get("head"), i)
+    i += i
+rows = db.execute("SELECT students.id, house_id FROM houses JOIN students ON houses.house = students.house")
