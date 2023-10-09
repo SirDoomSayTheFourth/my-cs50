@@ -3,6 +3,5 @@ db = SQL("sqlite:///new.db")
 roster = SQL("sqlite:///roster.db")
 
 rows = roster.execute("SELECT id,student_name FROM students")
-rows = db.execute("SELECT id,student_name FROM students")
-for row in rows:
-    print(row)
+row = rows
+rows1 = db.execute("INSERT ?,? IN students", row['id'], row['student_name'])
