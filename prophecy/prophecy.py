@@ -4,4 +4,4 @@ roster = SQL("sqlite:///roster.db")
 
 rows = roster.execute("SELECT id,student_name FROM students")
 row = rows
-rows1 = db.execute("INSERT ?,? IN students", row['id'], row['student_name'])
+rows1 = db.execute("INSERT ?,? IN students")
