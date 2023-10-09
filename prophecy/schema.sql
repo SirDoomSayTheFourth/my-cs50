@@ -1,6 +1,7 @@
 CREATE TABLE students (
     id INTEGER,
     student_name TEXT
+    house TEXT
 );
 CREATE TABLE houses (
     id INTEGER,
