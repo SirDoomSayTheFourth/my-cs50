@@ -1,0 +1,1 @@
+SELECT DISTINCT people.name FROM movies JOIN ratings JOIN directors JOIN people ON movies.id = directors.movie_id AND people.id = directors.person_id AND movies.id = ratings.movie_id WHERE rating > 9.0;
