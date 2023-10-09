@@ -11,3 +11,5 @@ for row in rows:
     db.execute("INSERT INTO houses (house,head, house_id) VALUES(?,?,?)",row.get("house"), row.get("head"), i)
     i += i
 rows = db.execute("SELECT students.id, house_id FROM houses JOIN students ON houses.house = students.house")
+for row in rows:
+    db.execute("INSERT INTO ass (house,head, house_id) VALUES(?,?,?)",row.get("house"), row.get("head"), i)
