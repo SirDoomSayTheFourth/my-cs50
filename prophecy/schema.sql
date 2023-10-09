@@ -4,10 +4,10 @@ CREATE TABLE students (
     house TEXT,
 );
 CREATE TABLE houses (
+    house_id INTEGER,
     house TEXT,
     head TEXT
 );
-CREATE TABLE heads (
-    house TEXT,
-    head TEXT
+CREATE TABLE assignment (
+    
 );
