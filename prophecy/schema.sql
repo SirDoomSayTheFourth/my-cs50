@@ -9,5 +9,5 @@ CREATE TABLE houses (
     head TEXT
 );
 CREATE TABLE assignment (
-    
-);
+    student_id INTEGER,
+    house_id INTEGER,);
