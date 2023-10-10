@@ -25,3 +25,5 @@ SELECT * FROM bank_accounts WHERE account_number IN (SELECT account_number FROM 
 .schema phone_calls
 --huh
 SELECT * FROM phone_calls WHERE month = 7 AND day = 28;
+--schema of people
+.schema people
