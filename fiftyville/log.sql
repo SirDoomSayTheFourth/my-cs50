@@ -24,12 +24,12 @@ SELECT person_id FROM bank_accounts WHERE account_number IN (SELECT account_numb
 --phone calls
 .schema phone_calls
 --interseting
-SELECT * FROM phone_calls WHERE month = 7 AND day = 28;
+SELECT * FROM phone_calls WHERE month = 7 AND day = 28 AND duration < 60;
 --schema of people
 .schema people
 -- narrowed down to 3 people
 SELECT name FROM people WHERE id IN (SELECT person_id FROM bank_accounts WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 28 AND atm_location = "Leggett Street" AND transaction_type = "withdraw")) AND people.license_plate IN
-(SELECT license_plate FROM bakery_security_logs WHERE month = 7 AND day = 28 AND hour = 10 AND activity = "exit") AND people.phone_number IN (SELECT caller FROM phone_calls WHERE month = 7 AND day = 28);
+(SELECT license_plate FROM bakery_security_logs WHERE month = 7 AND day = 28 AND hour = 10 AND activity = "exit") AND people.phone_number IN (SELECT caller FROM phone_calls WHERE month = 7 AND day = 28 AND duration < 60);
 --schema flights
 .schema flights
 --schema passengers
