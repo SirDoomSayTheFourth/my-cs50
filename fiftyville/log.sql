@@ -3,3 +3,5 @@
 .tables
 --look at schema of reports
 .schema crime_scene_reports
+--check desc of the crime
+SELECT description FROM crime_scene_reports WHERE month = 7 AND day = 28 AND street = "Humphrey Street";
