@@ -9,3 +9,5 @@ SELECT description FROM crime_scene_reports WHERE month = 7 AND day = 28 AND str
 .schema interviews
 --check transcripts
 SELECT transcript FROM interviews WHERE month = 7 AND day = 28;
+--look at schema of bakery logs
+.schema bakery_security_logs
