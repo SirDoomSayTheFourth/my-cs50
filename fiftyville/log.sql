@@ -34,3 +34,6 @@ SELECT name FROM people WHERE id IN (SELECT person_id FROM bank_accounts WHERE a
 .schema flights
 --schema passengers
 .schema passengers
+--flights on next day from robbery
+SELECT id FROM flights WHERE month = 7 AND day = 29;
+
