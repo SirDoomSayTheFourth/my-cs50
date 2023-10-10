@@ -16,11 +16,11 @@ SELECT license_plate FROM bakery_security_logs WHERE month = 7 AND day = 28 AND 
 --we will check the atm transtions first
 .schema atm_transactions
 --doesnt seem too useful
-SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "withdraw";
+SELECT account_number FROM atm_transactions WHERE day = 28 AND atm_location = "Leggett Street" AND transaction_type = "withdraw";
 --lets check bank accounts
 .schema bank_accounts
 --link thoses account numbers to people
-SELECT person_id FROM bank_accounts WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "withdraw");
+SELECT person_id FROM bank_accounts WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 28 AND atm_location = "Leggett Street" AND transaction_type = "withdraw");
 --phone calls
 .schema phone_calls
 --huh
@@ -28,4 +28,4 @@ SELECT * FROM phone_calls WHERE month = 7 AND day = 28;
 --schema of people
 .schema people
 -- Know the people belonging to thoses bank accounts
-SELECT name FROM people WHERE id IN (SELECT person_id FROM bank_accounts WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "withdraw"))
+SELECT name FROM people WHERE id IN (SELECT person_id FROM bank_accounts WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 28 AND atm_location = "Leggett Street" AND transaction_type = "withdraw"))
