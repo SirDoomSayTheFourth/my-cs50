@@ -21,3 +21,5 @@ SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "L
 .schema bank_accounts
 --link thoses account numbers to people
 SELECT * FROM bank_accounts WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "withdraw");
+--phone calls
+.schema phone_calls
