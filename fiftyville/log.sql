@@ -43,5 +43,5 @@ SELECT name FROM people WHERE id IN (SELECT person_id FROM bank_accounts WHERE a
 (SELECT license_plate FROM bakery_security_logs WHERE month = 7 AND day = 28 AND hour = 10) AND people.phone_number IN (SELECT caller FROM phone_calls WHERE month = 7 AND day = 28) AND people.passport_number IN
 (SELECT passport_number FROM passengers WHERE flight_id IN (SELECT id FROM flights WHERE month = 7 AND day = 29));
 
-SELECT full_name,city FROM airports WHERE id IN (SELECT destination_airport_id FROM flights WHERE month = 7 AND day = 29);
+SELECT full_name,city FROM airports WHERE id IN (SELECT destination_airport_id FROM flights WHERE month = 7 AND day = 29) AND  ;
 
