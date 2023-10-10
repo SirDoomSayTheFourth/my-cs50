@@ -17,3 +17,5 @@ SELECT activity,license_plate,hour,minute FROM bakery_security_logs WHERE month 
 .schema atm_transactions
 --doesnt seem too useful
 SELECT account_number,transaction_type FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street";
+--bank accounts
+.schema bank_accounts
