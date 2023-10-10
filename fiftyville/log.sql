@@ -23,3 +23,5 @@ SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "L
 SELECT * FROM bank_accounts WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "withdraw");
 --phone calls
 .schema phone_calls
+--huh
+SELECT * FROM phone_calls WHERE month = 7 AND day = 28;
