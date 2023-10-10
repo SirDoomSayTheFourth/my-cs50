@@ -27,4 +27,4 @@ SELECT person_id FROM bank_accounts WHERE account_number IN (SELECT account_numb
 SELECT * FROM phone_calls WHERE month = 7 AND day = 28;
 --schema of people
 .schema people
-SELECT name FROM people WHERE id IN (SELECT person_id FROM bank_accounts WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "withdraw")) AND people.license_plate IN (SELECT license_plate FROM bakery_security_logs WHERE month = 7 AND day = 28 AND hour = 10 AND minute < 25 AND activity = "exit");
+SELECT name,license_plate FROM people WHERE id IN (SELECT person_id FROM bank_accounts WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "withdraw"));
