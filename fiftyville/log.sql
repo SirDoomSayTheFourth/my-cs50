@@ -11,3 +11,5 @@ SELECT description FROM crime_scene_reports WHERE month = 7 AND day = 28 AND str
 SELECT transcript FROM interviews WHERE month = 7 AND day = 28;
 --look at schema of bakery logs
 .schema bakery_security_logs
+--activites and license plates, along side their times. could this be useful?
+SELECT activity,license_plate,hour,minute FROM bakery_security_logs WHERE month = 7 AND day = 28 AND hour = 10 AND minute > 5 AND minute < 25;
