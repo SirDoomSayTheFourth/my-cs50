@@ -46,4 +46,3 @@ SELECT name FROM people WHERE id IN (SELECT person_id FROM bank_accounts WHERE a
 SELECT full_name,city FROM airports WHERE id IN (SELECT destination_airport_id FROM flights WHERE flights.id = 36);
 --get bruces number, look for call he made on that day, then get receiver number and get his name, its robin, gg fiftyville
 SELECT name FROM people WHERE phone_number IN (SELECT receiver FROM phone_calls WHERE month = 7 AND day = 28 AND duration < 60 AND caller IN (SELECT DISTINCT caller FROM phone_calls WHERE caller IN (SELECT phone_number FROM people WHERE name = "Bruce")));
-
