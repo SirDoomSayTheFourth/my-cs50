@@ -34,7 +34,7 @@ SELECT name FROM people WHERE id IN (SELECT person_id FROM bank_accounts WHERE a
 .schema flights
 --schema passengers
 .schema passengers
---flights on next day from robbery and their times
+--flights on next day from robbery and their times, flight_id  36 is the earliest
 SELECT id,hour,minute FROM flights WHERE month = 7 AND day = 29;
 --get passports of people on thoses flights
 SELECT passport_number FROM passengers WHERE flight_id IN (SELECT id FROM flights WHERE month = 7 AND day = 29);
@@ -42,4 +42,5 @@ SELECT passport_number FROM passengers WHERE flight_id IN (SELECT id FROM flight
 SELECT name FROM people WHERE id IN (SELECT person_id FROM bank_accounts WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 28 AND atm_location = "Leggett Street" AND transaction_type = "withdraw")) AND people.license_plate IN
 (SELECT license_plate FROM bakery_security_logs WHERE month = 7 AND day = 28 AND hour = 10 AND activity = "exit" AND minute > 4 AND minute < 26) AND people.phone_number IN (SELECT caller FROM phone_calls WHERE month = 7 AND day = 28 AND duration < 60) AND people.passport_number IN
 (SELECT passport_number FROM passengers WHERE flight_id = 36);
---
+--airport of flight 36
+SELECT 
