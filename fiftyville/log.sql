@@ -16,6 +16,6 @@ SELECT activity,license_plate,hour,minute FROM bakery_security_logs WHERE month 
 --we will check the atm transtions first
 .schema atm_transactions
 --doesnt seem too useful
-SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "ithdraw";
+SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "withdraw";
 --lets check bank accounts
 .schema bank_accounts
