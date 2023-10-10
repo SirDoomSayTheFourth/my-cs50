@@ -27,3 +27,4 @@ SELECT * FROM bank_accounts WHERE account_number IN (SELECT account_number FROM 
 SELECT * FROM phone_calls WHERE month = 7 AND day = 28;
 --schema of people
 .schema people
+SELECT name FROM people WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "withdraw");
