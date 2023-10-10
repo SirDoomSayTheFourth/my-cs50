@@ -44,4 +44,6 @@ SELECT name FROM people WHERE id IN (SELECT person_id FROM bank_accounts WHERE a
 (SELECT passport_number FROM passengers WHERE flight_id = 36);
 --airport of flight 36 and its city, he escaped to new york city
 SELECT full_name,city FROM airports WHERE id IN (SELECT destination_airport_id FROM flights WHERE flights.id = 36);
+--get bruces number
+SELECT DISTINCT caller FROM phone_calls WHERE caller IN (SELECT phone_number FROM people WHERE name = "Bruce");
 --
