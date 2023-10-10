@@ -13,3 +13,6 @@ SELECT transcript FROM interviews WHERE month = 7 AND day = 28;
 .schema bakery_security_logs
 --activites and license plates, along side their times. 8 Cars left during t0 am, could we narrow it down?
 SELECT activity,license_plate,hour,minute FROM bakery_security_logs WHERE month = 7 AND day = 28 AND hour = 10 AND minute > 5 AND minute < 25;
+--we will check the atm transtions first
+.schema atm_transactions
+--
