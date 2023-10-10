@@ -15,4 +15,5 @@ SELECT transcript FROM interviews WHERE month = 7 AND day = 28;
 SELECT activity,license_plate,hour,minute FROM bakery_security_logs WHERE month = 7 AND day = 28 AND hour = 10 AND minute > 5 AND minute < 25;
 --we will check the atm transtions first
 .schema atm_transactions
---
+--doesnt seem too useful
+SELECT account_number,transaction_type FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street";
