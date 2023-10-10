@@ -19,3 +19,5 @@ SELECT activity,license_plate,hour,minute FROM bakery_security_logs WHERE month 
 SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "withdraw";
 --lets check bank accounts
 .schema bank_accounts
+--link thoses account numbers to people
+SELECT * FROM bank_accounts WHERE account_number IN (SELECT account_number FROM atm_transactions WHERE day = 27 AND atm_location = "Leggett Street" AND transaction_type = "withdraw");
