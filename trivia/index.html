@@ -6,6 +6,28 @@
         <link href="styles.css" rel="stylesheet">
         <title>Trivia!</title>
     </head>
+    <script>
+        document.addEventListener('DOMContentLoaded', function(){
+            addEventListener('click', function(event){
+            let button = document.querySelector('h4');
+            let answer =  document.getElementById("crt")
+            if(event.target.id == "crt")
+            {
+                button.innerHTML = 'Right Answer';
+                answer.style.backgroundColor = 'green';
+
+            }
+            else if (event.target.id == "wrg")
+            {
+                button.innerHTML = 'Wrong Answer';
+                event.target.style.backgroundColor = 'red';
+                answer.style.backgroundColor = 'green';
+            }
+
+          })
+        })
+
+    </script>
     <body>
         <div class="header">
             <h1>Trivia!</h1>
@@ -38,24 +60,5 @@
             </div>
         </div>
     </body>
-    <script>
-        addEventListener('click', function(event){
-            let button = document.querySelector('h4');
-            let answer =  document.getElementById("crt")
-            if(event.target.id == "crt")
-            {
-                button.innerHTML = 'Right Answer';
-                answer.style.backgroundColor = 'green';
 
-            }
-            else if (event.target.id == "wrg")
-            {
-                button.innerHTML = 'Wrong Answer';
-                event.target.style.backgroundColor = 'red';
-                answer.style.backgroundColor = 'green';
-            }
-            
-    })
-        // TODO: Add code to check answers to questions
-    </script>
 </html>
