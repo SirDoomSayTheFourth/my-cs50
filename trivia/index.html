@@ -6,6 +6,10 @@
         <link href="styles.css" rel="stylesheet">
         <title>Trivia!</title>
         <script>
+            function greet()
+            {
+                aler('hello')
+            }
             // TODO: Add code to check answers to questions
         </script>
     </head>
@@ -20,7 +24,7 @@
                 <hr>
                 <div>
                     <h3>What is the approximate ratio of sheep to people in New Zealand?</h3>
-                    <div>
+                    <div onsubmit="greet(); return false">
                         <button type ="submit"> 6 People per 1 Sheep</button>
                         <button type ="submit"> 3 People per 1 Sheep</button>
                         <button type ="submit"> 1 People per 1 Sheep</button>
