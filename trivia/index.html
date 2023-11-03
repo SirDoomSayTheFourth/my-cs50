@@ -25,10 +25,14 @@
             }
 
           })
-          document.querySelector('input').addEventListener('submit', function()
+          document.querySelector('form').addEventListener('submit', function(event)
           {
             let check = document.getElementById('check').value;
-            Alert(check);
+            if (check == 'switzerland')
+            {
+                
+            }
+            event.preventDefault();
           })
         })
 
@@ -59,8 +63,10 @@
                 <!-- TODO: Add free response question here -->
                 <h3>What country has a law where you cant have own a single guinea pig because it would get too lonely</h3>
                     <div>
-                        <input autocomplete=""off" id = "check" autofocus type="text">
-                        <button type ="submit">Check Answer</button>
+                        <form>
+                            <input autocomplete="off" id = "check" autofocus type="text">
+                            <button type ="submit">Check Answer</button>
+                        </form>
                     </div>
             </div>
         </div>
