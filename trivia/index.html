@@ -30,12 +30,12 @@
             event.preventDefault();
             let check = document.getElementById('check').value;
             let form =  document.getElementById('check');
-            let button1 = document.querySelector('h5');
+            let button1 = document.querySelector('h4');
             alert(check)
             if (check == 'switzerland')
             {
                 button1.innerHTML = 'Right Answer';
-                form.style.backgroundcolor = "green";
+                form.style.backgroundColor = 'green';
             }
 
           })
@@ -67,7 +67,7 @@
                 <hr>
                 <!-- TODO: Add free response question here -->
                 <h3>What country has a law where you cant have own a single guinea pig because it would get too lonely</h3>
-                <h5></h5>
+                <h4></h4>
                     <div>
                         <form>
                             <input autocomplete="off" id = "check" autofocus type="text">
