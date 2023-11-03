@@ -31,12 +31,17 @@
             let check = document.getElementById('check').value;
             let form =  document.getElementById('check');
             let button1 = document.getElementById('2nd');
-            
+
             if (check == 'switzerland')
             {
-                button1.innerHTML = 'correct';
+                button1.innerHTML = 'Correct';
                 form.style.backgroundColor = 'green';
             }
+            else
+            (
+                button1.innerHTML = 'InCorrect';
+                form.style.backgroundColor = 'red';
+            )
 
           })
         })
