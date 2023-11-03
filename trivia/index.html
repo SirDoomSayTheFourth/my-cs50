@@ -27,16 +27,17 @@
                         </div>
                             <script>
                                 addEventListener('click', function(event){
-                                    let answer = document.querySelector('h4');
-                                    let button = event.target
+                                    let button = document.querySelector('h4');
+                                    let answer = getElementById("crt")
                                     if(event.target.id == "crt")
                                     {
-                                        answer.innerHTML = 'Right Answer';
-                                        
+                                        button.innerHTML = 'Right Answer';
+                                        anwswer.style.background-color = 'green';
+
                                     }
                                     else
                                     {
-                                        answer.innerHTML = 'Wrong Answer';
+                                        button.innerHTML = 'Wrong Answer';
                                     }
                             })
                                 // TODO: Add code to check answers to questions
