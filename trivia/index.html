@@ -22,13 +22,20 @@
                             <button type ="button" id="wrg"> 6 People per 1 Sheep</button>
                             <button type ="button"id="wrg"> 3 People per 1 Sheep</button>
                             <button type ="button"id="wrg"> 1 People per 1 Sheep</button>
-                            <button type ="button"id="wrg">> 1 People per 3 Sheep</button>
+                            <button type ="button"id="wrg"> 1 People per 3 Sheep</button>
                             <button type ="button"id="crt"> 1 People per 6 Sheep</button>
                         </div>
                             <script>
                                 addEventListener('click', function(event){
-                                    let answer = document.querySelector('input')
+                                    let answer = document.querySelector('h2');
                                     if(event.target.id = "wrg")
+                                    {
+                                        answer.innerHTML = 'Wrong Answer";
+                                    }
+                                    else
+                                    {
+                                        answer.innerHTML = 'Wrong Answer";
+                                    }
                             })
                                 // TODO: Add code to check answers to questions
                             </script>
