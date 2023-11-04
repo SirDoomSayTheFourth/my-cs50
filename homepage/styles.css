@@ -32,6 +32,8 @@ p{
     font-size: 2rem;
     text-align: center;
     font-family:arial;
+    background-color: black;
+   color: white;
 }
 a{
     font-size: 2rem;
