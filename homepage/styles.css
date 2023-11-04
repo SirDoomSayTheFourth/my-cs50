@@ -12,12 +12,6 @@ img{
     width: 500px;
     height: 300px;
 }
-div {
-    padding-top: 50px;
-    padding-right: 30px;
-    padding-bottom: 1rem;
-    padding-left: 80px;
-  }
 .left {
     position: absolute;
     left: 10%;
