@@ -17,6 +17,6 @@ img{
     left: 10%;
   }
   .right {
-    position: relative;
-    right: 90%;
+    position: absolute;
+    right: 10%;
   }
