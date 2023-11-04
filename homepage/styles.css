@@ -12,6 +12,10 @@ img{
     width: 500px;
     height: 300px;
 }
+.bigspace
+{
+    padding-bottom: 20rem;
+}
 .left {
     position: absolute;
     left: 10%;
