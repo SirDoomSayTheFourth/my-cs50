@@ -67,3 +67,11 @@ a{
 .caption {
     display: block;
 }
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+  flex-direction: row;
+}
