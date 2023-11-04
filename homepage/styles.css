@@ -1,10 +1,6 @@
 body {
     background-color: #2DCB3E;
-    color: #212529;
     font-size: 5rem;
-    font-weight: 400;
-    line-height: 1.5;
-    margin: 0;
     text-align: center;
     font-family:impact;
 }
@@ -12,9 +8,24 @@ img{
     width: 500px;
     height: 300px;
 }
-hr
-{
-    height: 10px;
+hr {
+    top: 10px;
+    border: none;
+    height: 12px;
+    background: black;
+    margin-bottom: 30px;
+    color: black;
+}
+video{
+    width: 700px;
+    height: 500px;
+
+}
+h1{
+    text-align: center;
+    font-family:georgian;
+    font-size:5rem;
+
 }
 .bigspace
 {
