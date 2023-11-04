@@ -8,3 +8,15 @@ body {
     text-align: center;
     font-family:impact;
 }
+img{
+    width = 100px
+    
+}
+.left {
+    position: absolute;
+    left: 15%;
+  }
+  .right {
+    position: absolute;
+    right: 16px;
+  }
