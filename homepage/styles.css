@@ -34,7 +34,7 @@ p{
     font-family:arial;
     background-color: black;
    color: white;
-   
+
 }
 a{
     font-size: 2rem;
@@ -58,7 +58,7 @@ a{
   }
   .center{
     position: absolute;
-    left:50%;
+    left:47%;
   }
 .smaller{
     width: 500px;
