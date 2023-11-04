@@ -12,6 +12,10 @@ img{
     width: 500px;
     height: 300px;
 }
+hr
+{
+    height: 10px;
+}
 .bigspace
 {
     padding-bottom: 20rem;
