@@ -75,3 +75,7 @@ a{
   justify-items: center;
   flex-direction: row;
 }
+.col.container {
+    display: flex;
+    flex-direction: column;
+}
