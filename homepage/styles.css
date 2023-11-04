@@ -5,8 +5,8 @@ body {
     font-family:impact;
 }
 img{
-    width: 500px;
-    height: 300px;
+    width: 700px;
+    height: 500px;
 }
 hr {
     top: 10px;
@@ -17,7 +17,7 @@ hr {
     color: black;
 }
 video{
-    width: 700px;
+    width: 600px;
     height: 500px;
 
 }
@@ -33,12 +33,12 @@ p{
     font-family:arial;
 }
 a{
-    font-size: 3rem;
+    font-size: 2rem;
     font-family:arial;
 }
 .bigspace
 {
-    padding-bottom: 20rem;
+    padding-bottom: 35rem;
 }
 .left {
     position: absolute;
@@ -50,5 +50,6 @@ a{
   }
   .center{
     position: absolute;
-    text-align: center;
+    left:47%;
+
   }
