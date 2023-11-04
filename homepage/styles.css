@@ -32,6 +32,11 @@ p{
     text-align: center;
     font-family:arial;
 }
+a{
+    font-size: 2rem;
+    text-align: center;
+    font-family:arial;
+}
 .bigspace
 {
     padding-bottom: 20rem;
