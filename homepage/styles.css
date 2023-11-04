@@ -9,14 +9,14 @@ body {
     font-family:impact;
 }
 img{
-    width = 100px
-    
+    width: 500px;
+    height: 300px;
 }
 .left {
     position: absolute;
-    left: 15%;
+    left: 10%;
   }
   .right {
-    position: absolute;
-    right: 16px;
+    position: relative;
+    right: 90%;
   }
