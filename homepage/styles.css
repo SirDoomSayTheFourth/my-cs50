@@ -41,6 +41,10 @@ a{
 {
     padding-bottom: 35rem;
 }
+.smallspace
+{
+    padding-bottom: 15rem;
+}
 .left {
     position: absolute;
     left: 10%;
