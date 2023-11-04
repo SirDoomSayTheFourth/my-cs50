@@ -52,5 +52,8 @@ a{
   .center{
     position: absolute;
     left:50%;
-
   }
+.smaller{
+    width: 500px;
+    height: 300px;
+}
