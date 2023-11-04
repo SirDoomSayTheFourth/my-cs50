@@ -33,8 +33,7 @@ p{
     font-family:arial;
 }
 a{
-    font-size: 2rem;
-    text-align: center;
+    font-size: 3rem;
     font-family:arial;
 }
 .bigspace
@@ -48,4 +47,8 @@ a{
   .right {
     position: absolute;
     right: 10%;
+  }
+  .center{
+    position: absolute;
+    text-align: center;
   }
