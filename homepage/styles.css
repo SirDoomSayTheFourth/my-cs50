@@ -61,3 +61,6 @@ a{
     width: 500px;
     height: 500px;
 }
+.caption {
+    display: block;
+}
