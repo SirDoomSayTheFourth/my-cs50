@@ -8,6 +8,7 @@ body {
 img{
     width: 700px;
     height: 500px;
+    float: center;
 }
 hr {
     top: 10px;
@@ -24,8 +25,9 @@ video{
 }
 h1{
     text-align: center;
-    font-family:georgian;
+    font-family:Helvetica;
     font-size:5rem;
+    color: black;
 
 }
 p{
@@ -63,6 +65,10 @@ a{
 .smaller{
     width: 500px;
     height: 500px;
+}
+.wider{
+    width: 900px;
+    height: 350px;
 }
 .caption {
     display: block;
