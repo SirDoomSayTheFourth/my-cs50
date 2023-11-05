@@ -50,7 +50,8 @@ h2{
     font-family:impact,;
    color: white;
    font-size:5rem;
-   outline: 5px dashed black;
+   border: 5px black solid;
+   outline: 5px solid black;
 
 
 }
