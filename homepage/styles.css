@@ -115,8 +115,9 @@ figure{
 }
 .column {
     float: left;
-    width: 30%;
-    
+    width: 40%;
+    margin-right: 15rem;
+
   }
   .row:after {
     content: "";
