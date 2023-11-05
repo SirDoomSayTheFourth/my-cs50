@@ -43,7 +43,10 @@ a{
     font-family:arial;
 }
 figcaption{
+    font-size: 2rem;
+    text-align: center;
     font-family:arial;
+   color: white;
 }
 h2{
     text-align: center;
