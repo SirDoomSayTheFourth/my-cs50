@@ -42,6 +42,9 @@ a{
     font-size: 2rem;
     font-family:arial;
 }
+figcaption{
+    font-family:arial;
+}
 .bigspace
 {
     padding-bottom: 35rem;
@@ -87,4 +90,5 @@ a{
 }
 .semibrown{
     background-color: #E9D784;
+    outline-style: solid;
 }
