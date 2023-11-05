@@ -92,7 +92,7 @@ figure{
 }
 .wider{
     width: 900px;
-    height: 350px;
+    height: 600px;
 }
 .caption {
     display: block;
@@ -115,8 +115,7 @@ figure{
 }
 .column {
     float: left;
-    width: 40%;
-    margin-right: 15rem;
+    width: 25%;
 
   }
   .row:after {
