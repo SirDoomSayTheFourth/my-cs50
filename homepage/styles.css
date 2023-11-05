@@ -85,9 +85,9 @@ a{
     display: flex;
     flex-direction: column;
 }
-.figcaption {
+figcaption {
     text-align: center;
-    font-family:verdana;
+    font-family:'Brush Script MT', cursive;
     font-size:5rem;
     color: white;
     background-color: black;
