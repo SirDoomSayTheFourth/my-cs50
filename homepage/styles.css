@@ -85,3 +85,6 @@ a{
     display: flex;
     flex-direction: column;
 }
+.semibrown{
+    background-color: #E9D784;
+}
