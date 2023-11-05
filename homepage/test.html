@@ -9,42 +9,7 @@
         <title>Test</title>
         <script>
             document.addEventListener('DOMContentLoaded', function(){
-                addEventListener('click', function(event){
-                let button = document.querySelector('h4');
-                let answer =  document.getElementById("crt")
-                if(event.target.id == "crt")
-                {
-                    button.innerHTML = 'Right Answer';
-                    answer.style.backgroundColor = 'green';
-
-                }
-                else if (event.target.id == "wrg")
-                {
-                    button.innerHTML = 'Wrong Answer';
-                    event.target.style.backgroundColor = 'red';
-                    answer.style.backgroundColor = 'green';
-                }
-
-              })
-              document.querySelector('form').addEventListener('submit', function(event)
-              {
-                event.preventDefault();
-                let check = document.getElementById('check').value.toLowerCase();;
-                let form =  document.getElementById('check');
-                let button1 = document.getElementById('2nd');
-
-                if (check == 'switzerland')
-                {
-                    button1.innerHTML = 'Correct';
-                    form.style.backgroundColor = 'green';
-                }
-                else
-                {
-                    button1.innerHTML = 'Incorrect';
-                    form.style.backgroundColor = 'red';
-                }
-
-              })
+                
             })
 
         </script>
