@@ -9,7 +9,24 @@
         <title>Test</title>
         <script>
             document.addEventListener('DOMContentLoaded', function(){
-                
+                document.querySelector('form').addEventListener('submit', function(event)
+          {
+            event.preventDefault();
+            let check = document.getElementById('check').value.toLowerCase();;
+
+            if (check == 'switzerland')
+            {
+                button1.innerHTML = 'Correct';
+                form.style.backgroundColor = 'green';
+            }
+            else
+            {
+                button1.innerHTML = 'Incorrect';
+                form.style.backgroundColor = 'red';
+            }
+
+          })
+
             })
 
         </script>
