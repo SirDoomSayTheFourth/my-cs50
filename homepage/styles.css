@@ -45,6 +45,15 @@ a{
 figcaption{
     font-family:arial;
 }
+h2{
+    font-size: 2rem;
+    text-align: center;
+    font-family:arial;
+   color: black;
+   font-size:5rem;
+
+
+}
 .bigspace
 {
     padding-bottom: 35rem;
