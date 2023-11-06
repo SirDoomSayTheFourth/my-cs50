@@ -9,6 +9,10 @@
         <title>Test</title>
         <script>
             document.addEventListener('DOMContentLoaded', function(){
+                let check = document.getElementById('check').value.toLowerCase();
+            let text = document.getElementById('caption');
+            const image = document.getElementById('image');
+
                 function choose(){
                     switch(questionnumber){
                         case 2:
@@ -23,9 +27,6 @@
                 document.querySelector('form').addEventListener('submit', function(event)
           {
             event.preventDefault();
-            let check = document.getElementById('check').value.toLowerCase();
-            let text = document.getElementById('caption');
-            const image = document.getElementById('image');
 
             switch(questionnumber){
                 case 1:
