@@ -9,12 +9,12 @@
         <title>Test</title>
         <script>
             document.addEventListener('DOMContentLoaded', function(){
-                questionnumber = 0;
-                document.querySelector('form').addEventListener('submit', function(event)
                 function sleep(delay) {
                 var start = new Date().getTime();
                 while (new Date().getTime() < start + delay);
                 }
+                questionnumber = 0;
+                document.querySelector('form').addEventListener('submit', function(event)
           {
             event.preventDefault();
             let check = document.getElementById('check').value.toLowerCase();
@@ -27,7 +27,7 @@
                 default:
                     if (check == "new mexico")
                     {
-                        sleep(1);
+                        sleep(1000);
                         alert("true")
                     }
                     else{
