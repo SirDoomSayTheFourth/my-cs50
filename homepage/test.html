@@ -12,6 +12,7 @@
 
             let text = document.getElementById('caption');
             let questionnumber = 0;
+            let correct = 0
             const image = document.getElementById('image');
 
                 function choose(){
@@ -19,9 +20,15 @@
                         case 2:
                         image.src = "/bbimages/7.webp";
                         text.innerHTML = "who is walter white's brother in law";
+                        break;
+                        case 3:
+                        image.src = "/bbimages/7.webp";
+                        text.innerHTML = "you got" + correct + "answers right";
+                        break;
                         default:
                         image.src = "/bbimages/4.png";
                         text.innerHTML = "what is the chemical formula for salt";
+                        break;
                   }
                 }
                 document.querySelector('form').addEventListener('submit', function(event)
@@ -35,12 +42,14 @@
                     {
                         image.src = "/bbimages/2.jpg";
                         text.innerHTML = "Correct";
+                        correct++;
 
                     }
                     else
                     {
                         image.src = "/bbimages/3.webp";
                         text.innerHTML = "Wrong";
+
                     }
                     break;
                 case 1:
@@ -48,6 +57,7 @@
                     {
                         image.src = "/bbimages/5.jpg";
                         text.innerHTML = "Correct";
+                        correct++
 
                     }
                     else
@@ -61,6 +71,7 @@
                     {
                         image.src = "/bbimages/8.jpg";
                         text.innerHTML = "Correct";
+                        correct++;
                     }
                     else
                     {
@@ -69,7 +80,7 @@
                     }
                     break;
             }
-            questionnumber = questionnumber + 1;
+            questionnumber++;
             window.setTimeout(choose, 3000);
           }
           )
