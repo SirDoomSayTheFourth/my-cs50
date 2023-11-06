@@ -29,7 +29,7 @@
             let check = document.getElementById('check').value.toLowerCase();
 
             switch(questionnumber){
-                default:
+                case 0:
                     if (check == "new mexico")
                     {
                         image.src = "/bbimages/2.jpg";
@@ -41,6 +41,7 @@
                         image.src = "/bbimages/3.webp";
                         text.innerHTML = "Wrong";
                     }
+                    break;
                 case 1:
                     if (check == "nacl")
                     {
@@ -54,6 +55,7 @@
                         image.src = "/bbimages/6.webp";
                         text.innerHTML = "Wrong";
                     }
+                    break;
                 case 2:
             }
             questionnumber = questionnumber + 1;
