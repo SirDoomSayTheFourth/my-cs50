@@ -62,12 +62,17 @@ h2{
 
 
 }
+td {
+    margin: 0 5%; /* Adjust the percentage margin as needed for space on the left and right */
+}
 
 figure{
     height:768px;
     display: inline-block;
-
-    margin: 1%;
+    vertical-align: top;
+    width: 100%; /* Ensure the figure takes 100% width of the td */
+ 
+    box-sizing: border-box;
     width:1024px;
 }
 .bigspace
