@@ -9,10 +9,16 @@
         <title>Test</title>
         <script>
             document.addEventListener('DOMContentLoaded', function(){
-                function sleep(delay) {
-                var start = new Date().getTime();
-                while (new Date().getTime() < start + delay);
+                function choose(){
+                    switch(questionnumber){
+                        case 2:
+                        case 3:
+                        default:
+                        text.innerHTML = "who let the dogs";
+                  }
                 }
+
+
                 questionnumber = 0;
                 document.querySelector('form').addEventListener('submit', function(event)
           {
@@ -26,6 +32,7 @@
                 case 2:
                 case 3:
                 default:
+                    questionnumber++;
                     if (check == "new mexico")
                     {
                         image.src = "/bbimages/2.jpg";
@@ -35,12 +42,9 @@
                     {
                         image.src = "/bbimages/3.webp";
                     }
-
-
-
-                    text.innerHTML = "who let the dogs";
             }
-            
+            window.setTimeout(choose, 4000);
+
 
           })
 
