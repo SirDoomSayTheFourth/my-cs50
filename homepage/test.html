@@ -19,6 +19,7 @@
             event.preventDefault();
             let check = document.getElementById('check').value.toLowerCase();
             let text = document.getElementById('caption');
+            let image = document.getElementById('id');
 
             switch(questionnumber){
                 case 1:
@@ -34,6 +35,8 @@
                     }
                     sleep(1000);
                     text.innerHTML = "who let the dogs";
+                    image.src = "/bb
+
             }
 
           })
@@ -48,7 +51,7 @@
             <div style="margin-left:30%;">
                 <figure>
 
-                    <img src="/bbimages/1.png" class = "smaller">
+                    <img src="/bbimages/1.png" class = "smaller" id ="image>
                         <figcaption id ="caption">in what state does walter white live in?</figcaption>
                         <form>
                             <input autocomplete="off" id = "check" autofocus type="text">
