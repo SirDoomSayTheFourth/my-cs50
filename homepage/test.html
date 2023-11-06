@@ -30,10 +30,9 @@
 
             switch(questionnumber){
                 case 1:
-                    alert();
-                questionnumber = questionnumber + 1;
                     if (check == "nacl")
                     {
+                        alert();
                         image.src = "/bbimages/5.jpg";
                         text.innerHTML = "Correct";
 
@@ -42,10 +41,10 @@
                     {
                         image.src = "/bbimages/6.webp";
                         text.innerHTML = "Wrong";
+                        alert(wrong);
                     }
                 case 2:
                 default:
-                    questionnumber = questionnumber + 1;
                     if (check == "new mexico")
                     {
                         image.src = "/bbimages/2.jpg";
@@ -58,6 +57,7 @@
                         text.innerHTML = "Wrong";
                     }
             }
+            questionnumber = questionnumber + 1;
             window.setTimeout(choose, 3000);
           }
           )
