@@ -17,7 +17,7 @@
                 function choose(){
                     switch(questionnumber){
                         case 2:
-                        image.src = "/bbimages/4.png";
+                        image.src = "/bbimages/7.webp";
                         text.innerHTML = "who is walter white's brother in law";
                         default:
                         image.src = "/bbimages/4.png";
@@ -57,6 +57,17 @@
                     }
                     break;
                 case 2:
+                if (check == "hank" || check == "hank schrader")
+                    {
+                        image.src = "/bbimages/8.jpg";
+                        text.innerHTML = "Correct";
+                    }
+                    else
+                    {
+                        image.src = "/bbimages/9.webp";
+                        text.innerHTML = "Wrong";
+                    }
+                    break;
             }
             questionnumber = questionnumber + 1;
             window.setTimeout(choose, 3000);
