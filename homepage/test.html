@@ -37,14 +37,16 @@
                     if (check == "new mexico")
                     {
                         image.src = "/bbimages/2.jpg";
-                        alert("true")
+                        text.innerHTML = "Correct";
+
                     }
                     else
                     {
                         image.src = "/bbimages/3.webp";
+                        text.innerHTML = "Wrong";
                     }
             }
-            window.setTimeout(choose, 4000);
+            window.setTimeout(choose, 2000);
 
 
           })
