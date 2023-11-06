@@ -18,7 +18,8 @@
                         case 2:
                         case 3:
                         default:
-                        text.innerHTML = "who let the dogs";
+                        image.src = "/bbimages/4.png";
+                        text.innerHTML = "what is the chemical formula for salt";
                   }
                 }
 
@@ -31,6 +32,18 @@
 
             switch(questionnumber){
                 case 1:
+                questionnumber++;
+                    if (check == "nacl")
+                    {
+                        image.src = "/bbimages/5.jpg";
+                        text.innerHTML = "Correct";
+
+                    }
+                    else
+                    {
+                        image.src = "/bbimages/6.webp";
+                        text.innerHTML = "Wrong";
+                    }
                 case 2:
                 default:
                     questionnumber++;
@@ -47,9 +60,8 @@
                     }
             }
             window.setTimeout(choose, 3000);
-
-
-          })
+          }
+          )
 
             })
 
