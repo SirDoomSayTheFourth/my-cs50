@@ -9,7 +9,7 @@
         <title>Test</title>
         <script>
             document.addEventListener('DOMContentLoaded', function(){
-                let check = document.getElementById('check').value.toLowerCase();
+
             let text = document.getElementById('caption');
             const image = document.getElementById('image');
 
@@ -27,6 +27,7 @@
                 document.querySelector('form').addEventListener('submit', function(event)
           {
             event.preventDefault();
+            let check = document.getElementById('check').value.toLowerCase();
 
             switch(questionnumber){
                 case 1:
@@ -46,7 +47,7 @@
                         text.innerHTML = "Wrong";
                     }
             }
-            window.setTimeout(choose, 2000);
+            window.setTimeout(choose, 3000);
 
 
           })
