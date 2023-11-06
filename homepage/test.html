@@ -13,14 +13,15 @@
                 document.querySelector('form').addEventListener('submit', function(event)
           {
             event.preventDefault();
-            let check = document.getElementById('check').value.toLowerCase();;
+            let check = document.getElementById('check').value.toLowerCase();
+            let text = document.getElementById('caption');
 
             switch(questionnumber){
                 case 1:
                 case 2:
                 case 3:
                 default:
-                    alert("bruh")
+                    alert("")
             }
 
           })
@@ -36,7 +37,7 @@
                 <figure style="margin-left: 40rem;">
 
                     <img src="/wwfamily/hank.webp" class = "smaller">
-                        <figcaption>in what state does walter white live in?</figcaption>
+                        <figcaption id ="caption">in what state does walter white live in?</figcaption>
                         <form>
                             <input autocomplete="off" id = "check" autofocus type="text">
                             <button type ="submit">Submit</button>
