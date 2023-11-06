@@ -11,6 +11,7 @@
             document.addEventListener('DOMContentLoaded', function(){
 
             let text = document.getElementById('caption');
+            let questionnumber = 0;
             const image = document.getElementById('image');
 
                 function choose(){
@@ -22,9 +23,6 @@
                         text.innerHTML = "what is the chemical formula for salt";
                   }
                 }
-
-
-                questionnumber = 0;
                 document.querySelector('form').addEventListener('submit', function(event)
           {
             event.preventDefault();
@@ -32,7 +30,7 @@
 
             switch(questionnumber){
                 case 1:
-                questionnumber++;
+                questionnumber = questionnumber + 1;
                     if (check == "nacl")
                     {
                         image.src = "/bbimages/5.jpg";
@@ -46,7 +44,7 @@
                     }
                 case 2:
                 default:
-                    questionnumber++;
+                    questionnumber = questionnumber + 1;
                     if (check == "new mexico")
                     {
                         image.src = "/bbimages/2.jpg";
