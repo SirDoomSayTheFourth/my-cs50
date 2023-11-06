@@ -66,8 +66,8 @@ h2{
 figure{
     height:768px;
     display: inline-block;
-    vertical-align: top; /* This ensures that the figures align at the top */
-    margin: 10px; /* Add margin for spacing */
+
+    margin: 25rem;
     width:1024px;
 }
 .bigspace
