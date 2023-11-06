@@ -52,18 +52,20 @@ figcaption{
 }
 h2{
     text-align: center;
-    font-family:impact,;
+   color: black;
    color: white;
    font-size:6rem;
    border: 5px black solid;
    outline: 5px solid black;
    -webkit-text-stroke-width: 2px;
    -webkit-text-stroke-color: black;
+   font-family:arial;
 
 
 }
 td {
-    margin: 0 5%; /* Adjust the percentage margin as needed for space on the left and right */
+    width: 50%;
+    box-sizing: border-box;
 }
 
 figure{
@@ -71,7 +73,8 @@ figure{
     display: inline-block;
     vertical-align: top;
     width: 100%; /* Ensure the figure takes 100% width of the td */
- 
+    margin:10rem;
+
     box-sizing: border-box;
     width:1024px;
 }
