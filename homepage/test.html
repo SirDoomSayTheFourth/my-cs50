@@ -29,21 +29,6 @@
             let check = document.getElementById('check').value.toLowerCase();
 
             switch(questionnumber){
-                case 1:
-                    if (check == "nacl")
-                    {
-                        alert();
-                        image.src = "/bbimages/5.jpg";
-                        text.innerHTML = "Correct";
-
-                    }
-                    else
-                    {
-                        image.src = "/bbimages/6.webp";
-                        text.innerHTML = "Wrong";
-                        alert(wrong);
-                    }
-                case 2:
                 default:
                     if (check == "new mexico")
                     {
@@ -56,6 +41,20 @@
                         image.src = "/bbimages/3.webp";
                         text.innerHTML = "Wrong";
                     }
+                case 1:
+                    if (check == "nacl")
+                    {
+                        alert("die");
+                        image.src = "/bbimages/5.jpg";
+                        text.innerHTML = "Correct";
+
+                    }
+                    else
+                    {
+                        image.src = "/bbimages/6.webp";
+                        text.innerHTML = "Wrong";
+                    }
+                case 2:
             }
             questionnumber = questionnumber + 1;
             window.setTimeout(choose, 3000);
