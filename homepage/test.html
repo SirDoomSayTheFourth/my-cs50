@@ -11,6 +11,10 @@
             document.addEventListener('DOMContentLoaded', function(){
                 questionnumber = 0;
                 document.querySelector('form').addEventListener('submit', function(event)
+                function sleep(delay) {
+                var start = new Date().getTime();
+                while (new Date().getTime() < start + delay);
+                }
           {
             event.preventDefault();
             let check = document.getElementById('check').value.toLowerCase();
