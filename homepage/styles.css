@@ -75,6 +75,7 @@ figure{
     width: 100%; /* Ensure the figure takes 100% width of the td */
     margin:10rem;
 
+
     box-sizing: border-box;
     width:1024px;
 }
