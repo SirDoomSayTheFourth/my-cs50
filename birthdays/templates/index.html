@@ -15,9 +15,9 @@
 
                 <h2>Add a Birthday</h2>
                 <form action ="/" method="post">
-                    <input autocomplete="off" id = "check" name="name" placeholder = "Name" autofocus type="text">
-                    <input autocomplete="off" id = "check" name="month"placeholder = "Month" autofocus type="text">
-                    <input autocomplete="off" id = "check" name="day" placeholder = "Day" autofocus type="text">
+                    <input autocomplete="off" required id = "check" name="name" placeholder = "Name" autofocus type="text">
+                    <input autocomplete="off" required id = "check" name="month"placeholder = "Month" autofocus type="text">
+                    <input autocomplete="off" required id = "check" name="day" placeholder = "Day" autofocus type="text">
                     <button type ="submit">Add Birthday</button>
                 </form>
                 <!-- TODO: Create a form for users to submit a name, a month, and a day -->
@@ -38,7 +38,7 @@
                         {% for birthday in birthdays %}
                         <tr>
                             <td>{{birthday.name}}</td>
-                            <td>{{birthday.month}}</td>
+                            <td>{{birthday.month}}/{{birthday.day}}</td>
                         </tr>
                         {% endfor %}
                         <!-- TODO: Loop through the database entries to display them in this table -->
