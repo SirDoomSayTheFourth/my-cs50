@@ -108,8 +108,32 @@ def quote():
 
 @app.route("/register", methods=["GET", "POST"])
 def register():
+    """
+    NOTE TO SELF
+    this sucks fix it
+    """
     """Register user"""
-    return apology("TODO")
+    if request.method == "GET":
+        return render_template("register.html")
+    else:
+        name = request.form.get("username")
+        if not request.form.get("username"):
+            return apology("must provide username", 403)
+
+        # Ensure password was submitted
+        elif not request.form.get("password"):
+            return apology("must provide password", 403)
+        if request.form.get("password") != request.form.get("confirm"):
+            return apology("Passwords Dont Match", 405)
+        database = list(db.execute("SELECT username FROM users"))
+        if name in database:
+            return redirect("/login")
+        print(database)
+        db.execute("INSERT INTO users(username, hash) VALUES(?,?)", request.form.get("username"),
+         generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
+        rows = db.execute("SELECT * FROM users WHERE username = ?", request.form.get("username"))
+        session["user_id"] = rows[0]["id"]
+        return redirect("/")
 
 
 @app.route("/sell", methods=["GET", "POST"])
