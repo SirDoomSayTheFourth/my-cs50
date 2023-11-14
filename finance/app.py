@@ -46,18 +46,18 @@ def buy():
     if request.method == "GET":
         return render_template("buy.html")
     else:
-        if request.form.get("shares") < 1:
+        if float(request.form.get("shares")) < 1:
             return apology("INVALID SHARE VALUE")
         info = lookup(request.form.get("symbol"))
         balance = db.execute("SELECT cash FROM users WHERE id = ?",session["user_id"])
+        stocksprice = float(request.form.get("shares"))*float(info.get("price"))
         if info is None:
             return apology("INVALID SYMBOL")
-        if request.form.get("shares")*info.get("price") < balance:
+        if stocksprice > balance:
             return apology("NOT ENOUGH CASH")
         db.execute("INSERT INTO stocks (id,stock,quantity) VALUES (?,?,?)",session["user_id"],request.form.get("symbol"),
                    request.form.get("shares"))
-        db.execute("UPDATE users SET cash = ? WHERE id = ?",balance - request.form.get("shares")*info.get("price"),
-                   session["user_id"])
+        db.execute("UPDATE users SET cash = ? WHERE id = ?",balance - stocksprice,session["user_id"])
 
 
 
