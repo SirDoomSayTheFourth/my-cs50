@@ -56,7 +56,8 @@ def buy():
             return apology("NOT ENOUGH CASH")
         db.execute("INSERT INTO stocks (id,stock,quantity) VALUES (?,?,?)",session["user_id"],request.form.get("symbol"),
                    request.form.get("shares"))
-        db.execute("UPDATE users SET cash = ?")
+        db.execute("UPDATE users SET cash = ? WHERE id = ?",balance - request.form.get("shares")*info.get("price"),
+                   session["user_id"])
 
 
 
