@@ -37,7 +37,6 @@ def index():
     """Show portfolio of stocks"""
     if request.method == "GET":
         return render_template("index.html")
-    return apology("TODO")
 
 
 @app.route("/buy", methods=["GET", "POST"])
@@ -61,7 +60,7 @@ def buy():
         db.execute("INSERT INTO stocks (id,stock,quantity) VALUES (?,?,?)",session["user_id"],request.form.get("symbol"),
                    request.form.get("shares"))
         db.execute("UPDATE users SET cash = ? WHERE id = ?",balance - stocksprice,session["user_id"])
-        return redirect("/index")
+        return redirect("/")
 
 
 
