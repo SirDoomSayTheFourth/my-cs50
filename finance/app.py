@@ -54,13 +54,14 @@ def buy():
         placeholder = db.execute("SELECT cash FROM users WHERE id = ?",session["user_id"])
         balance = placeholder[0]["cash"]
         stocksprice = float(request.form.get("shares")) * float(info.get("price"))
+        id = session["user_id"]
         if info is None:
             return apology("INVALID SYMBOL")
         if stocksprice > balance:
             return apology("NOT ENOUGH CASH")
-        db.execute("INSERT INTO stocks (id,stock,quantity) VALUES (?,?,?)",session["user_id"],request.form.get("symbol"),
+        db.execute("INSERT INTO stocks (id,stock,quantity) VALUES (?,?,?)",id,request.form.get("symbol"),
                    request.form.get("shares"))
-        db.execute("UPDATE users SET cash = ? WHERE id = ?",balance - stocksprice,session["user_id"])
+        db.execute("UPDATE users SET cash = ? WHERE id = ?",balance - stocksprice,id)
         return redirect("/")
 
 
