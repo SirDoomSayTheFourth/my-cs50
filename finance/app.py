@@ -44,6 +44,14 @@ def buy():
     """Buy shares of stock"""
     if request.method == "GET":
         return render_template("buy.html")
+    else:
+        if request.form.get("shares") < 1:
+            return apology("INVALID SHARE VALUE")
+        session["user_id"]
+        input = lookup(request.form.get("symbol"))
+        if input is None:
+            return apology("INVALID SYMBOL")
+        
 
 
 @app.route("/history")
