@@ -41,17 +41,19 @@ def index():
 @app.route("/buy", methods=["GET", "POST"])
 @login_required
 def buy():
-    """Buy shares of stock"""
+    """Buy shares of stock
+    THIS ALSO SUCKS, FIX LATER. PUT THE CONDITIONS IN AN OUT SIDE FUNCTION OR SOMETHING"""
     if request.method == "GET":
         return render_template("buy.html")
     else:
         if request.form.get("shares") < 1:
             return apology("INVALID SHARE VALUE")
-        session["user_id"]
-        input = lookup(request.form.get("symbol"))
-        if input is None:
+        info = lookup(request.form.get("symbol"))
+        if info is None:
             return apology("INVALID SYMBOL")
-        if request.form.get("shares")*
+        if request.form.get("shares")*info.get("price") < 0:
+            return apology("INVALID SYMBOL")
+
 
 
 @app.route("/history")
