@@ -58,7 +58,7 @@ def buy():
             return apology("INVALID SYMBOL")
         if stocksprice > balance:
             return apology("NOT ENOUGH CASH")
-        db.execute("INSERT INTO stocks (id,stock,quantity) VALUES (?,?,?)",id,request.form.get("symbol"),
+        db.execute("INSERT INTO stocks (id,stock,quantity) VALUES ?,?,?",session["user_id"],request.form.get("symbol"),
                    request.form.get("shares"))
         db.execute("UPDATE users SET cash = ? WHERE id = ?",balance - stocksprice,id)
         return redirect("/")
