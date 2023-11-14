@@ -109,7 +109,7 @@ def quote():
         info = lookup(request.form.get("search"))
         if(info is None):
             return apology("TODO")
-        return render_template("quoted.html")
+        return render_template("quoted.html", name=info,price=info)
 
 
 
