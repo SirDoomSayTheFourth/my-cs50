@@ -49,10 +49,12 @@ def buy():
         if request.form.get("shares") < 1:
             return apology("INVALID SHARE VALUE")
         info = lookup(request.form.get("symbol"))
+        balance = db.execute("SELECT cash FROM users WHERE id = ?",session["user_id"])
         if info is None:
             return apology("INVALID SYMBOL")
-        if request.form.get("shares")*info.get("price") < 0:
-            return apology("INVALID SYMBOL")
+        if request.form.get("shares")*info.get("price") < balance:
+            return apology("NOT ENOUGH CASH")
+        
 
 
 
