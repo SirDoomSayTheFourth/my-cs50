@@ -51,7 +51,7 @@ def buy():
         input = lookup(request.form.get("symbol"))
         if input is None:
             return apology("INVALID SYMBOL")
-        
+        if request.form.get("shares")*
 
 
 @app.route("/history")
