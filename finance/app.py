@@ -49,8 +49,8 @@ def buy():
         if float(request.form.get("shares")) < 1:
             return apology("INVALID SHARE VALUE")
         info = lookup(request.form.get("symbol"))
-        balance = db.execute("SELECT cash FROM users WHERE id = ?",session["user_id"])
-        balance = balance[0]["cash"]
+        placeholder = db.execute("SELECT cash FROM users WHERE id = ?",session["user_id"])
+        balance = placeholder[0][]
         stocksprice = float(request.form.get("shares")) * float(info.get("price"))
         if info is None:
             return apology("INVALID SYMBOL")
