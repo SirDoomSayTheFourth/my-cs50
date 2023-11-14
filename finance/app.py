@@ -60,9 +60,10 @@ def buy():
         placeholder = db.execute("SELECT cash FROM users WHERE id = ?",session["user_id"])
         balance = placeholder[0]["cash"]
         stocksprice = float(request.form.get("shares")) * float(info.get("price"))
+
         if stocksprice > balance:
             return apology("NOT ENOUGH CASH")
-        if db.execute("SELECT * FROM stocks WHERE id = ? AND stock = ?",session["user_id"],info.get("symbol")) is None:
+        if len(db.execute("SELECT * FROM stocks WHERE id = ? AND stock = ?",session["user_id"],info.get("symbol"))) == 0:
             db.execute("INSERT INTO stocks(id,stock,quantity) VALUES (?,?,?)",session["user_id"],request.form.get("symbol"),request.form.get("shares"))
         else:
             db.execute("UPDATE stocks SET stock = stock + ? WHERE id = ?",request.form.get("shares"),session["user_id"])
