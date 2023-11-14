@@ -108,8 +108,8 @@ def quote():
     else:
         info = lookup(request.form.get("search"))
         if(info is None):
-            return apology("TODO")
-        return render_template("quoted.html", name=info,price=info)
+            return apology("INVALID SYMBOL",400)
+        return render_template("quoted.html", name=info.get("name"),price=info.get("price"))
 
 
 
