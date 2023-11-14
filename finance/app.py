@@ -54,7 +54,6 @@ def buy():
         placeholder = db.execute("SELECT cash FROM users WHERE id = ?",session["user_id"])
         balance = placeholder[0]["cash"]
         stocksprice = float(request.form.get("shares")) * float(info.get("price"))
-        id = session["user_id"]
         if info is None:
             return apology("INVALID SYMBOL")
         if stocksprice > balance:
