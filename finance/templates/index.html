@@ -17,6 +17,12 @@
                     </tr>
                 </thead>
                 <tbody>
+                    {% for value in values %}
+                        <tr>
+                            <td>{{value.name}}</td>
+                            <td>{{birthday.month}}/{{birthday.day}}</td>
+                        </tr>
+                        {% endfor %}
                 </tbody>
             </table>
         </div>

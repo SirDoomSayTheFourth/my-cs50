@@ -35,8 +35,8 @@ def after_request(response):
 @login_required
 def index():
     """Show portfolio of stocks"""
-    indexs = db.execute("SELECT * FROM stocks WHERE id = ?",session["user_id"])
-    return render_template("index.html")
+    values = db.execute("SELECT * FROM stocks WHERE id = ?",session["user_id"])
+    return render_template("index.html",values)
 
 
 
