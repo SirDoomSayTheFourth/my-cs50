@@ -42,7 +42,8 @@ def index():
 @login_required
 def buy():
     """Buy shares of stock"""
-    return apology("TODO")
+    if request.method == "GET":
+        return render_template("buy.html")
 
 
 @app.route("/history")
@@ -110,8 +111,6 @@ def quote():
         if(info is None):
             return apology("INVALID SYMBOL",400)
         return render_template("quoted.html", name=info.get("name"),price=info.get("price"))
-
-
 
 
 
