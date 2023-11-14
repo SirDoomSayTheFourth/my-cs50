@@ -106,8 +106,10 @@ def quote():
     if request.method == "GET":
         return render_template("quote.html")
     else:
-        info = lookup(request.form.get("search"))
-        
+        input = lookup(request.form.get("search"))
+        if():
+
+
 
 
 
