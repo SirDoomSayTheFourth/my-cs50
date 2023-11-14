@@ -40,7 +40,7 @@ def index():
     for value in values:
         price = lookup(value["stock"])
         prices.append(price["price"])
-    return render_template("index.html",values=values)
+    return render_template("index.html",values=values,prices=prices)
 
 
 
