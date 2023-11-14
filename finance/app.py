@@ -62,7 +62,7 @@ def buy():
             db.execute("INSERT INTO stocks(id,stock,quantity) VALUES (?,?,?)",session["user_id"],request.form.get("symbol"),request.form.get("shares"))
         else:
             db.execute("UPDATE stocks SET stock = stock + ? WHERE id = ?",request.form.get("shares"),session["user_id"])
-        db.execute("UPDATE users SET cash = ? WHERE id = ?",balance - stocksprice,id)
+        db.execute("UPDATE users SET cash = ? WHERE id = ?",balance - stocksprice,session["user_id"])
         return redirect("/")
 
 
