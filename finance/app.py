@@ -54,7 +54,10 @@ def buy():
             return apology("INVALID SYMBOL")
         if request.form.get("shares")*info.get("price") < balance:
             return apology("NOT ENOUGH CASH")
+        db.execute("INSERT INTO users (id,stock,quantity) VALUES (?,?,?)",session["user_id"],request.form.get("symbol"),
+                   request.form.get("shares"))
         
+
 
 
 
