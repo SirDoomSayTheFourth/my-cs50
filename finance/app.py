@@ -36,8 +36,11 @@ def after_request(response):
 def index():
     """Show portfolio of stocks"""
     values = db.execute("SELECT * FROM stocks WHERE id = ?",session["user_id"])
-    
-    return render_template("index.html",values)
+    prices =[]
+    for value in values:
+        price = lookup(value["stock"])
+        prices.append(price["price"])
+    return render_template("index.html",values, prices)
 
 
 
