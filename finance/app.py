@@ -56,7 +56,7 @@ def buy():
         placeholder = db.execute("SELECT cash FROM users WHERE id = ?",session["user_id"])
         balance = placeholder[0]["cash"]
         stocksprice = float(request.form.get("shares")) * float(info.get("price"))
-        stockisalreadyowned = db.execute("SELECT * FROM stocks WHERE id = ? AND stock = ?",session["user_id"],info.get("symbol"))
+        stockisalreadyowned = db.execute("SELECT * FROM stocks WHERE id = ? AND stock = ?",session["user_id"],request.form.get("symbol"))
 
         if stocksprice > balance:
             return apology("NOT ENOUGH CASH")
