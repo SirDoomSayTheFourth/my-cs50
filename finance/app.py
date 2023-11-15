@@ -184,4 +184,6 @@ def sell():
                                 request.form.get("stock"))
         if amountowned > request.form.get("shares"):
             return apology("NOT ENOUGH STOCKS", 415)
+        price = lookup(request.form.get("stock"))
+        price = price["price"]
         
