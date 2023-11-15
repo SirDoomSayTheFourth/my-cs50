@@ -180,4 +180,4 @@ def sell():
         avaliablestocks = db.execute("SELECT DISTINCT stock FROM stocks WHERE id = ?",session["user_id"])
         return render_template("sell.html",stocks = avaliablestocks)
     else:
-        
+        request.form.get("stock")
