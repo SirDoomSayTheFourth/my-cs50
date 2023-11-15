@@ -182,7 +182,8 @@ def sell():
     else:
         amountowned = db.execute("SELECT quantity FROM stocks WHERE id = ? AND stock = ?",session["user_id"],
                                 request.form.get("stock"))
-        if amountowned > request.form.get("shares"):
+        amountowned = amountowned[0]
+        if amountowned > float(request.form.get("shares")):
             return apology("NOT ENOUGH STOCKS", 415)
         price = lookup(request.form.get("stock"))
         price = price["price"]
