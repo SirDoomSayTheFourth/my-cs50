@@ -179,3 +179,5 @@ def sell():
     if request.method == "GET":
         avaliablestocks = db.execute("SELECT DISTINCT stock FROM stocks WHERE id = ?",session["user_id"])
         return render_template("sell.html",stocks = avaliablestocks)
+    else:
+        
