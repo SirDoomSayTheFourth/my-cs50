@@ -186,4 +186,8 @@ def sell():
             return apology("NOT ENOUGH STOCKS", 415)
         price = lookup(request.form.get("stock"))
         price = price["price"]
-        
+        db.execute("UPDATE stocks SET quantity = quantity - ?,cash = cash + ? WHERE id = ? AND stock = ? "
+        ,request.form.get("shares"),(request.form.get("shares") * price),session["user_id"],request.form.get("stock"))
+        return redirect("/")
+
+
