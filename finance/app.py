@@ -44,7 +44,7 @@ def index():
 @login_required
 def buy():
     """Buy shares of stock
-    THIS ALSO SUCKS, FIX LATER. PUT THE CONDITIONS IN AN OUT SIDE FUNCTION OR SOMETHING"""
+    THIS ALSO SUCKS, FIX LATER. PUT THE CONDITIONS IN AN OUTSIDE FUNCTION OR SOMETHING"""
     if request.method == "GET":
         return render_template("buy.html")
     else:
@@ -163,7 +163,9 @@ def register():
         if name in database:
             return redirect("/login")
         print(database)
-        db.execute("INSERT INTO users(username, hash) VALUES(?,?)", request.form.get("username"),
+        if db.execute("SELECT * FROM users WHERE username = ?", request.form.get("username")):
+            return apology("USERNAME IS TAKEN",410)
+        db.execute("INSERT INTO users(username,hash) VALUES(?,?)", request.form.get("username"),
          generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
         rows = db.execute("SELECT * FROM users WHERE username = ?", request.form.get("username"))
         session["user_id"] = rows[0]["id"]
