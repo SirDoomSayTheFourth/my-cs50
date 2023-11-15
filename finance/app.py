@@ -180,4 +180,8 @@ def sell():
         avaliablestocks = db.execute("SELECT DISTINCT stock FROM stocks WHERE id = ?",session["user_id"])
         return render_template("sell.html",stocks = avaliablestocks)
     else:
-        request.form.get("stock")
+        amountowned = db.execute("SELECT quantity FROM stocks WHERE id = ? AND stock = ?",session["user_id"],
+                                request.form.get("stock"))
+        if amountowned > request.form.get("shares"):
+            return apology("NOT ENOUGH STOCKS", 415)
+        
