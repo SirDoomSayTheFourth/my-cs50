@@ -176,5 +176,6 @@ def register():
 @login_required
 def sell():
     """Sell shares of stock"""
-    if request.method = "GET"
-        render_template("sell.html")
+    if request.method == "GET":
+        avaliablestocks = db.execute("SELECT DISTINCT stock FROM stocks WHERE id = ?",session["user_id"])
+        return render_template("sell.html",stocks = avaliablestocks)

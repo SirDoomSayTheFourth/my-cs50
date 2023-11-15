@@ -5,10 +5,9 @@
 {% endblock %}
 
 {% block main %}
-<select name="cars" id="cars">
-    <option value="volvo">Volvo</option>
-    <option value="saab">Saab</option>
-    <option value="mercedes">Mercedes</option>
-    <option value="audi">Audi</option>
+<select name="stocks" id="stocks">
+    {% for stock in stocks%}
+        <option value={{stock.stock}}>{{stock.stock}}</option>
+    {% endfor %}
   </select>
 {% endblock %}
