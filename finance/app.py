@@ -60,7 +60,7 @@ def buy():
 
         if stocksprice > balance:
             return apology("NOT ENOUGH CASH")
-        if  stockisalreadyowned == 0:
+        if  len(stockisalreadyowned) == 0:
             db.execute("INSERT INTO stocks(id,stock,quantity,price) VALUES (?,?,?,?)"
             ,session["user_id"],request.form.get("symbol"),request.form.get("shares"),info.get("price"))
         else:
