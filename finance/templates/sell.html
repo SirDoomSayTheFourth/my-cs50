@@ -6,6 +6,7 @@
 
 {% block main %}
 <select name="stocks" id="stocks">
+    <option selected disabled>Choose Symbol</option>
     {% for stock in stocks%}
         <option value={{stock.stock}}>{{stock.stock}}</option>
     {% endfor %}
