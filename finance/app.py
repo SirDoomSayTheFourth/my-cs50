@@ -1,5 +1,5 @@
 import os
-
+from datetime import datetime
 from cs50 import SQL
 from flask import Flask, flash, redirect, render_template, request, session
 from flask_session import Session
@@ -199,7 +199,7 @@ def sell():
         ,request.form.get("shares"),session["user_id"],request.form.get("symbol"))
         db.execute("UPDATE users SET cash = cash + ? WHERE id = ?",amountsold, session["user_id"])
         db.execute("INSERT INTO transactions(id,symbol,quantity,price,time) VALUES(?,?,?,?,?)",session["user_id"],request.form.get("symbol"),
-                    float(request.form.get("shares") * -1, price, datetime.now()))
+                    float(request.form.get("shares")) * -1, price, datetime.now())
         return redirect("/")
 
 
