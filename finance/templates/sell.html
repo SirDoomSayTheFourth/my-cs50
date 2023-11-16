@@ -6,7 +6,7 @@
 
 {% block main %}
 <form action="/sell" method="post">
-    <select name="stocks" class="mb-3">
+    <select name="symbol" class="mb-3">
         <option selected disabled>Choose Symbol</option>
         {% for stock in stocks%}
         <option value={{stock.stock}}>{{stock.stock}}</option>

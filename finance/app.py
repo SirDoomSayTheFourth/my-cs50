@@ -184,7 +184,7 @@ def sell():
         return render_template("sell.html",stocks = avaliablestocks)
     else:
         placeholder = db.execute("SELECT quantity FROM stocks WHERE id = ? AND stock = ?",session["user_id"],
-                                request.form.get("stocks"))
+                                request.form.get("symbol"))
         amountowned = placeholder[0]["quantity"]
         if amountowned < float(request.form.get("shares")):
             return apology("NOT ENOUGH STOCKS", 400)
@@ -193,7 +193,7 @@ def sell():
         amountsold = float(price) * float(request.form.get("shares"))
 
         db.execute("UPDATE stocks SET quantity = quantity - ? WHERE id = ? AND stock = ?"
-        ,request.form.get("shares"),session["user_id"],request.form.get("stocks"))
+        ,request.form.get("shares"),session["user_id"],request.form.get("symbol"))
         db.execute("UPDATE users SET cash = cash + ? WHERE id = ?",amountsold, session["user_id"])
         return redirect("/")
 
