@@ -137,6 +137,11 @@ def logout():
 @app.route("/change")
 def change():
     """changes password"""
+    if request.method == "GET":
+        return render_template("change.html")
+    else:
+        
+        return redirect("/")
 
 
 
