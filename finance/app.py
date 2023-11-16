@@ -136,7 +136,7 @@ def quote():
         info = lookup(request.form.get("symbol"))
         if(info is None):
             return apology("INVALID SYMBOL",400)
-        return render_template("quoted.html", name=info.get("name"),price=info.get("price"))
+        return render_template("quoted.html", name=info.get("name"),price=usd(info.get("price")))
 
 
 
