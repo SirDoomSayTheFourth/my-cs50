@@ -188,7 +188,7 @@ def sell():
         amountowned = placeholder[0]["quantity"]
         if amountowned < float(request.form.get("shares")):
             return apology("NOT ENOUGH STOCKS", 400)
-        price = lookup(request.form.get("stocks"))
+        price = lookup(request.form.get("symbol"))
         price = int(price["price"])
         amountsold = float(price) * float(request.form.get("shares"))
 
