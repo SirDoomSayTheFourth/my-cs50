@@ -43,8 +43,8 @@ def index():
 @app.route("/buy", methods=["GET", "POST"])
 @login_required
 def buy():
-    """Buy shares of stock
-    THIS ALSO SUCKS, FIX LATER. PUT THE CONDITIONS IN AN OUTSIDE FUNCTION OR SOMETHING"""
+    """Buy shares of stock"""
+
     if request.method == "GET":
         return render_template("buy.html")
     else:
@@ -142,10 +142,6 @@ def quote():
 
 @app.route("/register", methods=["GET", "POST"])
 def register():
-    """
-    NOTETOSELF
-    this sucks fix it
-    """
     """Register user"""
     if request.method == "GET":
         return render_template("register.html")
