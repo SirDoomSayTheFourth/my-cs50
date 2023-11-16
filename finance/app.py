@@ -48,6 +48,9 @@ def buy():
     if request.method == "GET":
         return render_template("buy.html")
     else:
+
+        if request.form.get("shares").is_string() == True:
+            return apology("INVALID SHARE VALUE", 400)
         if float(request.form.get("shares")).is_integer() == False or float(request.form.get("shares")) <= 0:
             return apology("INVALID SHARE VALUE", 400)
         info = lookup(request.form.get("symbol"))
