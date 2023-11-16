@@ -134,6 +134,10 @@ def logout():
 
     # Redirect user to login form
     return redirect("/")
+@app.route("/change")
+def change():
+    """changes password"""
+
 
 
 @app.route("/quote", methods=["GET", "POST"])
