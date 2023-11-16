@@ -134,7 +134,7 @@ def logout():
 
     # Redirect user to login form
     return redirect("/")
-@app.route("/change")
+@app.route("/change",methods=["GET", "POST"])
 def change():
     """changes password"""
     if request.method == "GET":
