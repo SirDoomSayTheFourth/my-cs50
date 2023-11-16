@@ -85,6 +85,11 @@ def buy():
 @login_required
 def history():
     """Show history of transactions"""
+    values = db.execute("SELECT * FROM stocks WHERE id = ?",session["user_id"])
+    placeholder = db.execute("SELECT cash FROM users WHERE id = ?",session["user_id"])
+    balance = placeholder[0]["cash"]
+    return render_template("index.html",values=values,cash=usd(balance))
+
     return apology("TODO")
 
 
