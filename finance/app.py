@@ -74,8 +74,8 @@ def buy():
             db.execute("UPDATE stocks SET quantity = quantity + ? WHERE id = ? AND stock = ? ",request.form.get("shares"),session["user_id"],
                        request.form.get("symbol"))
         db.execute("UPDATE users SET cash = ? WHERE id = ?",balance - stocksprice,session["user_id"])
-        db.execute("INSERT INTO transactions(id,symbol,quantity,price,time) VALUES(?,?,?,?,?)"session["user_id"],request.form.get("symbol"),
-                    float(request.form.get("shares"), price, datetime.now()))
+        db.execute("INSERT INTO transactions(id,symbol,quantity,price,time) VALUES(?,?,?,?,?)",session["user_id"],request.form.get("symbol"),
+                    float(request.form.get("shares"), float(info.get("price")), datetime.now()))
         return redirect("/")
 
 
@@ -198,7 +198,7 @@ def sell():
         db.execute("UPDATE stocks SET quantity = quantity - ? WHERE id = ? AND stock = ?"
         ,request.form.get("shares"),session["user_id"],request.form.get("symbol"))
         db.execute("UPDATE users SET cash = cash + ? WHERE id = ?",amountsold, session["user_id"])
-         db.execute("INSERT INTO transactions(id,symbol,quantity,price,time) VALUES(?,?,?,?,?)"session["user_id"],request.form.get("symbol"),
+        db.execute("INSERT INTO transactions(id,symbol,quantity,price,time) VALUES(?,?,?,?,?)",session["user_id"],request.form.get("symbol"),
                     float(request.form.get("shares") * -1, price, datetime.now()))
         return redirect("/")
 
