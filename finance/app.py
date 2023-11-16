@@ -62,11 +62,11 @@ def buy():
             return apology("NOT ENOUGH CASH", 400)
         if not stockisalreadyowned:
             db.execute("INSERT INTO stocks(id,stock,quantity,price) VALUES (?,?,?,?)"
-            ,session["user_id"],request.form.get("symbol"),request.form.get("shares"),info.get("price"))
+            ,session["user_id"],request.form.get("symbol"),request.form.get("shares"),usd(info.get("price")))
         else:
             db.execute("UPDATE stocks SET quantity = quantity + ? WHERE id = ? AND stock = ? ",request.form.get("shares"),session["user_id"],
                        request.form.get("symbol"))
-        db.execute("UPDATE users SET cash = ? WHERE id = ?",balance - stocksprice,session["user_id"])
+        db.execute("UPDATE users SET cash = ? WHERE id = ?",usd(balance - stocksprice),session["user_id"])
         return redirect("/")
 
 
