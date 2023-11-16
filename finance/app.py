@@ -49,7 +49,7 @@ def buy():
         return render_template("buy.html")
     else:
         share = request.form.get("shares")
-        if request.form.get("shares") <= 0 or share == False:
+        if request.form.get("shares") <= 0 or share.isdecimal() == False:
             return apology("INVALID SHARE VALUE", 400)
         info = lookup(request.form.get("symbol"))
         if info is None:
