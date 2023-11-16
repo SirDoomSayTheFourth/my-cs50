@@ -1,0 +1,39 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Log In
+{% endblock %}
+
+{% block main %}
+        <div class="section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Symbol</th>
+                        <th>Name</th>
+                        <th>Shares</th>
+                        <th>Price</th>
+                        <th>TOTAL</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for value in values%}
+                        <tr>
+                            <td>{{value.stock}}</td>
+                            <td>{{value.stock}}</td>
+                            <td>{{value.quantity}}</td>
+                            <td>{{"$%.2f"|format(value.price)}}</td>
+                            <td>{{"$%.2f"|format(value.price * value.quantity)}}</td>
+
+                        </tr>
+                        {% endfor %}
+                        <tr>
+                            <td>
+                                Cash:{{cash}}
+                            </td>
+                        </tr>
+                </tbody>
+
+            </table>
+        </div>
+{% endblock %}
