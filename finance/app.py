@@ -140,10 +140,11 @@ def change():
     if request.method == "GET":
         return render_template("change.html")
     else:
-        hash = generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16)
-        if not db.execute("SELECT * FROM users WHERE username = ? AND hash = ?", hash):
+        if not db.execute("SELECT * FROM users WHERE username = ? AND hash = ?",
+        hash = generate_password_hash(request.form.get("old"), method='pbkdf2', salt_length=16)):
             return apology("INVALID USERNAME OR PASSWORD",400)
-        db.execute("UPDATE users SET password = ? WHERE username = ?",hash,request.form.get("username"))
+        db.execute("UPDATE users SET password = ? WHERE username = ?",
+        hash = generate_password_hash(request.form.get("new"), method='pbkdf2', salt_length=16),request.form.get("username"))
         return redirect("/")
 
 
