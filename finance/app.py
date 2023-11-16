@@ -51,7 +51,7 @@ def buy():
         return render_template("buy.html")
     else:
 
-        if type(request.form.get("shares")) == str:
+        if type(float(request.form.get("shares"))) == str:
             return apology("INVALID SHARE VALUE", 400)
         if float(request.form.get("shares")).is_integer() == False or float(request.form.get("shares")) <= 0:
             return apology("INVALID SHARE VALUE", 400)
