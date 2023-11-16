@@ -187,7 +187,7 @@ def sell():
             return apology("NOT ENOUGH STOCKS", 400)
         price = lookup(request.form.get("stocks"))
         price = int(price["price"])
-        amountsold = price * request.form.get("shares")
+        amountsold = float(price) * float(request.form.get("shares"))
 
         db.execute("UPDATE stocks SET quantity = quantity - ? WHERE id = ? AND stock = ?"
         ,request.form.get("shares"),session["user_id"],request.form.get("stocks"))
