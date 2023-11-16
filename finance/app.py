@@ -140,7 +140,7 @@ def change():
     if request.method == "GET":
         return render_template("change.html")
     else:
-        db.execute("SELECT * FROM users WHERE ")
+        db.execute("SELECT * FROM users WHERE username = ? AND hash = ?",request.form.get("username"),)
         return redirect("/")
 
 
