@@ -36,9 +36,9 @@ def after_request(response):
 def index():
     """Show portfolio of stocks"""
     values = db.execute("SELECT * FROM stocks WHERE id = ?",session["user_id"])
-
-
-    return render_template("index.html",values=values)
+    placeholder = db.execute("SELECT cash FROM users WHERE id = ?",session["user_id"])
+    balance = placeholder[0]["cash"]
+    return render_template("index.html",values=values,cash=usd(balance))
 
 
 
