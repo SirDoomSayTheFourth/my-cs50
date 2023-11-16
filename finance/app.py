@@ -141,7 +141,7 @@ def change():
         return render_template("change.html")
     else:
         password_and_username_match = db.execute("SELECT * FROM users WHERE username = ? AND hash = ?",request.form.get("username"),
-        generate_password_hash(request.form.get("old"), method='pbkdf2', salt_length=16))
+        check_password_hash(request.form.get("old")))
         if not password_and_username_match:
             return apology("INVALID USERNAME OR PASSWORD",400)
         db.execute("UPDATE users SET password = ? WHERE username = ?",
