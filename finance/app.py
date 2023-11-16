@@ -49,17 +49,17 @@ def buy():
         return render_template("buy.html")
     else:
         if float(request.form.get("shares")) < 1:
-            return apology("INVALID SHARE VALUE")
+            return apology("INVALID SHARE VALUE", 400)
         info = lookup(request.form.get("symbol"))
         if info is None:
-            return apology("INVALID SYMBOL")
+            return apology("INVALID SYMBOL", 400)
         placeholder = db.execute("SELECT cash FROM users WHERE id = ?",session["user_id"])
         balance = placeholder[0]["cash"]
         stocksprice = float(request.form.get("shares")) * float(info.get("price"))
         stockisalreadyowned = db.execute("SELECT * FROM stocks WHERE id = ? AND stock = ?",session["user_id"],request.form.get("symbol"))
 
         if stocksprice > balance:
-            return apology("NOT ENOUGH CASH")
+            return apology("NOT ENOUGH CASH", 400)
         if not stockisalreadyowned:
             db.execute("INSERT INTO stocks(id,stock,quantity,price) VALUES (?,?,?,?)"
             ,session["user_id"],request.form.get("symbol"),request.form.get("shares"),info.get("price"))
